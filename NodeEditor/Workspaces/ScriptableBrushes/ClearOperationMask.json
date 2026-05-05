@@ -1,0 +1,17 @@
+﻿{
+  "Id": "ClearOperationMask",
+  "Title": "Clear Operation Mask",
+  "Description": "Reset the operation mask to nothing.",
+  "Color": "green",
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Schema": {
+    "Id": "clearoperationmask"
+  }
+}

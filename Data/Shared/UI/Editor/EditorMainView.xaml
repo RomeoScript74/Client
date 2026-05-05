@@ -1,0 +1,32 @@
+<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:hy="clr-namespace:HytaleClient.UI.Common"
+    xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:local="clr-namespace:HytaleClient.AssetEditor.UI"
+    xmlns:mainMenu="clr-namespace:HytaleClient.AssetEditor.UI.MainMenu"
+    xmlns:editor="clr-namespace:HytaleClient.AssetEditor.UI.Editor"
+    xmlns:noesis="clr-namespace:NoesisGUIExtensions;assembly=Noesis.GUI.Extensions"
+    x:Name="EditorMainMenu"
+    UseLayoutRounding="True">
+    <Grid>
+        <Grid.Resources>
+            <ResourceDictionary>
+                <DataTemplate DataType="{x:Type mainMenu:AssetEditorMainMenuViewModel}">
+                    <local:MainMenuScreenUserControl />
+                </DataTemplate>
+
+                <DataTemplate DataType="{x:Type editor:AssetEditorViewModel}">
+                    <local:EditorScreenUserControl />
+                </DataTemplate>
+            </ResourceDictionary>
+        </Grid.Resources>
+
+        <!-- Splash screen shown when Content is null -->
+        <local:SplashScreenUserControl
+            Visibility="{Binding Content, Converter={StaticResource InvertNullToVisibilityConverter}}">
+        </local:SplashScreenUserControl>
+
+        <ContentControl Content="{Binding Content}" />
+    </Grid>
+</UserControl>

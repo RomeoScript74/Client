@@ -1,0 +1,71 @@
+$Common = "../../../Common.ui";
+$InGame = "../../Common.ui";
+$Hotbar = "../Hotbar.ui";
+
+// Match KillFeed positioning style (top-left area)
+@MarginLeft = 32;
+@MarginTop = 180;
+@Width = 330;
+@VisibleEntries = 6;
+@EntryHeight = 40;
+@EntrySpacing = 20;
+@Height = (@EntryHeight + @EntrySpacing) * @VisibleEntries + 24;
+@StatusSize = 40;
+@BroadcastOffset = 12;
+@StatusSpacing = 8;
+
+@OverflowStyle = LabelStyle(
+  FontSize: 14,
+  TextColor: #ffffffaa);
+
+@SilencedStyle = LabelStyle(
+  FontSize: 14,
+  TextColor: #ff6b6bff);
+
+Group #Container {
+  Group #SpeakersRoot {
+    Anchor: (Left: @MarginLeft, Top: @MarginTop, Width: @Width, Height: @Height);
+
+    Group {
+      LayoutMode: Top;
+
+      Group #SpeakersContainer {
+        LayoutMode: TopScrolling;
+        ScrollbarStyle: (Spacing: 0, Size: 0);
+      }
+
+      Label #OverflowIndicator {
+        Style: @OverflowStyle;
+        Padding: (Left: 4, Top: 4);
+        Visible: false;
+      }
+
+      Label #SilencedIndicator {
+        Style: @SilencedStyle;
+        Padding: (Left: 4, Top: 4);
+        Text: %client.settings.voiceChat.silenced;
+        Visible: false;
+      }
+    }
+  }
+
+    Group #BroadcastStatus {
+      Anchor: (
+        Left: @MarginLeft,
+        Bottom: $Hotbar.@InventoryClosedContainerMargin,
+        Width: @StatusSize * 2 + @StatusSpacing,
+        Height: @StatusSize
+      );
+      Visible: false;
+
+      Group #FeatureStatusIcon {
+        Anchor: (Left: 0, Top: 0, Width: @StatusSize, Height: @StatusSize);
+        Background: (TexturePath: "VoiceFeatureOff.png");
+      }
+
+      Group #BroadcastStatusIcon {
+        Anchor: (Left: @StatusSize + @StatusSpacing, Top: 0, Width: @StatusSize, Height: @StatusSize);
+        Background: (TexturePath: "VoiceMicOff.png");
+      }
+  }
+}

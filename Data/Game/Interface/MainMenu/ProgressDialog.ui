@@ -1,0 +1,88 @@
+$Common = "../Common.ui";
+
+Group {
+  LayoutMode: Middle;
+  Background: #131417(0.9);
+
+  Group {
+    LayoutMode: Top;
+    Background: (TexturePath: "ModalBackground.png", VerticalBorder: 4);
+    Padding: (Vertical: 2);
+
+    Group {
+      Background: #1f2734;
+      LayoutMode: Top;
+      Padding: (Vertical: 35);
+
+      Group {
+        Anchor: (Height: 0);
+        Background: (
+          TexturePath: "../Common/ContainerDecorationTop.png",
+          Anchor: (Width: 236, Height: 11, Top: -42)
+        );
+      }
+
+      Label #TitleLabel {
+        Style: (HorizontalAlignment: Center, TextColor: #d3dee3, FontSize: 28, RenderBold: true, RenderUppercase: true);
+      }
+
+      Group #PhaseContainer {
+        LayoutMode: Center;
+        Anchor: (Height: 18, Top: 16);
+        Visible: false;
+
+        Group #PhaseIndicatorRow {
+          LayoutMode: Left;
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Height: 32, Top: 24, Bottom: 0);
+
+        Group {
+          Anchor: (Height: 64, Width: 700);
+          Background: "../GameLoading/ProgressBarContainer.png";
+
+          ProgressBar #ProgressBar {
+            BarTexturePath: "../GameLoading/ProgressBarInner.png";
+            EffectTexturePath: "../GameLoading/ProgressBarEffect.png";
+            Anchor: (Height: 32, Width: 661);
+            EffectOffset: 49;
+            EffectWidth: 74;
+            EffectHeight: 49;
+          }
+        }
+      }
+    }
+
+    Group #ButtonSeparator {
+      Background: #353432;
+      Anchor: (Height: 1);
+    }
+
+    Group {
+      LayoutMode: Top;
+      Anchor: (Height: 83);
+      Background: (TexturePath: "ModalDecoration.png", Anchor: (Width: 448));
+      Padding: (Top: 16);
+
+      Label #ProgressPercentLabel {
+        Style: (HorizontalAlignment: Center, TextColor: #96a9be, FontSize: 16);
+        Anchor: (Bottom: 4);
+      }
+
+      Label #ProgressStatusLabel {
+        Style: (HorizontalAlignment: Center, TextColor: #6b7a8a, FontSize: 14, Wrap: true);
+      }
+    }
+
+    Group {
+      Anchor: (Height: 0);
+      Background: (
+        TexturePath: "../Common/ContainerDecorationBottom.png",
+        Anchor: (Width: 236, Height: 11, Bottom: -6)
+      );
+    }
+  }
+}

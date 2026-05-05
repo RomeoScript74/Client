@@ -1,0 +1,14 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:noesis="clr-namespace:NoesisGUIExtensions;assembly=Noesis.GUI.Extensions"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+    xmlns:system="clr-namespace:System;assembly=mscorlib"
+    xmlns:hy="clr-namespace:HytaleClient.UI.Common">
+
+    <BooleanToVisibilityConverter x:Key="BoolToVisConverter"/>
+    <hy:CaseConverter x:Key="UpperCaseConverter" Case="Upper" />
+
+    <hy:NullToVisibilityConverter x:Key="NullToVisibilityConverter" />
+    <hy:NullToVisibilityConverter x:Key="InvertNullToVisibilityConverter" Mode="Invert"/>
+</ResourceDictionary>

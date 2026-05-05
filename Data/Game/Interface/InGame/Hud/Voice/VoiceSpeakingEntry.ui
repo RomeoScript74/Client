@@ -1,0 +1,73 @@
+@Height = 40;
+@Spacing = 20;
+@PortraitSize = 48;
+@PortraitBorderSize = 56;
+@IconSize = 24;
+@PortraitBorderInset = 1;
+@PortraitContentGap = 20;
+@NameIconGap = 8;
+
+Group #VoiceSpeakingEntry {
+  LayoutMode: Left;
+  Anchor: (Bottom: @Spacing, Height: @Height);
+
+  Group {
+    LayoutMode: Left;
+    // Rectangular gradient background (opaque left, transparent right)
+    Background: (TexturePath: "VoiceSpeakingEntryBackground.png", Border: 0);
+    // Portrait container with border
+    Group #PortraitContainer {
+      Anchor: (Width: @PortraitBorderSize, Height: @PortraitBorderSize, Left: -20, Top: -8);
+
+      // Portrait background circle (dark blue) - bottom layer
+      Group #PortraitBackground {
+        Anchor: (Left: @PortraitBorderInset, Top: @PortraitBorderInset, Right: @PortraitBorderInset, Bottom: @PortraitBorderInset);
+        Background: (TexturePath: "VoiceChatAvatarBackground.png");
+      }
+
+      // Portrait content area - slightly inset from border
+      Group #PortraitMask {
+        Anchor: (Width: @PortraitSize, Height: @PortraitSize, Left: 4, Top: 4);
+        MaskTexturePath: "PortraitMask.png";
+
+        // Avatar container for fallback - colored background with initial
+        Group #AvatarContainer {
+          Anchor: (Full: 0);
+          Background: (Color: #4a7eba);
+
+          // Initial label centered in container (shown when 3D portrait unavailable)
+          Label #AvatarInitial {
+            Anchor: (Full: 0);
+            Style: (FontSize: 20, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+          }
+        }
+
+        // 3D portrait will be rendered by code into this area
+        Group #Portrait3D {
+          Anchor: (Full: 0);
+        }
+      }
+
+      // Stroke overlay on top of portrait
+      Group #PortraitStroke {
+        Anchor: (Full: 0);
+        Background: (TexturePath: "VoiceChatAvatarStroke.png");
+      }
+    }
+
+    Group #NameAndIcon {
+      LayoutMode: Left;
+      Anchor: (Left: @PortraitContentGap, Height: @Height);
+
+      Label #PlayerName {
+        Anchor: (Top: 0, Bottom: 0);
+        Style: (FontSize: 17, TextColor: #c8d2dc, RenderBold: true, HorizontalAlignment: Start, VerticalAlignment: Center);
+      }
+
+      Group #SpeakerIcon {
+        Anchor: (Width: @IconSize, Height: @IconSize, Left: @NameIconGap, Top: 8);
+        Background: (TexturePath: "VoiceSpeaking.png");
+      }
+    }
+  }
+}

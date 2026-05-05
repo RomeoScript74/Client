@@ -1,0 +1,16 @@
+{
+  "$id": "https://schema.hytale.com/cosmetics/Emote.json",
+  "title": "Emote",
+  "type": "object",
+  "properties": {
+    "Name": {
+      "type": "string"
+    },
+    "Animation": {
+      "type": "string",
+      "hytaleCommonAsset": {
+        "requiredExtension": "blockyanim"
+      }
+    }
+  }
+}

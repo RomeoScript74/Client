@@ -1,0 +1,36 @@
+{
+  "Id": "IntegerStringPair",
+  "Description": "Adds a weighted index entry. Connect to Jump to Random Stored Index.",
+  "Title": "Weighted Index Entry",
+  "Color": "grey",
+  "Content": [
+    {
+      "Id": "Left",
+      "Type": "Int",
+      "Options": {
+        "Description": "Weight value to associate with the index.",
+        "Label": "Weight"
+      }
+    },
+    {
+      "Id": "Right",
+      "Type": "SmallString",
+      "Options": {
+        "Description": "The index to associate with the weight value.",
+        "Label": "Index Name",
+        "Width": 150
+      }
+    }
+  ],
+  "Inputs": [
+    {
+      "Id": "WeightedIndexPin",
+      "Type": "WeightedIndex",
+      "Color": "grey"
+    }
+  ],
+  "Schema": {
+    "Left": "Left",
+    "Right": "Right"
+  }
+}

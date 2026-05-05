@@ -1,0 +1,858 @@
+$Common = "../../Common.ui";
+$Buttons = "../../Common/Buttons.ui";
+$MainMenuCommon = "../Common.ui";
+$Sounds = "../../Sounds.ui";
+
+@TabLabelStyle = LabelStyle(TextColor: #4d5865, FontSize: 21, HorizontalAlignment: Center, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true);
+@TabLabelSelectedStyle = LabelStyle(...@TabLabelStyle, TextColor: #ffffff);
+
+@TabButtonStyle = TextButtonStyle(
+  Default: (LabelStyle: @TabLabelStyle),
+  Hovered: (LabelStyle: (...@TabLabelStyle, TextColor: #7b8998)),
+  Pressed: (LabelStyle: (...@TabLabelStyle, TextColor: #a5b4c4)),
+  Sounds: $Sounds.@ButtonsLight
+);
+
+@TabButtonSelectedStyle = TextButtonStyle(
+  Default: (LabelStyle: @TabLabelSelectedStyle, LabelMaskTexturePath: "../../Common/TextGradient.png")
+);
+
+@RestoreButtonStyle = $Common.@TertiaryTextButtonStyle;
+
+Group #WorldSettings {
+  LayoutMode: Top;
+  FlexWeight: 1;
+
+  Group {
+    LayoutMode: Top;
+    Anchor: (Width: 1500, Top: 0);
+    FlexWeight: 1;
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 124, Height: 46, Bottom: 8);
+
+      Group #GameModeIcon {
+        Background: "GameModeIconCreative.png";
+        Anchor: (Width: 69, Height: 60, Top: -17, Left: -12);
+      }
+
+      $MainMenuCommon.@TitleLabel {
+        @Text = %client.mainMenu.worlds.settings + " ";
+        Anchor: (Top: -12);
+      }
+
+      Label {
+        Style: (TextColor: #96a9be, FontSize: 24, RenderBold: true, RenderUppercase: true);
+        Anchor: (Left: 0);
+        Text: "/ ";
+      }
+
+      Label #WorldSettingsModeName {
+        Style: (TextColor: #96a9be, FontSize: 24, RenderBold: true, RenderUppercase: true);
+      }
+    }
+
+    Group #WorldSettingsTabNavigation {
+      LayoutMode: Center;
+      Anchor: (Height: 44, Bottom: 8);
+      Visible: false;
+
+      TextButton #SettingsTabButton {
+        Text: %client.mainMenu.worlds.settings.tab.settings;
+        Style: @TabButtonSelectedStyle;
+        Anchor: (Left: 15, Right: 15);
+      }
+
+      TextButton #ModManagementTabButton {
+        Text: %client.mainMenu.worlds.settings.tab.modManagement;
+        Style: @TabButtonStyle;
+        Anchor: (Left: 15, Right: 15);
+      }
+
+      Group #ModTabWarningIcon {
+        Background: "../../Common/Settings/IconWarning.png";
+        Anchor: (Width: 16, Height: 16, Right: 8);
+        Visible: false;
+        TooltipText: %client.mainMenu.worlds.modVersionWarning;
+        TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+      }
+
+      TextButton #BackupManagementTabButton {
+        Text: %client.mainMenu.worlds.settings.tab.backupManagement;
+        Style: @TabButtonStyle;
+        Anchor: (Left: 15, Right: 15);
+      }
+    }
+
+    Group #WorldSettingsTabDivider {
+      Anchor: (Height: 24);
+      Background: (TexturePath: "../../MainMenu/Shop/Divider.png");
+      Visible: false;
+    }
+
+    Group #SettingsTabContent {
+      LayoutMode: Left;
+      FlexWeight: 1;
+      Padding: (Top: 8);
+
+      Group {
+        LayoutMode: Top;
+        FlexWeight: 1;
+
+        Group #WorldSettingsImage {
+          Background: "CreativeModeImage.png";
+          Anchor: (Width: 462, Height: 260, Left: 0);
+        }
+
+        Label #WorldSettingsModeDescription {
+          Style: (
+            TextColor: #96a9be,
+            FontSize: 16,
+            Wrap: true
+          );
+          Anchor: (Top: 10, Left: 0);
+        }
+
+      }
+
+
+      Group {
+        LayoutMode: Top;
+        Anchor: (Top: 0);
+        Padding: (Left: 25, Right: 25);
+        Group {
+          Background: #2C3434;
+          FlexWeight: 1;
+          Anchor: (Top: 0, Width: 2);
+        }
+      }
+
+      Group #WorldSettingsContainer {
+        LayoutMode: Top;
+        FlexWeight: 1;
+
+        Label {
+          Text: %client.mainMenu.worlds.worldName;
+          Anchor: (Bottom: 15);
+          Style: (
+            TextColor: #96a9be,
+            FontSize: 18,
+            RenderBold: true,
+            RenderUppercase: true
+          );
+        }
+
+        TextField #WorldNameSettingInput {
+          Style: $Common.@DefaultInputFieldStyle;
+          PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+          Background: $Common.@InputBoxBackground;
+          Anchor: (Height: 38);
+          Padding: (Horizontal: 10);
+          MaxLength: 32;
+        }
+
+        Group #WorldConfigOptions {
+          LayoutMode: TopScrolling;
+          Anchor: (Top: 20);
+          FlexWeight: 1;
+          ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+
+          Group #CreativeModeOptions {
+            LayoutMode: TopScrolling;
+            Anchor: (Top: 20);
+            FlexWeight: 1;
+            ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+
+            Group #CreativeModeDropdownRow {
+              LayoutMode: Left;
+              Anchor: (Height: 32, Bottom: 15);
+
+              Label {
+                Text: %client.mainMenu.worlds.creativeMode;
+                Anchor: (Right: 15);
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+              }
+
+              DropdownBox #CreativeModeDropdown {
+                Anchor: (Width: 180, Height: 32);
+                Style: $Common.@DefaultDropdownBoxStyle;
+              }
+            }
+
+            Group {
+              LayoutMode: Left;
+              Anchor: (Top: 15);
+
+              CheckBox #NpcsSettingCheckBox {
+                Anchor: (Width: 22, Height: 22);
+                Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+                Padding: (Full: 4);
+                Style: $Common.@DefaultCheckBoxStyle;
+              }
+
+              Label {
+                Text: %client.mainMenu.worlds.npcSpawning;
+                Anchor: (Right: 30, Left: 11);
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be
+                );
+              }
+
+            }
+
+            Group #GameTimePausedSettingsGroup {
+              LayoutMode: Left;
+              Anchor: (Top: 15);
+
+              CheckBox #GameTimePausedSettingCheckBox {
+                Anchor: (Width: 22, Height: 22);
+                Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+                Padding: (Full: 4);
+                Style: $Common.@DefaultCheckBoxStyle;
+              }
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.pauseTime;
+                Anchor: (Left: 11);
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+              }
+            }
+          }
+
+          Group #ExplorationModeOptions {
+            LayoutMode: TopScrolling;
+            Anchor: (Top: 20);
+            FlexWeight: 1;
+            ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+
+            Group #PvpSettingsGroup {
+              LayoutMode: Left;
+              Anchor: (Top: 15);
+
+              CheckBox #PvpSettingCheckBox {
+                Anchor: (Width: 22, Height: 22);
+                Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+                Padding: (Full: 4);
+                Style: $Common.@DefaultCheckBoxStyle;
+              }
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.pvp;
+                Anchor: (Left: 11);
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+              }
+            }
+
+            Group #FallDamageSettingsGroup {
+              LayoutMode: Left;
+              Anchor: (Top: 15);
+
+              CheckBox #FallDamageSettingCheckBox {
+                Anchor: (Width: 22, Height: 22);
+                Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+                Padding: (Full: 4);
+                Style: $Common.@DefaultCheckBoxStyle;
+              }
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.fallDamage;
+                Anchor: (Left: 11);
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+              }
+            }
+
+            Group #DayNightCycleSettingsGroup {
+              LayoutMode: Top;
+              Anchor: (Top: 15);
+
+              Group {
+                LayoutMode: Left;
+                Anchor: (Height: 32, Bottom: 10);
+
+                Label {
+                  Text: %client.mainMenu.worlds.settings.dayNightCycle;
+                  Anchor: (Right: 15);
+                  Style: (
+                    FontSize: 18,
+                    TextColor: #96a9be,
+                    VerticalAlignment: Center
+                  );
+                }
+
+                Group {
+                  FlexWeight: 1;
+                }
+
+                DropdownBox #DayNightCycleDropdown {
+                  Anchor: (Width: 200, Height: 32);
+                  Style: $Common.@DefaultDropdownBoxStyle;
+                }
+              }
+
+              Group #DayNightCycleCustomInputs {
+                LayoutMode: Top;
+                Anchor: (Top: 5);
+                Visible: false;
+
+                Group {
+                  LayoutMode: Left;
+                  Anchor: (Top: 5, Height: 32, Bottom: 10);
+
+                  Label {
+                    Text: %client.mainMenu.worlds.settings.dayDuration;
+                    Anchor: (Right: 15);
+                    Style: (
+                      FontSize: 18,
+                      TextColor: #96a9be,
+                      VerticalAlignment: Center
+                    );
+                  }
+
+                  NumberField #DaytimeDurationInput {
+                    Format: (
+                      MaxDecimalPlaces: 0,
+                      Step: 1,
+                      MinValue: 0,
+                      MaxValue: 10000,
+                    );
+                    Style: $Common.@DefaultInputFieldStyle;
+                    PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+                    Background: $Common.@InputBoxBackground;
+                    Anchor: (Width: 120, Height: 32);
+                    Padding: (Horizontal: 10);
+                  }
+                }
+
+                Group {
+                  LayoutMode: Left;
+                  Anchor: (Top: 10, Height: 32);
+
+                  Label {
+                    Text: %client.mainMenu.worlds.settings.nightDuration;
+                    Anchor: (Right: 15);
+                    Style: (
+                      FontSize: 18,
+                      TextColor: #96a9be,
+                      VerticalAlignment: Center
+                    );
+                  }
+
+                  NumberField #NighttimeDurationInput {
+                    Format: (
+                      MaxDecimalPlaces: 0,
+                      Step: 1,
+                      MinValue: 0,
+                      MaxValue: 10000,
+                    );
+                    Style: $Common.@DefaultInputFieldStyle;
+                    PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+                    Background: $Common.@InputBoxBackground;
+                    Anchor: (Width: 120, Height: 32);
+                  }
+                }
+              }
+            }
+
+            Group #DeathPenaltySettingsGroup {
+              LayoutMode: Top;
+              Anchor: (Top: 15);
+
+              Group {
+                LayoutMode: Left;
+                Anchor: (Height: 32, Bottom: 10);
+
+                Label {
+                  Text: %client.mainMenu.worlds.settings.deathPenalty;
+                  Style: (
+                    FontSize: 18,
+                    TextColor: #96a9be,
+                    VerticalAlignment: Center
+                  );
+                  TooltipTextSpans: %client.mainMenu.worlds.settings.deathPenalty.tooltip;
+                  TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+                }
+
+                Group {
+                  FlexWeight: 1;
+                }
+
+                DropdownBox #DeathPenaltyDropdown {
+                  Anchor: (Width: 200, Height: 32);
+                  Style: $Common.@DefaultDropdownBoxStyle;
+                }
+              }
+
+              Group #DeathPenaltyPartialInputs {
+                LayoutMode: Top;
+                Anchor: (Top: 5);
+                Visible: false;
+
+                Group {
+                  LayoutMode: Left;
+                  Anchor: (Top: 5, Height: 32, Bottom: 10);
+
+                  Label {
+                    Text: %client.mainMenu.worlds.settings.resourceLoss;
+                    Anchor: (Right: 15);
+                    Style: (
+                      FontSize: 18,
+                      TextColor: #96a9be,
+                      VerticalAlignment: Center
+                    );
+                  }
+
+                  Group {
+                    FlexWeight: 1;
+                  }
+
+                  SliderNumberField #ResourceLossSlider {
+                    Anchor: (Width: 180, Height: 5, Right: 0);
+                    SliderStyle: $Common.@DefaultSliderStyle;
+                    NumberFieldContainerAnchor: (Left: 15, Width: 30, Height: 15);
+                    NumberFieldStyle: (
+                      ...$Common.@DefaultInputFieldStyle,
+                      RenderBold: true,
+                      FontSize: 14,
+                      TextColor: #a5b4c4
+                    );
+                    Min: 0;
+                    Max: 100;
+                    Step: 1;
+                  }
+                }
+
+                Group {
+                  LayoutMode: Left;
+                  Anchor: (Top: 10, Height: 32);
+
+                  Label {
+                    Text: %client.mainMenu.worlds.settings.durabilityLoss;
+                    Anchor: (Right: 15);
+                    Style: (
+                      FontSize: 18,
+                      TextColor: #96a9be,
+                      VerticalAlignment: Center
+                    );
+                  }
+
+                  Group {
+                    FlexWeight: 1;
+                  }
+
+                  SliderNumberField #DurabilityLossSlider {
+                    Anchor: (Width: 180, Height: 5, Right: 0);
+                    SliderStyle: $Common.@DefaultSliderStyle;
+                    NumberFieldContainerAnchor: (Left: 15, Width: 30, Height: 15);
+                    NumberFieldStyle: (
+                      ...$Common.@DefaultInputFieldStyle,
+                      RenderBold: true,
+                      FontSize: 14,
+                      TextColor: #a5b4c4
+                    );
+                    Min: 0;
+                    Max: 100;
+                    Step: 1;
+                  }
+                }
+              }
+            }
+          }
+
+          Group #GenericWorldOptions {
+            LayoutMode: TopScrolling;
+            Anchor: (Top: 20);
+            FlexWeight: 1;
+            ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+
+            Group #AdvancedSettingsDivider {
+              Anchor: (Height: 2, Top: 20, Right: 4, Left: 4);
+              Background: (TexturePath: "../../Common/Divider.png", HorizontalBorder: 4);
+            }
+
+            Group {
+              LayoutMode: Top;
+              Anchor: (Top: 15);
+              Label {
+                Text: %client.mainMenu.worlds.advancedSettings;
+                Style: (
+                  TextColor: #96a9be,
+                  FontSize: 16,
+                  RenderBold: true,
+                  RenderUppercase: true
+                );
+              }
+            }
+
+            Group #StorageType {
+              LayoutMode: Top;
+              Anchor: (Top: 15);
+
+              Group {
+                LayoutMode: Left;
+                Anchor: (Height: 32, Bottom: 10);
+
+                Label {
+                  Text: %client.mainMenu.worlds.settings.storageType;
+                  Anchor: (Right: 15);
+                  Style: (
+                    FontSize: 18,
+                    TextColor: #96a9be,
+                    VerticalAlignment: Center
+                  );
+                  TooltipTextSpans: %client.mainMenu.worlds.settings.storageType.tooltip;
+                  TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+                }
+
+                Group {
+                  FlexWeight: 1;
+                }
+
+                DropdownBox #StorageTypeDropdown {
+                  Anchor: (Width: 180, Height: 32);
+                  Style: $Common.@DefaultDropdownBoxStyle;
+                }
+              }
+            }
+          }
+        }
+
+        Group #WorldDirectoryOptions {
+          LayoutMode: Left;
+
+          $Common.@TertiaryTextButton #OpenWorldDirectoryButton {
+            @Text = %client.mainMenu.worlds.openFolder;
+            @Anchor = (MinWidth: 140, Right: 10);
+          }
+
+          $Common.@TertiaryTextButton #DeleteWorldButton {
+            @Text = %client.mainMenu.worlds.deleteWorld;
+            @Anchor = (MinWidth: 140);
+          }
+        }
+      }
+    }
+
+    Group #ModManagementTabContent {
+      LayoutMode: Top;
+      FlexWeight: 1;
+      Visible: false;
+      Padding: (Top: 8, Horizontal: 8);
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 20, Bottom: 4);
+
+        Label {
+          Anchor: (Width: 40);
+        }
+
+        Label {
+          Anchor: (Width: 88);
+        }
+
+        Label {
+          Anchor: (MaxWidth: 300);
+          Padding: (Right: 8);
+          Style: (TextColor: #6b8399, FontSize: 13, RenderUppercase: true, RenderBold: true);
+          Text: %client.mainMenu.worlds.modColumn.name;
+        }
+
+        Label {
+          FlexWeight: 1;
+          Style: (TextColor: #6b8399, FontSize: 13, RenderUppercase: true, RenderBold: true);
+          Text: %client.mainMenu.worlds.modColumn.description;
+        }
+
+        Label {
+          Anchor: (Width: 130, Right: 8);
+          Style: (HorizontalAlignment: Center, TextColor: #6b8399, FontSize: 13, RenderUppercase: true, RenderBold: true);
+          Text: %client.mainMenu.worlds.modColumn.targetVersion;
+        }
+
+        Label {
+          Anchor: (Width: 70, Right: 16);
+          Style: (HorizontalAlignment: Center, TextColor: #6b8399, FontSize: 13, RenderUppercase: true, RenderBold: true);
+          Text: %client.mainMenu.worlds.modColumn.enabled;
+        }
+      }
+
+      Group #ModsListContainer {
+        FlexWeight: 1;
+        LayoutMode: TopScrolling;
+        ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+      }
+    }
+
+    Group #BackupManagementTabContent {
+      LayoutMode: Left;
+      FlexWeight: 1;
+      Visible: false;
+      Padding: (Top: 8);
+
+      Group {
+        LayoutMode: Top;
+        FlexWeight: 1;
+        Padding: (Horizontal: 8);
+
+        Group #BackupSettingsSection {
+          LayoutMode: Top;
+
+          Group #BackupEnabledRow {
+            LayoutMode: Left;
+            Anchor: (Bottom: 10);
+
+            CheckBox #BackupEnabledCheckBox {
+              Anchor: (Width: 22, Height: 22);
+              Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+              Padding: (Full: 4);
+              Style: $Common.@DefaultCheckBoxStyle;
+            }
+
+            Label {
+              Text: %client.mainMenu.worlds.settings.backups.enabled;
+              Anchor: (Left: 11);
+              Style: (
+                FontSize: 18,
+                TextColor: #96a9be,
+                VerticalAlignment: Center
+              );
+              TooltipTextSpans: %client.mainMenu.worlds.settings.backups.enabled.tooltip;
+              TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+            }
+          }
+
+          Group #BackupOptionsContainer {
+            LayoutMode: Top;
+
+            Group #BackupFrequencyRow {
+              LayoutMode: Left;
+              Anchor: (Height: 32, Bottom: 10);
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.backups.frequency;
+                Anchor: (Right: 15);
+                FlexWeight: 1;
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+              }
+
+              NumberField #BackupFrequencyInput {
+                Format: (
+                  MaxDecimalPlaces: 0,
+                  Step: 5,
+                  MinValue: 1,
+                  MaxValue: 1440
+                );
+                Style: $Common.@DefaultInputFieldStyle;
+                PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+                Background: $Common.@InputBoxBackground;
+                Anchor: (Width: 80, Height: 32);
+                Padding: (Horizontal: 10);
+              }
+            }
+
+            Group #BackupMaxCountRow {
+              LayoutMode: Left;
+              Anchor: (Height: 32, Bottom: 10);
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.backups.maxCount;
+                Anchor: (Right: 15);
+                FlexWeight: 1;
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+                TooltipTextSpans: %client.mainMenu.worlds.settings.backups.maxCount.tooltip;
+                TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+              }
+
+              NumberField #BackupMaxCountInput {
+                Format: (
+                  MaxDecimalPlaces: 0,
+                  Step: 1,
+                  MinValue: 1,
+                  MaxValue: 100
+                );
+                Style: $Common.@DefaultInputFieldStyle;
+                PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+                Background: $Common.@InputBoxBackground;
+                Anchor: (Width: 80, Height: 32);
+                Padding: (Horizontal: 10);
+              }
+            }
+
+            Group #BackupArchiveMaxCountRow {
+              LayoutMode: Left;
+              Anchor: (Height: 32);
+
+              Label {
+                Text: %client.mainMenu.worlds.settings.backups.archiveMaxCount;
+                Anchor: (Right: 15);
+                FlexWeight: 1;
+                Style: (
+                  FontSize: 18,
+                  TextColor: #96a9be,
+                  VerticalAlignment: Center
+                );
+                TooltipTextSpans: %client.mainMenu.worlds.settings.backups.archiveMaxCount.tooltip;
+                TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+              }
+
+              NumberField #BackupArchiveMaxCountInput {
+                Format: (
+                  MaxDecimalPlaces: 0,
+                  Step: 1,
+                  MinValue: 1,
+                  MaxValue: 100
+                );
+                Style: $Common.@DefaultInputFieldStyle;
+                PlaceholderStyle: $Common.@DefaultInputFieldPlaceholderStyle;
+                Background: $Common.@InputBoxBackground;
+                Anchor: (Width: 80, Height: 32);
+                Padding: (Horizontal: 10);
+              }
+            }
+          }
+        }
+
+        Group {
+          Anchor: (Height: 2, Top: 15);
+          Background: (TexturePath: "../../Common/Divider.png", HorizontalBorder: 4);
+        }
+
+        Group {
+          LayoutMode: Top;
+          Anchor: (Top: 15);
+
+          Group {
+            LayoutMode: Left;
+            Anchor: (Bottom: 15);
+
+            $Common.@SecondaryTextButton #ValidateWorldButton {
+              @Text = %client.mainMenu.worlds.backupManagement.validate;
+              @Anchor = (Width: 200);
+            }
+
+            Label {
+              Text: %client.mainMenu.worlds.backupManagement.validate.description;
+              Anchor: (Left: 12);
+              Style: (
+                TextColor: #6b7a8a,
+                FontSize: 13,
+                VerticalAlignment: Center
+              );
+            }
+          }
+
+          Group {
+            LayoutMode: Left;
+
+            $Common.@SecondaryTextButton #RecoverWorldButton {
+              @Text = %client.mainMenu.worlds.backupManagement.recover;
+              @Anchor = (Width: 200);
+            }
+
+            Label {
+              Text: %client.mainMenu.worlds.backupManagement.recover.description;
+              Anchor: (Left: 12);
+              Style: (
+                TextColor: #6b7a8a,
+                FontSize: 13,
+                VerticalAlignment: Center
+              );
+            }
+          }
+        }
+      }
+
+      Group {
+        LayoutMode: Top;
+        Anchor: (Top: 0);
+        Padding: (Left: 25, Right: 25);
+        Group {
+          Background: #2C3434;
+          FlexWeight: 1;
+          Anchor: (Top: 0, Width: 2);
+        }
+      }
+
+      Group {
+        LayoutMode: Top;
+        FlexWeight: 1;
+
+        Label #BackupCountLabel {
+          Anchor: (Bottom: 10);
+          Style: (
+            TextColor: #6b7a8a,
+            FontSize: 14,
+            HorizontalAlignment: Center
+          );
+        }
+
+        Group #BackupListContainer {
+          FlexWeight: 1;
+          LayoutMode: TopScrolling;
+          ScrollbarStyle: $Common.@DefaultScrollbarStyle;
+          Padding: (Horizontal: 4);
+
+          Label #NoBackupsLabel {
+            Text: %client.mainMenu.worlds.backupManagement.noBackups;
+            Style: (
+              TextColor: #6b7a8a,
+              FontSize: 16,
+              HorizontalAlignment: Center,
+              Wrap: true
+            );
+          }
+        }
+      }
+    }
+  }
+
+  Group {
+    LayoutMode: Right;
+    Padding: (Top: 60);
+    Anchor: (Bottom: 50, Right: 50);
+
+    $Common.@SecondaryTextButton #RestoreDefaultWorldSettingsButton {
+      @Anchor = (MinWidth: 240, Right: 20);
+      @Text = %client.mainMenu.worlds.settings.restoreSettings;
+      @Sounds = $Sounds.@SaveSettings;
+    }
+
+    $Common.@PrimaryTextButton #SaveWorldSettingsButton {
+      @Anchor = (MinWidth: 240);
+      @Text = %client.mainMenu.worlds.saveWorldSettings;
+      @Sounds = $Sounds.@SaveSettings;
+    }
+
+    $Common.@PrimaryTextButton #ApplyWorldSettingsButton {
+      @Anchor = (MinWidth: 240);
+      @Text = %client.mainMenu.worlds.settings.applyWorldSettings;
+      @Sounds = $Sounds.@SaveSettings;
+    }
+  }
+}

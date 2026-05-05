@@ -1,0 +1,17 @@
+﻿{
+  "Id": "Lift",
+  "Description": "Lift all blocks up by one (duplicating the block) that are touching air, preserving the material.",
+  "Title": "Lift Blocks",
+  "Color": "blue",
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Schema": {
+    "Id": "lift"
+  }
+}

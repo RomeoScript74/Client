@@ -1,0 +1,66 @@
+{
+  "Id": "LoadIntFromToolArg",
+  "Description": "Load an integer (number) from an integer tool arg and apply it to a brush config field",
+  "Title": "Load Int From Tool Arg",
+  "Color": "blue",
+  "Content": [
+    {
+      "Id": "ArgName",
+      "Type": "SmallString",
+      "Options": {
+        "Description": "The name of the integer (number) tool arg to load the value from",
+        "Label": "Arg Name",
+        "Width": 150
+      }
+    },
+    {
+      "Id": "TargetField",
+      "Type": "Enum",
+      "Options": {
+        "Description": "The brush config field to set the value for",
+        "Label": "Target Field",
+        "Width": 120,
+        "Values": [
+          "Width",
+          "Height",
+          "Density",
+          "Thickness",
+          "OffsetX",
+          "OffsetY",
+          "OffsetZ"
+        ]
+      }
+    },
+    {
+      "Id": "Relative",
+      "Type": "Checkbox",
+      "Options": {
+        "Description": "When checked, adds the loaded value to the current field value instead of replacing it",
+        "Label": "Relative"
+      }
+    },
+    {
+      "Id": "Negate",
+      "Type": "Checkbox",
+      "Options": {
+        "Description": "When checked, turns the sign of the value to negative",
+        "Label": "Negate"
+      }
+    }
+  ],
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Schema": {
+    "Id": "loadint",
+    "ArgName": "ArgName",
+    "TargetField": "TargetField",
+    "Relative": "Relative",
+    "Negate": "Negate"
+  }
+}

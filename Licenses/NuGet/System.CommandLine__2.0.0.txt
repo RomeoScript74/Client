@@ -1,0 +1,12 @@
+Package: System.CommandLine
+Version: 2.0.0
+============================================================
+
+Authors: Microsoft
+Copyright: © Microsoft Corporation. All rights reserved.
+Project URL: https://github.com/dotnet/command-line-api
+License URL: https://licenses.nuget.org/MIT
+License: MIT
+
+Description:
+Support for parsing command lines, supporting both POSIX and Windows conventions and shell-agnostic command line completions.

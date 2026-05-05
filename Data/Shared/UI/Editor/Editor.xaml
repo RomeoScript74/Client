@@ -1,0 +1,77 @@
+<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:hy="clr-namespace:HytaleClient.UI.Common"
+    xmlns:local="clr-namespace:HytaleClient.AssetEditor.UI.Editor"
+    xmlns:noesis="clr-namespace:NoesisGUIExtensions"
+    UseLayoutRounding="True"
+    x:Name="Editor">
+    <Grid Background="{StaticResource Editor.Background.Root}">
+        <DockPanel
+            LastChildFill="false">
+            <StackPanel
+                Width="400"
+                DockPanel.Dock="Left" >
+
+                <!-- Asset packs -->
+                <Grid Height="200">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Label Content="Packs" />
+                    <ScrollViewer
+                        Margin="10"
+                        Grid.Row="1"
+                        VerticalScrollBarVisibility="Auto"
+                        HorizontalScrollBarVisibility="Disabled"
+                        Style="{StaticResource Style.ScrollViewerControl}">
+                        <ItemsControl ItemsSource="{Binding AssetPacks}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid>
+                                        <TextBlock Text="{Binding Name}" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+
+                <!-- Asset types -->
+                <Grid Height="400">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <Label Content="AssetTypes" />
+                    <ScrollViewer
+                        Grid.Row="1"
+                        Margin="10"
+                        VerticalScrollBarVisibility="Auto"
+                        HorizontalScrollBarVisibility="Disabled"
+                        Style="{StaticResource Style.ScrollViewerControl}">
+                        <ItemsControl ItemsSource="{Binding AssetTypes}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal"
+                                                Margin="0 0 0 3">
+                                        <Image
+                                            Source="{Binding IconPath}"
+                                            Width="22" />
+                                        <TextBlock
+                                            Text="{Binding Name}"
+                                            VerticalAlignment="Center"
+                                            Padding="4 0 0 0"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</UserControl>

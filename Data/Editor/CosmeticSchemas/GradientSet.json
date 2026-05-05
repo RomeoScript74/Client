@@ -1,0 +1,43 @@
+{
+  "$id": "https://schema.hytale.com/cosmetics/GradientSet.json",
+  "title": "Gradient Set",
+  "type": "object",
+  "properties": {
+    "Gradients": {
+      "type": "object",
+      "hytale": {
+        "uiCollapsedByDefault": false
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "BaseColor": {
+            "type": "array",
+            "hytale": {
+              "uiCollapsedByDefault": false,
+              "uiPropertyTitle": "Preview Color"
+            },
+            "description": "This is one or a combination of colors that will be displayed in the color selection UI.",
+            "items": {
+              "type": "string",
+              "hytale": { "type": "Color" }
+            }
+          },
+          "Texture": {
+            "type": "string",
+            "hytaleCommonAsset": {
+              "requiredExtension": "png",
+              "requiredRoots": [
+                "TintGradients/"
+              ]
+            },
+            "hytale": {
+              "uiPropertyTitle": "Gradient Texture"
+            },
+            "description": "A texture with a gradient that will be mapped to grayscale textures of models"
+          }
+        }
+      }
+    }
+  }
+}

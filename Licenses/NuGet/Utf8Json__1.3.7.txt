@@ -1,0 +1,9 @@
+Package: Utf8Json
+Version: 1.3.7
+============================================================
+
+Authors: neuecc
+Project URL: https://github.com/neuecc/Utf8Json/
+
+Description:
+Definitely Fastest and Zero Allocation JSON Serializer for C#(NET, .NET Core, Unity, Xamarin).

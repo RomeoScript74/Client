@@ -1,0 +1,99 @@
+$Common = "../../Common.ui";
+$Sounds = "../../Sounds.ui";
+
+Group {
+  Anchor: (Height: 88, Bottom: 8);
+  Background: (TexturePath: "../../Common/OptionBackgroundPatch.png", Border: 16);
+  LayoutMode: Left;
+
+  Group {
+    Anchor: (Width: 40);
+    Padding: (Left: 8);
+
+    Group #ModTypePackIcon {
+      Background: "IconMod.png";
+      Anchor: (Width: 24, Height: 24);
+      Visible: false;
+      TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+    }
+
+    Group #ModTypePluginIcon {
+      Background: "IconSettings.png";
+      Anchor: (Width: 24, Height: 24);
+      Visible: false;
+      TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+    }
+  }
+
+  Group #ModIcon {
+    Anchor: (Width: 88);
+
+    Group #ModIconImage {
+      Anchor: (Width: 72, Height: 72);
+      Background: (TexturePath: "../../Common/OptionBackgroundPatch.png", Border: 16);
+      Label #ModIconPlaceholder {
+        Style: (HorizontalAlignment: Center, VerticalAlignment: Center, TextColor: #6b8399, FontSize: 24);
+        Text: "?";
+      }
+    }
+  }
+
+  Group {
+    LayoutMode: Left;
+    FlexWeight: 1;
+    Padding: (Vertical: 8);
+
+    Group {
+      LayoutMode: Top;
+      Anchor: (MaxWidth: 300);
+      Padding: (Right: 8);
+
+      Label #ModName {
+        Anchor: (Height: 22);
+        Style: (VerticalAlignment: Center, TextColor: #c2d3de, FontSize: 18, RenderBold: true);
+      }
+
+      Label #ModAuthors {
+        Anchor: (Height: 18);
+        Style: (VerticalAlignment: Center, TextColor: #96a9be, FontSize: 13);
+      }
+
+      Label #ModVersion {
+        Anchor: (Height: 16);
+        Style: (VerticalAlignment: Center, TextColor: #6b7a8a, FontSize: 12);
+      }
+
+      Label #ModWebsite {
+        Anchor: (Height: 16);
+        Style: (VerticalAlignment: Center, TextColor: #6b7a8a, FontSize: 12);
+      }
+    }
+
+    Label #ModDescription {
+      FlexWeight: 1;
+      Style: (TextColor: #6b7a8a, FontSize: 14, Wrap: true, WrapMaxLines: 4);
+    }
+  }
+
+  Group {
+    Anchor: (Width: 130, Right: 8);
+
+    Label #ModServerVersion {
+      Style: (HorizontalAlignment: Center, VerticalAlignment: Center, TextColor: #6b7a8a, FontSize: 13);
+    }
+
+    Group #ModVersionWarningIcon {
+      Background: "../../Common/Settings/IconWarning.png";
+      Anchor: (Width: 20, Height: 20, Bottom: 6);
+      Visible: false;
+      TextTooltipStyle: $Common.@ButtonTextTooltipStyle;
+    }
+  }
+
+  CheckBox #EnabledCheckBox {
+    Anchor: (Width: 22, Height: 22, Right: 40);
+    Background: (TexturePath: "../../Common/CheckBoxFrame.png", Border: 7);
+    Padding: (Full: 4);
+    Style: $Common.@DefaultCheckBoxStyle;
+  }
+}

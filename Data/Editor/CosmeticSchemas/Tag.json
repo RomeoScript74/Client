@@ -1,0 +1,19 @@
+{
+  "$id": "https://schema.hytale.com/cosmetics/Tag.json",
+  "title": "Tag",
+  "type": "object",
+  "properties": {
+    "Id": {
+      "type": "string"
+    },
+    "NameKey": {
+      "type": "string"
+    },
+    "DisplayOrder": {
+      "type": "number"
+    },
+    "Icon": {
+      "type": "string"
+    }
+  }
+}

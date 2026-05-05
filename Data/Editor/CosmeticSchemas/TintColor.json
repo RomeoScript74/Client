@@ -1,0 +1,19 @@
+{
+  "$id": "https://schema.hytale.com/cosmetics/TintColor.json",
+  "title": "Tint Color",
+  "type": "object",
+  "properties": {
+    "BaseColor": {
+      "type": "array",
+      "hytale": {
+        "uiCollapsedByDefault": false,
+        "uiPropertyTitle": "Preview Color"
+      },
+      "description": "This is one or a combination of colors that will be displayed in the color selection UI.",
+      "items": {
+        "type": "string",
+        "hytale": { "type": "Color" }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+$Common = "../../Common.ui";
+
+Group {
+  Anchor: (Height: 40, Bottom: 12);
+  Background: (Color: #5865F2(0.4));
+  LayoutMode: Left;
+  Padding: (Left: 12, Right: 12);
+
+  Group {
+    Background: (TexturePath: "DiscordIcon.png");
+    Anchor: (Width: 28, Height: 22, Right: 10);
+  }
+
+  Label #Message {
+    Style: (VerticalAlignment: Center, TextColor: #96a9be, FontSize: 16, RenderBold: true);
+  }
+}

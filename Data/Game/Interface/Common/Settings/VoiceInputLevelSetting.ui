@@ -1,0 +1,26 @@
+$Common = "../../Common.ui";
+
+Group {
+  Anchor: (Height: 44, Bottom: 8);
+  Background: (TexturePath: "../../Common/OptionBackgroundPatch.png", Border: 16);
+  LayoutMode: Left;
+
+  Label #Name {
+    Anchor: (Left: 16);
+    Style: (VerticalAlignment: Center, TextColor: #96a9be, RenderUppercase: false, FontSize: 18);
+  }
+
+  Group {
+    FlexWeight: 1;
+  }
+
+  Group {
+    Anchor: (Width: 270, Height: 8, Right: 10);
+    Background: (TexturePath: "../../Common/SliderBackground.png", Border: 2);
+
+    ProgressBar #LevelMeter {
+      Anchor: (Full: 0);
+      Bar: (Color: #4a9eff);
+    }
+  }
+}

@@ -1,0 +1,16 @@
+NoesisGUI
+=========
+
+NoesisGUI is a commercial GUI middleware SDK developed by Noesis Technologies.
+
+License: Proprietary commercial license
+Website: https://www.noesisengine.com/
+Licensing: https://www.noesisengine.com/licensing
+
+This software is used under a commercial license agreement between
+Hypixel Studios Canada inc. and Noesis Technologies.
+
+For license terms, please refer to the End User License Agreement (EULA)
+available at: https://www.noesisengine.com/legal/eula
+
+Copyright (c) Noesis Technologies. All rights reserved.

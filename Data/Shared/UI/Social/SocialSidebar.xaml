@@ -1,0 +1,485 @@
+<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:social="clr-namespace:HytaleClient.UI.Social"
+    xmlns:hy="clr-namespace:HytaleClient.UI.Common"
+    UseLayoutRounding="True">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="SocialSidebar.Resources.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+            <hy:BoolInvertConverter x:Key="BoolInvertConverter"/>
+
+            <!-- Tab button style matching design system TabItem.Small visual treatment -->
+            <Style x:Key="Style.Social.TabButton" TargetType="Button">
+                <Setter Property="Cursor" Value="Hand"/>
+                <Setter Property="Foreground" Value="{DynamicResource Color.TextPlaceholder}"/>
+                <Setter Property="FontFamily" Value="{DynamicResource Font.LexendBold}"/>
+                <Setter Property="FontSize" Value="{DynamicResource Font.Size.Medium}"/>
+                <Setter Property="FontWeight" Value="Bold"/>
+                <Setter Property="Template">
+                    <Setter.Value>
+                        <ControlTemplate TargetType="Button">
+                            <Border
+                                x:Name="TabBg"
+                                Background="Transparent"
+                                Height="48"
+                                Padding="24,0,24,0">
+                                <ContentPresenter
+                                    x:Name="TabContent"
+                                    TextElement.FontFamily="{TemplateBinding FontFamily}"
+                                    TextElement.FontSize="{TemplateBinding FontSize}"
+                                    TextElement.FontWeight="{TemplateBinding FontWeight}"
+                                    TextElement.Foreground="{TemplateBinding Foreground}"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"/>
+                            </Border>
+                            <ControlTemplate.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter TargetName="TabBg" Property="Background">
+                                        <Setter.Value>
+                                            <RadialGradientBrush SpreadMethod="Pad" RadiusY="0.8" RadiusX="0.5" GradientOrigin="0.5,1" Center="0.5,1">
+                                                <GradientStop Color="#4CEDAB34" Offset="0"/>
+                                                <GradientStop Color="Transparent" Offset="1"/>
+                                            </RadialGradientBrush>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Trigger>
+                                <Trigger Property="IsEnabled" Value="False">
+                                    <Setter TargetName="TabContent" Property="TextElement.Foreground"
+                                            Value="{DynamicResource Color.TextDisable}"/>
+                                    <Setter Property="Cursor" Value="Arrow"/>
+                                </Trigger>
+                            </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Foreground"
+                                Value="{DynamicResource Color.Text}"/>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <!-- Full-viewport container so context menus can render outside panel bounds -->
+    <Grid>
+        <!-- Click-away backdrop to close sidebar (disabled when panel is closed) -->
+        <Border Background="Transparent" IsHitTestVisible="{Binding IsOpen}">
+            <b:Interaction.Triggers>
+                <b:EventTrigger EventName="MouseLeftButtonDown">
+                    <b:InvokeCommandAction Command="{Binding CloseCommand}"/>
+                </b:EventTrigger>
+            </b:Interaction.Triggers>
+        </Border>
+
+        <!-- Sidebar panel with XAML-driven slide animation -->
+        <ContentControl HorizontalAlignment="Right" IsHitTestVisible="True">
+            <ContentControl.Template>
+                <ControlTemplate TargetType="ContentControl">
+                    <ControlTemplate.Resources>
+                        <Storyboard x:Key="Anim.Sidebar.SlideIn">
+                            <DoubleAnimation
+                                Storyboard.TargetName="PanelPresenter"
+                                Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.X)"
+                                To="0" Duration="0:0:0.25">
+                                <DoubleAnimation.EasingFunction>
+                                    <CubicEase EasingMode="EaseInOut"/>
+                                </DoubleAnimation.EasingFunction>
+                            </DoubleAnimation>
+                        </Storyboard>
+                        <Storyboard x:Key="Anim.Sidebar.SlideOut">
+                            <DoubleAnimation
+                                Storyboard.TargetName="PanelPresenter"
+                                Storyboard.TargetProperty="(UIElement.RenderTransform).(TranslateTransform.X)"
+                                To="451" Duration="0:0:0.2">
+                                <DoubleAnimation.EasingFunction>
+                                    <CubicEase EasingMode="EaseInOut"/>
+                                </DoubleAnimation.EasingFunction>
+                            </DoubleAnimation>
+                        </Storyboard>
+                    </ControlTemplate.Resources>
+
+                    <Border
+                        x:Name="PanelPresenter"
+                        Width="443"
+                        Background="{StaticResource Social.PanelBackground}">
+                        <Border.RenderTransform>
+                            <TranslateTransform X="451"/>
+                        </Border.RenderTransform>
+
+                        <Border
+                            x:Name="PanelRoot"
+                            Background="Transparent">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="100"/>  <!-- Header -->
+                                    <RowDefinition Height="48"/>   <!-- Tab bar -->
+                                    <RowDefinition Height="*"/>    <!-- Content -->
+                                </Grid.RowDefinitions>
+
+                            <!-- Header -->
+                            <Border
+                                Grid.Row="0"
+                                Background="Transparent"
+                                Padding="16,0,16,0">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="70"/>
+                                        <ColumnDefinition Width="16"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <!-- Header avatar -->
+                                    <Border
+                                        Grid.Column="0"
+                                        Width="70" Height="70"
+                                        CornerRadius="35"
+                                        BorderThickness="3"
+                                        BorderBrush="{DynamicResource Color.Border.Player.ProfilePicture}"
+                                        Background="{StaticResource Social.AvatarBackground}">
+                                        <Border CornerRadius="32">
+                                            <Border.Background>
+                                                <ImageBrush
+                                                    ImageSource="{Binding HeaderAvatar}"
+                                                    Stretch="UniformToFill"/>
+                                            </Border.Background>
+                                        </Border>
+                                    </Border>
+
+                                    <!-- Username + subtitle -->
+                                    <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                                        <TextBlock
+                                            Text="{Binding HeaderUsername}"
+                                            FontFamily="{DynamicResource Font.Family.Display}"
+                                            FontSize="{DynamicResource Font.Size.Heading}"
+                                            FontWeight="ExtraBold"
+                                            Foreground="{DynamicResource Color.Text}"
+                                            TextTrimming="CharacterEllipsis"/>
+                                        <TextBlock
+                                            Text="{Binding HeaderSubtitle}"
+                                            FontFamily="{DynamicResource Font.Family.Body}"
+                                            FontSize="{DynamicResource Font.Size.Default}"
+                                            Foreground="{DynamicResource Color.TextPlaceholder}"
+                                            TextTrimming="CharacterEllipsis"
+                                            Margin="0,2,0,0"/>
+                                    </StackPanel>
+
+                                    <!-- Close button -->
+                                    <Button
+                                        Grid.Column="3"
+                                        Width="32" Height="32"
+                                        Padding="0"
+                                        Command="{Binding CloseCommand}"
+                                        Style="{DynamicResource Style.Button.Hint}"
+                                        Cursor="Hand"
+                                        VerticalAlignment="Top"
+                                        Margin="0,16,0,0">
+                                        <Image
+                                            Source="../Textures/Icons/IconExit.png"
+                                            Width="14" Height="14"
+                                            Stretch="Uniform"/>
+                                    </Button>
+                                </Grid>
+                            </Border>
+
+                            <!-- Tab bar -->
+                            <Grid Grid.Row="1" Margin="0,0,4,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <!-- LOCAL tab (always visible, greyed out when not in-game) -->
+                                <Button
+                                    Grid.Column="0"
+                                    Content="LOCAL"
+                                    Command="{Binding SwitchToLocalCommand}"
+                                    IsEnabled="{Binding IsLocalTabEnabled}">
+                                    <Button.Style>
+                                        <Style TargetType="Button" BasedOn="{StaticResource Style.Social.TabButton}">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding IsLocalTabActive}" Value="True">
+                                                    <Setter Property="Foreground"
+                                                            Value="{DynamicResource Color.TextSelected}"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Button.Style>
+                                </Button>
+
+                                <!-- ONLINE tab -->
+                                <Button
+                                    Grid.Column="1"
+                                    Content="ONLINE"
+                                    Command="{Binding SwitchToOnlineCommand}">
+                                    <Button.Style>
+                                        <Style TargetType="Button" BasedOn="{StaticResource Style.Social.TabButton}">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding IsOnlineTabActive}" Value="True">
+                                                    <Setter Property="Foreground"
+                                                            Value="{DynamicResource Color.TextSelected}"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Button.Style>
+                                </Button>
+
+                                <!-- Shared sliding tab indicator -->
+                                <ContentControl Grid.ColumnSpan="2" IsHitTestVisible="False">
+                                    <ContentControl.Template>
+                                        <ControlTemplate TargetType="ContentControl">
+                                            <ControlTemplate.Resources>
+                                                <!-- Tab indicator slides by half the grid width (panel 443px - 4px margin = 439px, half ≈ 219px) -->
+                                                <Storyboard x:Key="Anim.Tab.ToOnline">
+                                                    <DoubleAnimation
+                                                        Storyboard.TargetName="TabIndicator"
+                                                        Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(TranslateTransform.X)"
+                                                        To="219" Duration="0:0:0.2">
+                                                        <DoubleAnimation.EasingFunction>
+                                                            <CubicEase EasingMode="EaseInOut"/>
+                                                        </DoubleAnimation.EasingFunction>
+                                                    </DoubleAnimation>
+                                                </Storyboard>
+                                                <Storyboard x:Key="Anim.Tab.ToLocal">
+                                                    <DoubleAnimation
+                                                        Storyboard.TargetName="TabIndicator"
+                                                        Storyboard.TargetProperty="(UIElement.RenderTransform).(TransformGroup.Children)[1].(TranslateTransform.X)"
+                                                        To="0" Duration="0:0:0.2">
+                                                        <DoubleAnimation.EasingFunction>
+                                                            <CubicEase EasingMode="EaseInOut"/>
+                                                        </DoubleAnimation.EasingFunction>
+                                                    </DoubleAnimation>
+                                                </Storyboard>
+                                            </ControlTemplate.Resources>
+
+                                                <Border
+                                                    x:Name="TabIndicator"
+                                                    Height="3"
+                                                    VerticalAlignment="Bottom"
+                                                    HorizontalAlignment="Left"
+                                                    Margin="80,0,0,0"
+                                                    Width="60"
+                                                Background="{DynamicResource Color.TextSelected}"
+                                                CornerRadius="1.5,1.5,0,0"
+                                                RenderTransformOrigin="0.5,0.5">
+                                                <Border.RenderTransform>
+                                                    <TransformGroup>
+                                                        <ScaleTransform ScaleX="1.1"/>
+                                                        <TranslateTransform X="219"/>
+                                                    </TransformGroup>
+                                                </Border.RenderTransform>
+                                            </Border>
+
+                                            <ControlTemplate.Triggers>
+                                                <DataTrigger Binding="{Binding IsOnlineTabActive}" Value="True">
+                                                    <DataTrigger.EnterActions>
+                                                        <BeginStoryboard Storyboard="{StaticResource Anim.Tab.ToOnline}"/>
+                                                    </DataTrigger.EnterActions>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding IsOnlineTabActive}" Value="False">
+                                                    <DataTrigger.EnterActions>
+                                                        <BeginStoryboard Storyboard="{StaticResource Anim.Tab.ToLocal}"/>
+                                                    </DataTrigger.EnterActions>
+                                                </DataTrigger>
+                                            </ControlTemplate.Triggers>
+                                        </ControlTemplate>
+                                    </ContentControl.Template>
+                                </ContentControl>
+                            </Grid>
+
+                            <!-- Content -->
+                            <ScrollViewer
+                                Grid.Row="2"
+                                Style="{StaticResource Style.ScrollViewerControl.Overlap}"
+                                VerticalScrollBarVisibility="Hidden"
+                                HorizontalScrollBarVisibility="Disabled"
+                                CanContentScroll="False"
+                                PanningMode="VerticalOnly">
+
+                                <Grid Margin="0">
+                                    <!-- LOCAL tab content -->
+                                    <StackPanel
+                                        Visibility="{Binding IsLocalTabActive, Converter={StaticResource BooleanToVisibilityConverter}}">
+
+                                        <!-- GROUP section on LOCAL tab -->
+                                        <StackPanel
+                                            HorizontalAlignment="Stretch"
+                                            Visibility="{Binding Party.IsInParty, Converter={StaticResource BooleanToVisibilityConverter}}">
+
+                                            <!-- GROUP header -->
+                                            <Border
+                                                    Height="44"
+                                                    HorizontalAlignment="Stretch"
+                                                    Background="{DynamicResource Color.BackgroundExpander}"
+                                                    Padding="16,0,16,0">
+                                                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                                    <Image
+                                                        Source="../Textures/Icons/IconGroupLeader.png"
+                                                        Width="18" Height="18"
+                                                        Stretch="Uniform"
+                                                        Margin="0,0,8,0"/>
+                                                    <TextBlock
+                                                        FontFamily="{DynamicResource Font.Family.Display}"
+                                                        FontSize="{DynamicResource Font.Size.Tabs}"
+                                                        Foreground="{DynamicResource Color.Text}"
+                                                        VerticalAlignment="Center">
+                                                        <TextBlock.Text>
+                                                            <hy:LocExtension ResourceKey="client.ui.social.header.group">
+                                                                <hy:LocExtension.Params>
+                                                                    <hy:LocParam Key="count" Binding="Party.GroupCount" />
+                                                                </hy:LocExtension.Params>
+                                                            </hy:LocExtension>
+                                                        </TextBlock.Text>
+                                                    </TextBlock>
+                                                </StackPanel>
+                                            </Border>
+
+                                            <!-- Party invites (with accept/decline) -->
+                                            <ItemsControl ItemsSource="{Binding Party.Invites}"/>
+
+                                            <!-- Confirmed party members -->
+                                            <ItemsControl ItemsSource="{Binding Party.Members}"/>
+
+                                        </StackPanel>
+
+                                        <!-- IN YOUR WORLD section -->
+                                        <Expander
+                                            Template="{DynamicResource Template.Expander}"
+                                            IsExpanded="{Binding IsLocalPlayersSectionExpanded}"
+                                            ExpandDirection="Down">
+                                            <Expander.Header>
+                                                <hy:LocExtension ResourceKey="client.ui.social.header.inYourWorld">
+                                                    <hy:LocExtension.Params>
+                                                        <hy:LocParam Key="count" Binding="LocalPlayersCount" />
+                                                    </hy:LocExtension.Params>
+                                                </hy:LocExtension>
+                                            </Expander.Header>
+                                            <ItemsControl ItemsSource="{Binding LocalPlayers}"/>
+                                        </Expander>
+                                    </StackPanel>
+
+                                    <!-- ONLINE tab content -->
+                                    <StackPanel
+                                        Visibility="{Binding IsOnlineTabActive, Converter={StaticResource BooleanToVisibilityConverter}}">
+
+                                        <!-- Party section -->
+                                        <StackPanel
+                                            HorizontalAlignment="Stretch"
+                                            Visibility="{Binding Party.IsInParty, Converter={StaticResource BooleanToVisibilityConverter}}">
+
+                                            <Border
+                                                    Height="44"
+                                                    HorizontalAlignment="Stretch"
+                                                    Background="{DynamicResource Color.BackgroundExpander}"
+                                                    Padding="16,0,16,0">
+                                                <Grid>
+                                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                                        <Image
+                                                            Source="../Textures/Icons/IconGroupLeader.png"
+                                                            Width="18" Height="18"
+                                                            Stretch="Uniform"
+                                                            Margin="0,0,8,0"/>
+                                                        <TextBlock
+                                                            Text="PARTY"
+                                                            FontFamily="{DynamicResource Font.Family.Display}"
+                                                            FontSize="{DynamicResource Font.Size.Tabs}"
+                                                            Foreground="{DynamicResource Color.Text}"
+                                                            VerticalAlignment="Center"/>
+                                                    </StackPanel>
+                                                    <Button
+                                                        HorizontalAlignment="Right"
+                                                        Command="{Binding Party.LeavePartyCommand}"
+                                                        Style="{DynamicResource Style.Button.Hint}"
+                                                        Width="32" Height="32"
+                                                        Padding="0"
+                                                        Cursor="Hand">
+                                                        <Path Data="{StaticResource Social.Icon.Dismiss}"
+                                                              Width="14" Height="14"
+                                                              Fill="#BEC6D9"
+                                                              Stretch="Uniform"/>
+                                                    </Button>
+                                                </Grid>
+                                            </Border>
+
+                                            <ItemsControl ItemsSource="{Binding Party.Members}"/>
+                                        </StackPanel>
+
+                                        <!-- Party invites -->
+                                        <Expander
+                                            Template="{DynamicResource Template.Expander}"
+                                            IsExpanded="{Binding Party.IsInvitesSectionExpanded}"
+                                            ExpandDirection="Down"
+                                            Visibility="{Binding Party.HasInvites, Converter={StaticResource BooleanToVisibilityConverter}}">
+                                            <Expander.Header>
+                                                <hy:LocExtension ResourceKey="client.ui.social.header.partyInvites">
+                                                    <hy:LocExtension.Params>
+                                                        <hy:LocParam Key="count" Binding="Party.InvitesCount" />
+                                                    </hy:LocExtension.Params>
+                                                </hy:LocExtension>
+                                            </Expander.Header>
+                                            <ItemsControl ItemsSource="{Binding Party.Invites}"/>
+                                        </Expander>
+
+                                        <!-- Friend Requests -->
+                                        <Expander
+                                            Template="{DynamicResource Template.Expander}"
+                                            IsExpanded="{Binding IsFriendRequestsSectionExpanded}"
+                                            ExpandDirection="Down"
+                                            Visibility="{Binding HasFriendRequests, Converter={StaticResource BooleanToVisibilityConverter}}">
+                                            <Expander.Header>
+                                                <hy:LocExtension ResourceKey="client.ui.social.header.friendRequests">
+                                                    <hy:LocExtension.Params>
+                                                        <hy:LocParam Key="count" Binding="FriendRequestsCount" />
+                                                    </hy:LocExtension.Params>
+                                                </hy:LocExtension>
+                                            </Expander.Header>
+                                            <ItemsControl ItemsSource="{Binding FriendRequests}"/>
+                                        </Expander>
+
+                                        <!-- Friends -->
+                                        <Expander
+                                            Template="{DynamicResource Template.Expander}"
+                                            IsExpanded="{Binding IsFriendsSectionExpanded}"
+                                            ExpandDirection="Down">
+                                            <Expander.Header>
+                                                <hy:LocExtension ResourceKey="client.ui.social.header.friends">
+                                                    <hy:LocExtension.Params>
+                                                        <hy:LocParam Key="count" Binding="FriendsCount" />
+                                                    </hy:LocExtension.Params>
+                                                </hy:LocExtension>
+                                            </Expander.Header>
+                                            <ItemsControl ItemsSource="{Binding Friends}"/>
+                                        </Expander>
+                                    </StackPanel>
+                                </Grid>
+                            </ScrollViewer>
+                        </Grid>
+                        </Border>
+                    </Border>
+
+                    <ControlTemplate.Triggers>
+                        <DataTrigger Binding="{Binding IsOpen}" Value="True">
+                            <DataTrigger.EnterActions>
+                                <BeginStoryboard Storyboard="{StaticResource Anim.Sidebar.SlideIn}"/>
+                            </DataTrigger.EnterActions>
+                        </DataTrigger>
+                        <DataTrigger Binding="{Binding IsOpen}" Value="False">
+                            <DataTrigger.EnterActions>
+                                <BeginStoryboard Storyboard="{StaticResource Anim.Sidebar.SlideOut}"/>
+                            </DataTrigger.EnterActions>
+                        </DataTrigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </ContentControl.Template>
+        </ContentControl>
+    </Grid>
+</UserControl>

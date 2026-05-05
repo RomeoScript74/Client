@@ -1,0 +1,17 @@
+﻿{
+  "Id": "Delete",
+  "Description": "Remove all blocks and fluids in the area.",
+  "Title": "Delete Blocks",
+  "Color": "blue",
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Schema": {
+    "Id": "delete"
+  }
+}

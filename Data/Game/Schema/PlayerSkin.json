@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "PlayerSkin.json",
+  "title": "Player Skin Configuration",
+  "description": "Schema for player skin configurations",
+  "type": "object",
+  "required": [
+    "bodyCharacteristic",
+    "underwear",
+    "face",
+    "ears",
+    "mouth",
+    "eyes"
+  ],
+  "properties": {
+    "bodyCharacteristic": {
+      "$ref": "#/$defs/characterPartId",
+      "description": "Body characteristic including skin tone. Format: partId.colorId or partId.colorId.variantId"
+    },
+    "underwear": {
+      "$ref": "#/$defs/characterPartId",
+      "description": "Underwear part identifier"
+    },
+    "face": {
+      "type": "string",
+      "description": "Face body part identifier"
+    },
+    "ears": {
+      "type": "string",
+      "description": "Ears body part identifier"
+    },
+    "mouth": {
+      "type": "string",
+      "description": "Mouth body part identifier"
+    },
+    "eyes": {
+      "$ref": "#/$defs/characterPartId",
+      "description": "Eyes part identifier with color"
+    },
+    "haircut": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional haircut part identifier"
+    },
+    "facialHair": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional facial hair part identifier"
+    },
+    "eyebrows": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional eyebrows part identifier"
+    },
+    "pants": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional pants part identifier"
+    },
+    "overpants": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional overpants/outer leg wear part identifier"
+    },
+    "undertop": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional undertop/undershirt part identifier"
+    },
+    "overtop": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional overtop/outer shirt part identifier"
+    },
+    "shoes": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional shoes part identifier"
+    },
+    "headAccessory": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional head accessory part identifier (hats, helmets, etc.)"
+    },
+    "faceAccessory": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional face accessory part identifier (glasses, masks, etc.)"
+    },
+    "earAccessory": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional ear accessory part identifier (earrings, etc.)"
+    },
+    "skinFeature": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional skin feature part identifier (tattoos, markings, etc.)"
+    },
+    "gloves": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional gloves part identifier"
+    },
+    "cape": {
+      "$ref": "#/$defs/nullableCharacterPartId",
+      "description": "Optional cape part identifier"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "characterPartId": {
+      "type": "string",
+      "pattern": "^^[^.]+\\.[^.]+(?:\\.[^.]+)?$",
+      "description": "Character part identifier in format: partId.colorId or partId.colorId.variantId",
+      "examples": [
+        "body_01.tone_light",
+        "hair_curly.brown.short"
+      ]
+    },
+    "nullableCharacterPartId": {
+      "oneOf": [
+        { "$ref": "#/$defs/characterPartId" },
+        { "type": "null" }
+      ],
+      "description": "Optional character part identifier, can be null or absent"
+    }
+  }
+}

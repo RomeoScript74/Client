@@ -1,0 +1,41 @@
+﻿{
+  "Id": "JumpIfCompare",
+  "Title": "Jump If Int Comparison",
+  "Description": "Jump to a node based on a conditional using the brush data.",
+  "Color": "purple",
+  "Content": [
+    {
+      "Id": "StoredIndexName",
+      "Type": "SmallString",
+      "Options": {
+        "Description": "The index to jump to.",
+        "Label": "Stored Index Name",
+        "Width": 150
+      }
+    }
+  ],
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Outputs": [
+    {
+      "Id": "ComparisonPin",
+      "Type": "Comparison",
+      "Multiple": true,
+      "Color": "purple"
+    }
+  ],
+  "Schema": {
+    "Id": "jumpifcompare",
+    "Comparisons$Pin": {
+      "node": "BrushConfigIntegerComparison",
+      "pin": "ComparisonPin"
+    },
+    "StoredIndexName": "StoredIndexName"
+  }
+}

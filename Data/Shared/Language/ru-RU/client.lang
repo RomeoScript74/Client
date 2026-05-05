@@ -1,0 +1,2936 @@
+# === assetEditor ===
+assetEditor.launching = Запуск редактора ресурсов
+assetEditor.mainMenu.connection.connecting = Подключение к серверу…
+assetEditor.mainMenu.connection.authenticating = Аутентификация…
+assetEditor.mainMenu.title = Открыть редактор
+assetEditor.mainMenu.cosmeticsEditor = Косметика
+assetEditor.mainMenu.servers = Серверы
+assetEditor.mainMenu.disconnectionContainer.title = Разорвано соединение с сервером!
+assetEditor.mainMenu.disconnectionContainer.reconnect = Переподключиться
+assetEditor.mainMenu.connection.error.failedAuthentication = Ошибка аутентификации на сервере
+assetEditor.mainMenu.connection.error.failedToEstablishConnection = Не удалось установить соединение с сервером
+assetEditor.mainMenu.settingsButton = Настройки
+nodeEditor.launching = Запуск редактора узлов
+
+assetEditor.settings.title = Настройки
+
+assetEditor.settings.setting.diagnosticMode = Режим диагностики
+assetEditor.settings.setting.useSystemLanguage = Использовать системный язык
+assetEditor.settings.setting.language = Язык
+assetEditor.settings.setting.fullscreen = Полноэкранный режим
+assetEditor.settings.setting.exportPath = Папка экспорта
+assetEditor.settings.setting.exportPath.dialogTitle = Выбрать папку экспорта
+assetEditor.settings.setting.exportPath.dialogConfirmationButton = Выбрать как папку экспорта
+
+assetEditor.mainMenu.errors.failedToSaveServerList = Не удалось сохранить список серверов
+
+assetEditor.mainMenu.serverModal.titleAdd = Добавить сервер
+assetEditor.mainMenu.serverModal.titleEdit = Редактировать сервер
+assetEditor.mainMenu.serverModal.titleRemove = Удалить сервер
+assetEditor.mainMenu.serverModal.errors.enterName = Пожалуйста, укажите название
+assetEditor.mainMenu.serverModal.errors.enterHostname = Пожалуйста, введите имя хоста
+assetEditor.mainMenu.serverModal.errors.nameAlreadyInUse = Это название уже используется.
+assetEditor.mainMenu.serverModal.errors.enterPort = Пожалуйста, введите порт
+assetEditor.mainMenu.serverModal.errors.invalidPort = Порт недействителен
+
+assetEditor.mainMenu.removeServerModal.title = Удалить из списка сервер «{serverName}»?
+
+assetEditor.ipcServerConfirmation.title = Присоединиться к серверу?
+assetEditor.ipcServerConfirmation.description = Вы действительно хотите отключиться от этого сервера и подключиться к «{serverName}»?
+
+assetEditor.assetBrowser.searchAssetsPlaceholder = Поиск ресурсов
+assetEditor.assetBrowser.findAsset = Найти ресурс
+assetEditor.assetBrowser.delete = Удалить
+assetEditor.assetBrowser.rename = Переименовать
+assetEditor.assetBrowser.duplicate = Дублировать
+assetEditor.assetBrowser.findInFolder = Искать в папке
+assetEditor.assetBrowser.copyPath = Копировать путь
+assetEditor.assetBrowser.showInFinder = Показать в поиске
+assetEditor.assetBrowser.showInExplorer = Показать в проводнике
+assetEditor.assetBrowser.createInFolder = Создать {assetType} в папке
+assetEditor.assetBrowser.createAssetInFolder = Создать ресурс в папке
+assetEditor.assetBrowser.createFolder = Создать папку
+assetEditor.assetBrowser.create = Создать {assetType}
+assetEditor.assetBrowser.tabs.cosmetics = Косметика
+assetEditor.assetBrowser.tabs.server = Сервер
+assetEditor.assetBrowser.tabs.common = Общее
+assetEditor.assetBrowser.tooltips.collapseAll = Свернуть все папки
+assetEditor.assetBrowser.tooltips.createNewAsset = Создать новый ресурс
+assetEditor.assetBrowser.tooltips.filter = Фильтр
+assetEditor.assetBrowser.export = Экспортировать ресурс
+assetEditor.assetBrowser.exportAndDiscard = Экспортировать ресурс и отменить
+assetEditor.assetBrowser.discard = Отменить изменения
+
+assetEditor.changeConfirmationModal.title = Необходимо подтверждение
+assetEditor.changeConfirmationModal.text = Изменение этого значения удалит некоторые существующие свойства.
+
+assetEditor.assetReferenceOrInlineEditor.useExisting = Открыть существующий
+assetEditor.assetReferenceOrInlineEditor.createEmbedded = Создать встроенный
+assetEditor.assetReferenceOrInlineEditor.reference = Ссылка на {assetType}
+
+assetEditor.assetDropdownEditor.openAssetTooltip = Открыть ресурс в новой вкладке
+assetEditor.assetDropdownEditor.createAssetTooltip = Создать и назначить новый {assetType}
+
+assetEditor.listEditor.empty = Список пуст
+assetEditor.listEditor.header = Количество записей: {count}
+assetEditor.mapEditor.empty = Этот массив пуст
+assetEditor.mapEditor.header = Количество массивов: {count}
+
+assetEditor.jsonObjectEditor.json = JSON
+assetEditor.jsonObjectEditor.jsonParseError = JSON: Ошибка парсинга
+
+assetEditor.changelogModal.newVersion = Новое
+assetEditor.changelogModal.title = Что нового
+
+assetEditor.backends.local = Редактирование: Локальные ресурсы
+assetEditor.backends.server = Редактирование: ресурсы сервера
+assetEditor.backends.tooltip = Нажмите, чтобы открыть папку экспорта
+
+assetEditor.mode.editor = Редактор
+assetEditor.mode.source = Источник
+
+assetEditor.editor.searchProperties = Поиск свойств
+
+assetEditor.property.title = Свойство «{name}»
+assetEditor.property.remove = Удалить
+assetEditor.property.renameKey = Переименовать ключ
+assetEditor.property.moveDown = Переместить вниз
+assetEditor.property.moveUp = Переместить вверх
+assetEditor.property.createEmbeddedAsset = Конвертировать во встроенный ресурс
+assetEditor.property.createDedicatedAsset = Конвертировать в выделенный ресурс
+assetEditor.property.collapseAllEntries = Свернуть все записи
+assetEditor.property.uncollapseAllEntries = Развернуть все записи
+assetEditor.property.openAssetInNewTab = Открыть ресурс в новой вкладке
+assetEditor.property.copyAndReferenceAsset = Скопировать и ссылаться на ресурс
+assetEditor.property.createAndReferenceAsset = Создать и ссылаться на ресурс
+assetEditor.property.insertSiblingBefore = Вставить перед
+assetEditor.property.insertSiblingAfter = Вставить после
+assetEditor.property.list = Список
+assetEditor.property.map = Массив
+assetEditor.property.copyValue = Копировать значение
+assetEditor.property.pasteValue = Вставить значение
+assetEditor.property.map.insertLabel = Вставить
+assetEditor.property.errors.keyAlreadyExists = Этот ключ уже используется
+
+assetEditor.property.tooltip.arrayItem = Индекс: {index}
+assetEditor.property.tooltip.mapItem = Ключ: {key}
+assetEditor.property.tooltip.inheritedProperty = Унаследовано от {asset} => {value}
+assetEditor.property.tooltip.listEntries = Количество записей: {count}
+assetEditor.property.tooltip.objectEntries = Количество объектов: {count}
+
+assetEditor.configEditor.button.collapseAll = Свернуть всё
+assetEditor.configEditor.button.expandAll = Развернуть всё
+assetEditor.configEditor.button.showDefinedProperties = Показывать только заданные свойства
+assetEditor.configEditor.button.quickInspect = Быстрая проверка
+
+assetEditor.sourceEditor.apply = Применить изменения
+assetEditor.sourceEditor.discard = Отменить изменения
+assetEditor.sourceEditor.unsavedChangesModal.title = Несохранённые изменения
+assetEditor.sourceEditor.unsavedChangesModal.text = В редакторе кода есть несохранённые изменения. Вы уверены, что хотите продолжить?
+assetEditor.sourceEditor.unsavedChangesModal.discardChanges = Отменить изменения
+
+assetEditor.assetSelector.findAsset = Найти ресурс…
+
+assetEditor.fileSelector.placeholder = Выбрать файл
+assetEditor.fileSelector.filesSelected = Файлов выбрано: {count}
+assetEditor.fileSelector.findFile = Найти файл…
+assetEditor.fileSelector.createDirectory = Создать папку
+assetEditor.fileSelector.newDirectoryNamePlaceholder = Название новой папки…
+
+assetEditor.timelineEditor.insertAt = Вставить значение в {hour}
+assetEditor.timelineEditor.updateAt = Час: {hour}\n\
+\n\
+Нажмите ПКМ для удаления
+
+assetEditor.modal.applyChangesLocally = Также применить изменения локально
+
+assetEditor.deleteAssetModal.title = Удалить ресурс?
+assetEditor.deleteAssetModal.text = Вы уверены, что хотите удалить «{assetId}»?
+assetEditor.deleteAssetModal.confirmButton = Удалить
+
+assetEditor.deleteDirectoryModal.title = Удалить папку?
+assetEditor.deleteDirectoryModal.text = Вы уверены, что хотите удалить «{path}»?
+assetEditor.deleteDirectoryModal.confirmButton = Удалить
+
+assetEditor.keyModal.renameTitle = Переименовать ключ
+assetEditor.keyModal.insertTitle = Вставить ключ
+assetEditor.keyModal.renameButton = Переименовать
+assetEditor.keyModal.insertButton = Вставить
+assetEditor.keyModal.errors.existingKey = Запись с таким ключом уже существует!
+assetEditor.keyModal.errors.invalidProperty = Некорректное свойство
+assetEditor.keyModal.errors.fieldEmpty = Пожалуйста, введите новый ключ!
+
+assetEditor.iconExporterModal.export = Сохранить иконку
+assetEditor.iconExporterModal.reset = Восстановить значения по умолчанию
+assetEditor.iconExporterModal.previewZoom = Масштабирование предпросмотра
+assetEditor.iconExporterModal.rotationX = Вращение по оси X
+assetEditor.iconExporterModal.rotationY = Вращение по оси Y
+assetEditor.iconExporterModal.rotationZ = Вращение по оси Z
+assetEditor.iconExporterModal.translationX = Позиция X
+assetEditor.iconExporterModal.translationY = Позиция Y
+assetEditor.iconExporterModal.scale = Размер
+assetEditor.iconExporterModal.errors.invalidConfig = Этот предмет некорректно настроен для отображения предварительного просмотра
+
+assetEditor.renameModal.titleAsset = Переименовать ресурс
+assetEditor.renameModal.titleFolder = Переименовать папку
+assetEditor.renameModal.renameButton = Переименовать
+assetEditor.renameModal.newId = Новый ID
+assetEditor.renameModal.newName = Новое имя
+assetEditor.renameModal.errors.invalidId = Пожалуйста, введите действительный ID. ID может содержать только буквы, числа и символ «_» для обозначения различных категорий идентификаторов.
+assetEditor.renameModal.warning = Предупреждение: переименование ресурса не изменит ссылки на него в других файлах JSON. Это действие может сломать другие ресурсы.
+
+assetEditor.idValidation.empty = Поле ID не может быть пустым
+assetEditor.idValidation.minLength = ID должен состоять как минимум из {count} {count, plural, one {символа} few {символов} other {символов}}
+assetEditor.idValidation.maxLength = ID не может состоять из более чем {count} {count, plural, one {символа} few {символов} other {символов}}
+assetEditor.idValidation.onlyLettersAndDigits = ID может содержать только буквы и цифры
+assetEditor.idValidation.firstUppercase = Первая буква ID или буква после нижнего подчеркивания должна быть заглавной
+assetEditor.idValidation.firstLetter = Первый символ ID или символ после нижнего подчеркивания должен быть буквой
+assetEditor.idValidation.underscoreEmpty = ID не может начинаться или заканчиваться нижним подчёркиванием, а также за нижним подчёркиванием не может следовать другое нижнее подчёркивание
+
+assetEditor.createAssetModal.title = Создать новый ресурс {assetType}
+assetEditor.createAssetModal.assetPack = Набор ресурсов
+assetEditor.createAssetModal.assetType = Тип ресурса
+assetEditor.createAssetModal.folder = Папка
+assetEditor.createAssetModal.assetId = Уникальный ID ресурса
+assetEditor.createAssetModal.assetIdHelp = Допустимые символы: A-Z 0-9 _\nНапример: Wood_Ash_Roots, Zone3_Cloudy_Medium, Battleaxe_Swing_Left
+assetEditor.createAssetModal.copyAsset = Скопировать ресурс
+assetEditor.createAssetModal.tab.properties = Свойства
+assetEditor.createAssetModal.tab.source = Источник
+assetEditor.createAssetModal.createButton = Создать
+assetEditor.createAssetModal.assetPackDropdown.noEntries = Сначала создайте новый набор ресурсов
+assetEditor.createAssetModal.errors.existingId = Ресурс с таким ID уже существует!
+assetEditor.createAssetModal.errors.invalidAssetType = Недопустимый тип ресурса
+assetEditor.createAssetModal.errors.noAssetPackSelected = Для создания ресурса необходимо выбрать набор ресурсов
+
+assetEditor.exportModal.title = Недавно изменённые ресурсы
+assetEditor.exportModal.deselectAllButton = Отменить выделение
+assetEditor.exportModal.selectAllButton = Выбрать всё
+assetEditor.exportModal.exportButton = Экспортировать выделенное
+assetEditor.exportModal.launcherAssetsWarning = Ресурсы не могут быть экспортированы при использовании ресурсов из лаунчера!
+assetEditor.exportModal.discardChangesModal.title = Отменить изменения?
+assetEditor.exportModal.discardChangesModal.text = Отменить изменения у {assetId} ({assetType})
+assetEditor.exportModal.discardChangesModal.confirmButton = Отменить изменения
+assetEditor.exportModal.discardChangesCheckBox = Отменить изменения на сервере после экспорта
+assetEditor.exportModal.discardChangesCheckBoxDescription = Если эта опция активна, исходное состояние выбранных ресурсов будет восстановлено на сервере путём повторной загрузки этих ресурсов из папки ресурсов. Это полезно, когда работа над определёнными ресурсами завершена и они готовы к отправке в репозиторий, так как эти файлы будут удалены из этого списка. Если сервер и клиент используют одну и ту же папку ресурсов (например, в одиночной игре), то эта опция просто удаляет эти записи из списка выше.
+assetEditor.exportModal.discardButtonTooltip = Отменить изменения
+assetEditor.exportModal.columns.file = Файл
+assetEditor.exportModal.columns.lastChangeDate = Последнее изменение
+assetEditor.exportModal.columns.lastChangeUsername = Пользователем
+assetEditor.exportModal.tooltips.deleted = Ресурс был удалён
+assetEditor.exportModal.tooltips.new = Ресурс был создан
+assetEditor.exportModal.tooltips.renamed = Ресурс был переименован из {oldPath}
+assetEditor.exportModal.tooltips.changed = Ресурс был изменён
+
+assetEditor.filterModal.title = Отфильтровать по типам ресурсов
+assetEditor.filterModal.searchPlaceholder = Поиск типов ресурсов
+
+assetEditor.iconMassExportModal.title = Массовый экспорт иконок предметов
+assetEditor.iconMassExportModal.startButton = Начать экспорт
+assetEditor.iconMassExportModal.statusLabel = Статус:
+assetEditor.iconMassExportModal.iconSize = Размер иконки
+assetEditor.iconMassExportModal.starting = Запуск…
+assetEditor.iconMassExportModal.status = {completeCount}/{totalCount} – {percentage}% – Неудачно: {failedCount} – Пропущено: {skippedCount}
+
+assetEditor.errors.invalidAssetsDirectory = Корректная папка ресурсов должна содержать папки «Server» и «Common»
+assetEditor.errors.failedToFetchAsset = Не удалось загрузить ресурс «{path}»
+assetEditor.errors.failedToFetchParent = Произошла ошибка при загрузке родительского ресурса
+assetEditor.errors.recursiveParent = Ресурс не может быть загружен, так как некоторые родительские ресурсы ссылаются друг на друга (циклическая зависимость)
+assetEditor.errors.errorOccurredFetching = Произошла ошибка при получении ресурса
+assetEditor.errors.assetNotFound = Этот ресурс не существует
+assetEditor.errors.unknownAssetType = Неизвестный тип ресурса «{assetType}»
+assetEditor.errors.fileFormatNotSupported = Этот формат файла не поддерживается
+assetEditor.errors.invalidJson = Неверный JSON
+assetEditor.errors.invalidAssetType = Неверный тип ресурса
+assetEditor.errors.missingId = Пожалуйста, введите ID
+assetEditor.errors.failedExportErrors = Не удалось экспортировать ресурсы из-за ошибок проверки некоторых из них
+assetEditor.errors.failedToSetupAssetTypes = Не удалось задать типы ресурсов
+assetEditor.errors.failedToLoadAssetFiles = Не удалось загрузить файлы ресурсов
+assetEditor.errors.failedToLoadCommonAssetFiles = Не удалось загрузить общие файлы ресурсов
+assetEditor.errors.failedToRenameAsset = Не удалось переименовать ресурс
+assetEditor.errors.failedToDeleteAsset = Не удалось удалить ресурс
+assetEditor.errors.failedToCreateAsset = Не удалось создать ресурс
+assetEditor.errors.assetTypeNotSetupForEditor = Этот тип ресурса не настроен для редактирования из интерфейса редактора
+assetEditor.errors.createDirectoryInvalidPath = Не удалось создать папку, так как она находится вне папки ресурсов
+assetEditor.errors.createDirectoryExists = Не удалось создать папку, так как она уже существует
+assetEditor.errors.createDirectoryOther = Не удалось создать папку
+assetEditor.errors.renameDirectoryInvalidPath = Не удалось переименовать папку, так как она находится вне папки ресурсов
+assetEditor.errors.renameDirectoryExists = Не удалось переименовать папку, так как папка с этим именем уже существует
+assetEditor.errors.renameDirectoryMissing = Не удалось переименовать папку, так как её не существует
+assetEditor.errors.renameDirectoryOther = Не удалось переименовать папку
+assetEditor.errors.deleteDirectoryInvalidPath = Не удалось удалить папку, так как она находится вне папки ресурсов
+assetEditor.errors.deleteDirectoryMissing = Не удалось удалить папку, так как её не существует
+assetEditor.errors.deleteDirectoryOther = Не удалось удалить папку
+assetEditor.errors.directoryInvalidCharacters = Названия папок не могут содержать символы, такие как «{backslash}» или «{slash}»
+assetEditor.errors.exportInProgress = Экспортирование всё еще не закончено
+assetEditor.errors.cannotRevealUnexportedAsset = Невозможно показать файл в проводнике, потому что файл ещё не экспортирован.
+assetEditor.errors.cannotPasteWrongType = Невозможно вставить значение: некорректный тип
+
+assetEditor.messages.assetExport.success = Сохранено ресурсов: {count}
+assetEditor.messages.assetExport.none = Ни один ресурс не был сохранён
+assetEditor.messages.assetExport.errors = Не удалось сохранить ресурсы, так как некоторые из них содержат ошибки
+assetEditor.messages.assetExport.failedSaving = Не удалось сохранить ресурсы
+assetEditor.messages.undoStackEmpty = Нечего отменять
+assetEditor.messages.redoStackEmpty = Нечего повторять
+assetEditor.messages.directoryDeleted = Папка была успешно удалена
+assetEditor.messages.directoryCreated = Папка была успешна создана
+
+assetEditor.unexportedAssetsModal.quitTitle = Закрыть клиент?
+assetEditor.unexportedAssetsModal.continueTitle = Продолжить?
+assetEditor.unexportedAssetsModal.text = В редакторе ресурсов есть неэкспортированные изменения.
+assetEditor.unexportedAssetsModal.quitButton = Всё равно выйти
+assetEditor.unexportedAssetsModal.continueButton = Продолжить в любом случае
+
+assetEditor.diagnosticsTooltip.errors = Ошибки:
+assetEditor.diagnosticsTooltip.warnings = Предупреждения:
+assetEditor.diagnosticsTooltip.hasChildErrors = Некоторые дочерние свойства содержат ошибки.
+assetEditor.diagnosticsTooltip.hasChildWarnings = Некоторые дочерние свойства содержат предупреждения.
+
+assetEditor.configEditor.errors.failedToLoad = Не удалось загрузить редактор. Проверьте логи для подробностей
+assetEditor.configEditor.showAllProperties = Показать все свойства
+
+assetEditor.tabs.popup.close = Закрыть
+assetEditor.tabs.popup.closeAll = Закрыть всё
+assetEditor.tabs.popup.copyId = Скопировать ID
+
+assetEditor.weatherDaytimeBar.togglePauseTime = Приостановить/Возобновить время
+assetEditor.weatherDaytimeBar.previousDay = Установить на предыдущий день
+assetEditor.weatherDaytimeBar.nextDay = Установить на следующий день
+assetEditor.weatherDaytimeBar.lockTimeAndWeather = Нажмите, чтобы переключить сохранение текущей погоды и времени даже после выхода из редактора ресурсов
+assetEditor.weatherDaytimeBar.currentDay = День {day, number}
+
+assetEditor.initializeButton.inactive = Инициализировать объект
+assetEditor.initializeButton.active = Удалить объект
+
+assetEditor.fileSaveStatus.Saved = Изменения сохранены
+assetEditor.fileSaveStatus.Saving = Сохранение изменений…
+assetEditor.fileSaveStatus.Unsaved = Несохранённые изменения
+
+assetEditor.options.title = Настройки
+assetEditor.options.disconnect = Отключиться от сервера
+assetEditor.options.exportItemIcons = Экспортировать иконки предметов
+assetEditor.options.settings = Настройки
+
+assetEditor.tabs.tooltip = Ресурс {type}\n\
+\n\
+Набор: {pack}
+
+assetEditor.packModal.title.edit = Редактировать набор
+assetEditor.packModal.title.add = Добавить набор
+assetEditor.packModal.readOnlyMessage = Этот набор доступен только для чтения и не может быть отредактирован.
+assetEditor.packModal.editModeNote = Изменение названия или группы набора ресурсов вступит в силу только после перезапуска сервера.
+assetEditor.packModal.identifierChangeWarning = ПРЕДУПРЕЖДЕНИЕ: Вы изменяете идентификатор набора (название или группу). Это изменение вступит в силу немедленно, но может привести к непредсказуемому поведению во время выполнения. Ресурсы, ссылающиеся на этот набор, могут быть сломаны до перезагрузки сервера.
+assetEditor.packModal.field.name = Название
+assetEditor.packModal.field.name.placeholder = Название набора (уникальный идентификатор набора)
+assetEditor.packModal.field.group = Группа
+assetEditor.packModal.field.group.placeholder = Группа наборов (например, Ваше имя)
+assetEditor.packModal.field.version = Версия
+assetEditor.packModal.field.version.placeholder = 1.0.0 (semver)
+assetEditor.packModal.field.serverVersion = Версия сервера
+assetEditor.packModal.field.serverVersion.setCurrent = Текущая
+assetEditor.packModal.field.website = Сайт
+assetEditor.packModal.field.website.placeholder = Ссылка на сайт (необязательно)
+assetEditor.packModal.field.description = Описание
+assetEditor.packModal.field.description.placeholder = Описание набора (необязательно)
+assetEditor.packModal.field.authors = Авторы
+assetEditor.packModal.authors.add = + Добавить
+assetEditor.packModal.authors.empty = Авторы не добавлены
+assetEditor.packModal.authors.entry = Автор
+assetEditor.packModal.authors.name.placeholder = Имя
+assetEditor.packModal.authors.email.placeholder = Электронная почта (необязательно)
+assetEditor.packModal.authors.url.placeholder = Ссылка (необязательно)
+assetEditor.packModal.button.save = Сохранить
+assetEditor.packModal.errors.nameRequired = Требуется название набора
+assetEditor.packModal.errors.groupRequired = Требуется группа набора
+assetEditor.packModal.errors.versionRequired = Требуется версия
+assetEditor.packModal.errors.versionInvalid = Некорректный формат версии. Используйте семантическое версионирование (например, 1.0.0, 2.1.3-beta, 1.0.0+build123)
+assetEditor.packModal.errors.serverVersionRequired = Необходима версия сервера
+assetEditor.packModal.field.targetDirectory = Целевой каталог
+assetEditor.packModal.targetDirectory.worldMods = Мировая папка модов ({path})
+assetEditor.packModal.targetDirectory.globalMods = Глобальная папка модов ({path})
+
+assetEditor.readOnlyAssetBar.message = Набор ресурсов, в котором находится этот ресурс, доступен только для чтения, поэтому его нельзя изменить.
+assetEditor.readOnlyAssetBar.overrideButton = Переопределить ресурс
+assetEditor.readOnlyAssetBar.tooltip = Этот ресурс не может быть изменён, потому что набор ресурсов, в котором он находится, доступен только для чтения.\n\
+Вы можете переопределить ресурс, используя пользовательский набор ресурсов.
+assetEditor.readOnlyAssetBar.tooltipAdditionalInfo = \n\
+\n\
+Вы можете добавить или переопределить ресурс, вручную создав файл в папке «Common» вашего пользовательского набора ресурсов.\n\
+Пожалуйста, имейте в виду, что для переопределения исходного файла имя файла и структура папок должны совпадать.
+
+assetEditor.inheritanceWarning.message = Предупреждение: у этого ресурса есть родитель и наследование ещё не поддерживается редактором свойств.
+assetEditor.inheritanceWarning.tooltip = Этот ресурс наследует свойства другого ресурса (указано в свойстве «Родитель»).\n\
+\n\
+Редактор свойств пока что не полностью поддерживает наследование и может показать только свойства, указанные в ресурсе.\n\
+\n\
+Свойства, которые используют значение из родительского ресурса, помечены символом «*».
+
+assetEditor.managePacksMenu.editPack = Редактировать набор
+assetEditor.managePacksMenu.addPack = Добавить набор
+assetEditor.managePacksMenu.removePack = Удалить набор
+
+assetEditor.confirmationModal.typeToConfirm = Для подтверждения введите «{value}»:
+
+assetEditor.deletePackModal.title = Удалить набор ресурсов?
+assetEditor.deletePackModal.text = Вы уверены, что хотите удалить набор ресурсов «{packId}»?\n\
+\n\
+ПРЕДУПРЕЖДЕНИЕ: Это ОПАСНАЯ операция!\n\
+\n\
+• Все ресурсы внутри набора будут навсегда удалены\n\
+• Удаление набора ресурсов во время работы программы может привести к непредсказуемому поведению, сбоям или повреждению данных\n\
+• Все ссылки на ресурсы из этого набора в других наборах будут сломаны\n\
+• Это действие не может быть отменено\n\
+\n\
+Продолжайте только в том случае, если полностью понимаете все последствия.
+assetEditor.deletePackModal.confirmButton = Удалить набор
+
+assetEditor.newAssetButton.readOnlyPackTooltip = Вы не можете создавать новые ресурсы, потому что выбранный набор доступен только для чтения.
+# === auth ===
+auth.sessionExpired.title = Сеанс истёк
+auth.sessionExpired.message = Не удалось обновить сеанс. Вы были переключены в автономный режим.\n\nВы можете продолжать играть, но вы не сможете подключаться к серверам или создавать новые миры до тех пор, пока вы не перезапустите игру.
+# === bench ===
+bench.Furniture_Bench = Мебельный верстак
+bench.Builders = Верстак строителя
+bench.Armor_Bench = Верстак бронника
+bench.Weapon_Bench = Наковальня оружейника
+bench.Workbench = Верстак
+bench.Farmingbench = Фермерский стол
+bench.Farmingbench_old = Фермерский стол (старый)
+bench.Cookingbench = Кухонная плита
+bench.Loombench = Ткацкий станок
+bench.Armory = Кузница
+bench.Fieldcraft = Карманный верстак
+bench.Arcanebench = Чародейский стол
+bench.Alchemybench = Алхимический стол
+bench.Template = Шаблон
+bench.ArmorBench = Верстак бронника
+bench.Architectsbench = Стол архитектора
+bench.Fieldcraft_Old = Карманный верстак (старый)
+
+# === benchCategories ===
+benchCategories.Furniture_Beds = Кровати
+benchCategories.Furniture_Misc = Разное
+benchCategories.Furniture_Gothic = Готическое
+benchCategories.Furniture_Lighting = Освещение
+benchCategories.Furniture_Pottery = Керамика
+benchCategories.Furniture_Textiles = Текстиль
+benchCategories.Furniture_Storage = Хранилища
+benchCategories.Furniture_Statues = Статуи
+benchCategories.Furniture_Seasonal = Сезонное
+benchCategories.Stairs = Ступени
+benchCategories.Ornate = Украшенное
+benchCategories.Sign = Табличка
+benchCategories.Roof = Крыша
+benchCategories.Decorative = Декоративное
+benchCategories.Wardrobe = Гардероб
+benchCategories.Wall = Стена
+benchCategories.Pillar = Колонна
+benchCategories.Shelf = Полка
+benchCategories.Bricks = Кирпичи
+benchCategories.Trapdoor = Люк
+benchCategories.Gate = Калитка
+benchCategories.Smooth = Гладкое
+benchCategories.Structural-Rock = Скальная порода
+benchCategories.Platform = Платформа
+benchCategories.Window = Окно
+benchCategories.Beam = Балка
+benchCategories.SmoothHalfSlab = Гладкая плита
+benchCategories.HalfSlab = Плита
+benchCategories.Table = Стол
+benchCategories.Stool = Табурет
+benchCategories.Chair = Стул
+benchCategories.Door = Дверь
+benchCategories.Ladder = Лестница
+benchCategories.Armor_Hands = Руки
+benchCategories.Armor_Legs = Ноги
+benchCategories.Armor_Head = Голова
+benchCategories.Armor_Chest = Грудь
+benchCategories.Weapon_Shield = Щит
+benchCategories.Weapon_Daggers = Кинжалы
+benchCategories.Weapon_Sword = Меч
+benchCategories.Weapon_Bow = Лук
+benchCategories.Weapon_Club = Палица
+benchCategories.Weapon_Axe = Топор
+benchCategories.Weapon_Mace = Булава
+benchCategories.Weapon_Battleaxe = Боевой топор
+benchCategories.Weapon_Longsword = Длинный меч
+benchCategories.Workbench_Tools = Инструменты
+benchCategories.Workbench_Weapons = Оружие
+benchCategories.Workbench_Tinkering = Ремесло
+benchCategories.Workbench_Crafting = Создание
+benchCategories.Workbench_Farming = Земледелие
+benchCategories.Seeds = Семена
+benchCategories.Other = Прочее
+benchCategories.Saplings = Саженцы
+benchCategories.All = Все
+benchCategories.Prepared = Приготовленное
+benchCategories.Baked = Испечённое
+benchCategories.Weapons = Оружие
+benchCategories.Tools = Инструменты
+benchCategories.Arcane_Misc = Разное
+benchCategories.Arcane_Portals = Порталы
+benchCategories.Alchemy_Potions = Зелья
+benchCategories.Alchemy_Bombs = Бомбы
+benchCategories.Template = Шаблон
+# === builderTools ===
+builderTools.name = Строительные инструменты
+builderTools.selectTool = Выбрать инструмент
+builderTools.useTool = Использовать инструмент
+builderTools.canNotUse = Невозможно использовать строительные инструменты за пределами творческого режима!
+
+builderTools.selectATool = Нажмите ЛКМ по строительному инструменту в инвентаре или панели быстрого доступа, чтобы настроить его.
+builderTools.noToolSettings = Этот инструмент не требует настройки.
+
+builderTools.favorites.nameTitle = Название избранного инструмента
+builderTools.favorites.nameDescription = Введите название для избранного инструмента
+
+builderTools.settings.ToolReachDistance.name = Дальность действия
+builderTools.settings.ToolReachDistance.description = Задаёт максимальную (или фиксированную) дальность действия инструментов
+builderTools.settings.ToolDelayMin.name = Минимальная задержка использования
+builderTools.settings.ToolDelayMin.description = Задаёт минимальную задержку (в мс) между использованиями инструмента
+builderTools.settings.UndoGroupSize.description = Количество операций с кистью, сгруппированных в одну операцию отмены. Меньшие значения дают более точный контроль над отменами, большие значения уменьшают количество шагов отмены для больших штрихов.
+builderTools.settings.GizmoScale.description = Изменяет экранный размер инструментов вращения и перемещения
+builderTools.settings.BrushOpacity.name = Непрозрачность кисти
+builderTools.settings.BrushOpacity.description = Управляет прозрачностью отображаемых кистей
+builderTools.settings.SelectionOpacity.name = Непрозрачность области выделения
+builderTools.settings.SelectionOpacity.description = Контролирует прозрачность отображаемой области выделения.
+builderTools.settings.SelectionPanelOpacity.name = Непрозрачность панели выделения
+builderTools.settings.SelectionPanelOpacity.description = Контролирует прозрачность перетаскиваемых панелей области выделения.
+builderTools.settings.FlightInertia.name = Дрейф полёта
+builderTools.settings.FlightInertia.description = Добавляет полёту в творческом режиме инерцию и плавное замедление (0 — мгновенная остановка, 100 — максимальная плавность)
+builderTools.settings.FlightMode.name = Режим полёта
+builderTools.settings.FlightMode.description = Выбирайте между парением на месте и полётом в направлении камеры
+builderTools.settings.DisplayLegend.name = Показывать панель справки
+builderTools.settings.DisplayLegend.description = Показывает или скрывает панель справки с информацией по управлению строительными инструментами
+builderTools.settings.NoClip.name = Без столкновений
+builderTools.settings.NoClip.description = Отключает столкновения при полёте, позволяя проходить сквозь блоки
+builderTools.settings.AirPlacement.name = Размещение в воздухе
+builderTools.settings.AirPlacement.description = Даёт возможность ставить блоки в воздухе на определённом расстоянии. Используйте колесо мыши, чтобы настроить расстояние установки
+builderTools.settings.QuickReplace.name = Быстрая замена
+builderTools.settings.QuickReplace.description = Позволяет заменять блоки нажатием ПКМ на блок, который вы держите.
+builderTools.settings.AllowNPCDetection.name = Видимость для NPC
+builderTools.settings.AllowNPCDetection.description = Когда включено, NPC могут вас заметить и отреагировать на вас, пока вы в творческом режиме
+builderTools.settings.RespondToHit.name = Реагировать на попадание
+builderTools.settings.RespondToHit.description = Когда включено, на вас действует отталкивание и другие эффекты удара, пока вы неуязвимы в творческом режиме
+builderTools.settings.BrushShapeRendering.name = Отображение блока кисти
+builderTools.settings.BrushShapeRendering.description = Переключает предварительный просмотр кисти между каркасным или блочным стилем
+builderTools.settings.FlightSpeedMultiplier.description = Регулировка скорости полета и передвижения
+builderTools.settings.BrushSoundVolume.description = Регулирует громкость звуковых эффектов кисти
+builderTools.settings.HideHud.description = Скрыть все элементы интерфейса
+builderTools.settings.HideHotbar.description = Скрыть панель быстрого доступа в творческом режиме
+builderTools.settings.HideCompass.description = Скрыть компас в творческом режиме
+builderTools.settings.HideNotifications.description = Скрыть уведомления в творческом режиме
+builderTools.settings.HideChat.description = Скрыть окно чата в творческом режиме
+builderTools.settings.HideHeldItem.description = Скрыть предмет в вашей руке в творческом режиме
+builderTools.settings.ShowEntityMarkers.description = Отображать маркеры сущностей в творческом режиме
+builderTools.settings.Fullbright.description = Включить режим максимальной яркости, делая все блоки полностью освещёнными независимо от уровня света
+
+builderTools.panel.settings = Настройки
+builderTools.panel.brushes = Кисти
+builderTools.panel.brushSettings = Кисти
+builderTools.panel.generalSettings = Основные настройки
+builderTools.panel.maskSettings = Настройки маски
+builderTools.panel.quickSettings = Настройки
+builderTools.quickSettings.title = Быстрые настройки творческого режима
+builderTools.panel.clearSelection = Очистить выделение
+builderTools.panel.enableEmptyFilter = Включить фильтр «Пустота»
+builderTools.panel.invertEntireMask = Инвертировать всю маску
+builderTools.panel.useCustomMaskCommandEntry = Использовать пользовательскую команду для маски
+
+builderTools.replace.materialsToReplace = Материалы для замены:
+builderTools.replace.replaceWith = Заменить на:
+
+builderTools.legend.title = Справка
+builderTools.legend.pickMaterial = Выбрать материал
+builderTools.legend.setMask = Установить как маску
+builderTools.legend.addMask = Добавить к маске
+builderTools.legend.changeHeight = Изменить высоту фигуры
+builderTools.legend.changeWidth = Изменить ширину фигуры
+builderTools.legend.changeRotation = Изменить направление вращения
+builderTools.legend.favoriteMaterials = Избранные материалы
+builderTools.legend.selectedMaterial = Выбранный материал
+builderTools.legend.shiftFasterChange = Удерживайте Shift для быстрых изменений
+builderTools.legend.undo = Отменить
+builderTools.legend.redo = Повторить
+builderTools.legend.addRemoveFavorite = Добавить/удалить избранный материал
+builderTools.legend.alt = Alt +
+builderTools.legend.shiftalt = Shift + Alt +
+builderTools.legend.shift = Shift +
+
+builderTools.legend.ScriptedBrushPage.Title = [TMP] Программируемые кисти
+builderTools.legend.ScriptedBrushPage.Description = [TMP] Эта кисть сделана в редакторе узлов без написания кода. Если вы хотите свою кисть наподобие этой, вы можете:
+builderTools.legend.ScriptedBrushPage.ToolSettings = [TMP] Открыть настройки инструмента.
+builderTools.legend.ScriptedBrushPage.ExampleScriptedBrush.Title = [TMP] Открытие редактора узлов для программируемых кистей:
+builderTools.legend.ScriptedBrushPage.ExampleScriptedBrush.Description = [TMP] 1. Перейдите во вкладку «Ресурсы > Редактор узлов ресурсов».\n\
+2. Откроется редактор узлов.\n\
+3. В редакторе узлов нажмите на вкладку «Корневой узел: демонстрационное рабочее пространство» и выберите «Программируемые кисти». Если вас спросят, хотите ли вы продолжить, скажите ОК.\n\
+4. Теперь в рабочем пространстве программируемых кистей и можете создать свою кисть!
+builderTools.legend.ScriptedBrushPage.NodeEditorBasics.Title = [TMP] Основы редактора узлов программируемых кистей:
+builderTools.legend.ScriptedBrushPage.NodeEditorBasics.Description = [TMP] Теперь вы в рабочем пространстве. Чтобы создать свою кисть, используйте:\n\
+- ПКМ, чтобы создать узел\n\
+- ЛКМ на пузырьке в созданном узле и перетащите к пузырьку в корневом узле, чтобы их соединить.
+4. Теперь вы в рабочем пространстве программируемых кистей и можете начать делать свою кисть!
+builderTools.legend.ScriptedBrushPage.NodeEditorSavingAndTesting.Title = [TMP] Сохранение и тестирование:
+builderTools.legend.ScriptedBrushPage.NodeEditorSavingAndTesting.Description = [TMP] 1. Перейдите в «Файл > Сохранить/Сохранить как» и сохранение её в набор ресурсов.\n\
+2. Вернитесь в игру и возьмите кисть для рисования в руку.\n\
+4. Напишите в чате команду «/sb load» и перейдите к кисте, которую вы сделали.\n\
+5. Теперь вы можете использовать свою кисть!
+
+builderTools.legend.SelectTargetMaterial = [TMP] Выбрать целевой материал
+builderTools.legend.AddTargetMaterial = [TMP] Добавить целевой материал как мульти-материал
+builderTools.legend.UndoLastBrush = [TMP] Отменить последнее действие кистью
+builderTools.legend.RedoLastUndo = [TMP] Повторить последнее действие кистью
+builderTools.legend.TipsAndTricks.Title = [TMP] Советы и подсказки
+builderTools.legend.TipsAndTricks.Description = [TMP] Вот несколько советов и подсказок о том, как использовать эту кисть:
+builderTools.legend.EditInventoryProperties = [TMP] Изменяйте настройки кисти в инвентаре
+builderTools.legend.SettingDescription = [TMP] Ниже приведено описание того, что делает каждая настройка этой кисти:
+builderTools.legend.BlockMasking = [TMP] Маски блоков
+builderTools.legend.BlockMaskingDescription = [TMP] Позволяет устанавливать на кисть материалы, которые ограничивают изменения блоков, соответствующие этим материалам
+builderTools.legend.BlockMaskingMenuDescription = [TMP] Чтобы увидеть все настройки масок и что они делают, вы можете:
+builderTools.legend.BrushMenuMaskingTab = [TMP] Открыть настройки кисти
+builderTools.legend.BlockMaskingMenuTabDescription = [TMP] Открыть меню масок кисти (рядом в верхнем правом углу)
+builderTools.legend.BlockMaskTarget.Title = [TMP] Маска:
+builderTools.legend.BlockMaskTarget.Description = [TMP] Заменяет только блоки в этом списке
+builderTools.legend.BlockMaskAbove.Title = [TMP] > Выше:
+builderTools.legend.BlockMaskAbove.Description = [TMP] Заменяет только блоки, которые находятся выше тех, что в этом списке
+builderTools.legend.BlockMaskNot.Title = [TMP] ! Не:
+builderTools.legend.BlockMaskNot.Description = [TMP] Не заменяет блоки из списка
+builderTools.legend.BlockMaskBelow.Title = [TMP] > Ниже:
+builderTools.legend.BlockMaskBelow.Description = [TMP] Заменяет только блоки, которые находятся ниже тех, что в этом списке
+builderTools.legend.BlockMaskAdjacent.Title = [TMP] ~ Касается:
+builderTools.legend.BlockMaskAdjacent.Description = [TMP] Заменяет только блоки, которые находятся рядом с теми, что в списке
+builderTools.legend.BlockMaskNeighbor.Title = [TMP] ^ Граничит:
+builderTools.legend.BlockMaskNeighbor.Description = [TMP] Заменяет только те блоки, которые касаются гранями блоков из списка
+
+builderTools.legend.PaintBrush.Page1.Title = Кисть для рисования
+builderTools.legend.PaintBrush.Page1.Description = Инструмент «Кисть для рисования» позволяет размещать и удалять блоки, используя различные формы, размеры и материалы
+builderTools.legend.PaintBrush.Page1.DestroyBlocks = Уничтожайте блоки там, куда вы целитесь
+builderTools.legend.PaintBrush.Page1.PlaceBlocks = Размещайте блоки в намеченной точке в соответствии с заданным материалом
+builderTools.legend.PaintBrush.Page1.SelectTargetMaterial = Выберите целевой материал
+builderTools.legend.PaintBrush.Page1.AddTargetMaterial = Добавить целевой материал как мульти-материал
+builderTools.legend.PaintBrush.Page1.UndoLastBrush = Отменить последнее действие кистью
+builderTools.legend.PaintBrush.Page1.RedoLastUndo = Повторить последнее отменённое действие
+builderTools.legend.PaintBrush.Page1.EditInventoryProperties = Редактировать материалы, размер, форму и другие свойства из инвентаря
+builderTools.legend.PaintBrush.Page1.AirPlacementTitle = Размещение в воздухе
+builderTools.legend.PaintBrush.Page1.AirPlacementHotkey = Изменить режим размещения в воздухе
+builderTools.legend.PaintBrush.Page1.AirPlacementDistanceChange = Изменить расстояние размещения в воздухе
+builderTools.legend.PaintBrush.Page2.AxisLock = Блокировка осей
+builderTools.legend.PaintBrush.Page2.AxisLockDescription = Позволяет прикрепить кисть к плоской, подвижной и вращаемой поверхности. Следующие горячие клавиши позволят показать, изменить, а также выйти из режима прикрепления к поверхности.
+builderTools.legend.PaintBrush.Page2.ShowSurfaceMoveTool = Показать инструмент перемещения поверхности
+builderTools.legend.PaintBrush.Page2.ShowSurfaceRotationTool = Показать инструмент вращения поверхности
+builderTools.legend.PaintBrush.Page2.UseBrush = Использовать кисть
+builderTools.legend.PaintBrush.Page2.ExitAxisLockMode = Выйти из режима блокировки оси
+
+builderTools.legend.CaveBrush.Page1.Title = [TMP] Кисть пещер
+builderTools.legend.CaveBrush.Page1.Description = [TMP] Кисть пещер позволяет вам создавать пещеры и овраги.
+builderTools.legend.CaveBrush.Page1.DecorateArea = [TMP] Добавить украшения пещер там, куда вы смотрите
+builderTools.legend.CaveBrush.Page1.ShapeArea = [TMP] Сформировать зону пещеры там, куда вы смотрите
+builderTools.legend.CaveBrush.Page2.BlockTip.Title = [TMP] Персонализация пещеры:
+builderTools.legend.CaveBrush.Page2.BlockTip.Description = [TMP] Вы можете выбрать, из каких блоков будет сделана пещера, если перетащите и выбросите блоки из инвентаря в меню настроек.\n\nВы также можете удалить блоки, дважды нажав на них в настройках.
+builderTools.legend.CaveBrush.Page2.Example1.Title = [TMP] Создание и украшение пещеры:
+builderTools.legend.CaveBrush.Page2.Example1.Description = [TMP] 1. Посмотрите на землю, сторону горы или приличную часть суши.\n\
+2. Удерживайте кнопку формирования (обычно ПКМ), чтобы начать создавать форму пещеры.\n\
+3. В сформированной пещере посмотрите на пол и удерживайте кнопку украшения (обычно ЛКМ), чтобы добавить декораций.\n\
+4. В сформированной пещере посмотрите на потолок и удерживайте кнопку украшения (обычно ЛКМ), чтобы добавить декораций.\n\
+5. Теперь у вас имеется пещера с украшениями!
+builderTools.legend.CaveBrush.Page3.Title = [TMP] Настройки (1/2)
+builderTools.legend.CaveBrush.Page3.CaveBlocks.Title = [TMP] Блоки пещеры:
+builderTools.legend.CaveBrush.Page3.CaveBlocks.Description = [TMP] — Блоки, из которых будет сделана пещера.
+builderTools.legend.CaveBrush.Page3.CaveBlockDecorations.Title = [TMP] Блоки украшений пещеры:
+builderTools.legend.CaveBrush.Page3.CaveBlockDecorations.Description = [TMP] — Блоки, которыми будет украшен пол пещеры из блоков пола. Работает вместе с настройкой плотности, чтобы контролировать, сколько украшений будет установлено.
+builderTools.legend.CaveBrush.Page3.TopDecorations.Title = [TMP] Верхние украшения:
+builderTools.legend.CaveBrush.Page3.TopDecorations.Description = [TMP] — Блоки, которыми будет украшен потолок пещеры. Работает вместе с настройкой плотности, чтобы контролировать, сколько украшений будет установлено.
+builderTools.legend.CaveBrush.Page3.FloorBlocks.Title = [TMP] Блоки пола:
+builderTools.legend.CaveBrush.Page3.FloorBlocks.Description = [TMP] — Блоки, которыми будет украшен пол пещеры. Работает вместе с настройкой плотности, чтобы контролировать, сколько украшений будет установлено.
+builderTools.legend.CaveBrush.Page3.FloorDecorations.Title = [TMP] Напольные украшения:
+builderTools.legend.CaveBrush.Page3.FloorDecorations.Description = [TMP] — Блоки, которые будут размещены в качестве украшений напольных блоков. Работает вместе с настройкой плотности, чтобы контролировать, сколько украшений будет установлено.
+builderTools.legend.CaveBrush.Page3.OreBlocks.Title = [TMP] Руды:
+builderTools.legend.CaveBrush.Page3.OreBlocks.Description = [TMP] — Блоки руды, которые будут размещены в пещере. Работает вместе с настройкой плотности, чтобы контролировать, сколько украшений будет установлено.
+builderTools.legend.CaveBrush.Page4.Title = [TMP] Настройки (2/2)
+builderTools.legend.CaveBrush.Page4.Randomize.Title = [TMP] Случайные размеры:
+builderTools.legend.CaveBrush.Page4.Randomize.Description = [TMP] — Когда отмечено, случайным образом при создании пещеры увеличивает или уменьшает её форму.
+builderTools.legend.CaveBrush.Page4.MeltStrength.Title = [TMP] Сила вырезания:
+builderTools.legend.CaveBrush.Page4.MeltStrength.Description = [TMP] — Контролирует силу вырезания кисти. Чем выше, тем больше блоков будет убираться.
+builderTools.legend.CaveBrush.Page4.SmoothStrength.Title = [TMP] Сила сглаживания:
+builderTools.legend.CaveBrush.Page4.SmoothStrength.Description = [TMP] — Контролирует силу сглаживания кисти. Чем выше, тем больше гладкость.
+
+builderTools.legend.BoulderBrush.Page3.Title = [TMP] Настройки (1/2)
+
+builderTools.legend.BuildingBrush.Page3.Title = [TMP] Настройки
+builderTools.legend.BuildingBrush.Page3.MainBlock.Title = Основной блок:
+builderTools.legend.BuildingBrush.Page3.SecondaryBlock.Title = [TMP] Вторичный блок:
+
+builderTools.legend.DecorationBrush.Page3.Title = [TMP] Настройки
+builderTools.legend.DecorationBrush.Page3.BlocksToClear.Title = [TMP] Блоки для очистки:
+
+
+builderTools.legend.MountainBrush.Page3.Title = [TMP] Настройки
+
+builderTools.legend.PathBrush.Page3.Title = [TMP] Настройки
+builderTools.legend.PathBrush.Page3.OutlineBlocks.Title = [TMP] Контурные блоки:
+builderTools.legend.PathBrush.Page3.DecorationBlocks.Title = [TMP] Декоративные блоки:
+
+
+builderTools.legend.SpiralBrush.Page3.Title = [TMP] Настройки
+builderTools.legend.SpiralBrush.Page3.Radius.Title = [TMP] Радиус:
+builderTools.legend.SpiralBrush.Page3.Flip.Title = [TMP] Переворот
+builderTools.legend.SpiralBrush.Page3.InvertDirection.Title = [TMP] Изменить направление
+
+builderTools.legend.RevolveTool.Page3.Title = [TMP] Настройки
+builderTools.legend.RevolveTool.Page3.FullyRevolve.Title = [TMP] Полный оборот:
+builderTools.legend.RevolveTool.Page3.CenterAround.Title = [TMP] Основной фокус:
+
+builderTools.legend.LineBrush.Page1.Title = Линейная кисть
+builderTools.legend.LineBrush.Page1.Description = Позволяет выстраивать прямые линии из блоков
+builderTools.legend.LineBrush.Page1.StartOrAddPoint = Начало или добавление точки к линии
+builderTools.legend.LineBrush.Page1.CancelLine = Отменить линию
+builderTools.legend.LineBrush.Page1.SnapToAngles = Удерживайте, чтобы включить привязку к различным углам 45°
+builderTools.legend.LineBrush.Page1.EditInventoryProperties = Редактировать материалы, размер и прочие свойства из инвентаря
+
+builderTools.legend.MachinimaTool.Page1.Title = Начало работы
+builderTools.legend.MachinimaTool.Page1.Description = Создавайте анимации на основе ключевых кадров, используя актёров, камеры, частицы, звуки и многое другое! Идеально подходит для съёмки видеороликов и кат-сцен.
+builderTools.legend.MachinimaTool.Page1.OpensMenu = Открыть редактор машинимы
+builderTools.legend.MachinimaTool.Page1.BaseCommand = Основная команда для действий с машинимами
+builderTools.legend.MachinimaTool.Page1.Scenes = Сцены\n\
+Сцена — хранилище вашей машинимы. В ней хранятся все актёры, ключевые кадры и настройки.
+builderTools.legend.MachinimaTool.Page1.CreatingFirstScene = Создание первой сцены\n\
+1. Найдите подходящее место для вашей машинимы\n\
+2. Откройте меню машинимы\n\
+3. Нажмите значок «+» для создания новой сцены\n\
+4. Добавьте своего первого актёра!
+builderTools.legend.MachinimaTool.Page1.Actors = Актёры\n\
+Актёр — это объект, который можно анимировать с помощью ключевых кадров. Типы актёров приведены на следующей странице.
+builderTools.legend.MachinimaTool.Page1.AddingCameraActor = Добавление объект-камеры\n\
+1. Расположитесь там, где вы хотите установить камеру\n\
+2. Откройте меню машинимы\n\
+3. Нажмите на значок «+» под списком сцен\n\
+4. Выберите «Камера» из выпадающего списка\n\
+5. Теперь вы можете щёлкнуть по камере, чтобы изменить её положение, и нажать клавишу C, чтобы переключить вид камеры!
+
+builderTools.legend.MachinimaTool.Page2.Title = Виды актёров
+builderTools.legend.MachinimaTool.Page2.Description = Разные виды актёров служат различным целям для вашей машинимы. Все они являются анимируемыми объектами, которые позволяют вам управлять позицией, вращением и прочими значениями. Актёров можно добавить через меню машинимы
+builderTools.legend.MachinimaTool.Page2.CameraHeader = Камера
+builderTools.legend.MachinimaTool.Page2.CameraDesc = Позволяет перемещать камеру по траекториям и изменять различные параметры, такие как угол обзора и скорость.
+builderTools.legend.MachinimaTool.Page2.EntityHeader = Сущность
+builderTools.legend.MachinimaTool.Page2.EntityDesc = Анимированные персонажи с моделями. Поддерживают вращение тела и головы, а также анимационные события.
+builderTools.legend.MachinimaTool.Page2.PlayerHeader = Игрок
+builderTools.legend.MachinimaTool.Page2.PlayerDesc = Подобно сущности, ссылается на локального игрока.
+builderTools.legend.MachinimaTool.Page2.ReferenceHeader = Ссылка
+builderTools.legend.MachinimaTool.Page2.ReferenceDesc = Невидимые маркерные точки. Используются как цели для наведения и опорные позиции в сцене. Позволяют задавать точку фокуса для камеры, чтобы она автоматически следила за маркером.
+builderTools.legend.MachinimaTool.Page2.ItemHeader = Предмет
+builderTools.legend.MachinimaTool.Page2.ItemDesc = Отображает предметы в мире. Можно размещать и анимировать.
+builderTools.legend.MachinimaTool.Page2.AddActorCommand = Команда: .mach actor add [тип] [имя]\n\
+Типы: camera, entity, player, ref, item
+
+builderTools.legend.MachinimaTool.Page3.Title = Управление воспроизведением
+builderTools.legend.MachinimaTool.Page3.Description = Элементы управления воспроизведением позволяют предварительно просмотреть сцену, анимируя всех актеров по траекториям их ключевых кадров. Используйте их для просмотра времени, перехода между ключевыми кадрами и тестирования анимации. Каждый кадр обновляет всех актеров по траекториям их ключевых кадров, запуская анимацию.
+builderTools.legend.MachinimaTool.Page3.TogglePause = Воспроизведение / Пауза
+builderTools.legend.MachinimaTool.Page3.ContinuousPlayback = Непрерывное проигрывание (циклы)
+builderTools.legend.MachinimaTool.Page3.AutoRestart = Автоматический перезапуск в конце сцены
+builderTools.legend.MachinimaTool.Page3.RestartScene = Запустить сцену с начала
+builderTools.legend.MachinimaTool.Page3.EndScene = Перейти к финальному кадру
+builderTools.legend.MachinimaTool.Page3.NavigationTitle = Навигация по кадрам:
+builderTools.legend.MachinimaTool.Page3.FrameScrub = Прокрутить кадры (удерживайте для непрерывной прокрутки)
+builderTools.legend.MachinimaTool.Page3.JumpKeyframe = Перейти к предыдущему / следующему ключевому кадру
+builderTools.legend.MachinimaTool.Page3.SpeedModifiers = Удерживайте SHIFT для скорости 2x, ALT — для 0.5x
+
+builderTools.legend.MachinimaTool.Page4.Title = Редактирование ключевых кадров
+builderTools.legend.MachinimaTool.Page4.Description = Ключевые кадры определяют положение, поворот и параметры актёра в определённые моменты времени. Система интерполирует между ключевыми кадрами для создания плавных траекторий анимации. Добавляйте ключевые кадры для создания движения, редактируйте их для уточнения времени и позиционирования.
+builderTools.legend.MachinimaTool.Page4.AddKeyframe = Добавить новый ключевой кадр в конце дорожки актёра, расширяя анимацию
+builderTools.legend.MachinimaTool.Page4.AddAtCurrentFrame = Вставить ключевой кадр в текущую позицию воспроизведения
+builderTools.legend.MachinimaTool.Page4.CopyKeyframe = Скопировать выбранные параметры ключевого кадра для вставки на другого актёра или кадр
+builderTools.legend.MachinimaTool.Page4.DeleteKeyframe = Удалить выделенный ключевой кадр
+builderTools.legend.MachinimaTool.Page4.EditKeyframe = Откройте инструмент «Gizmo», чтобы настроить положение и вращение ключевых кадров
+builderTools.legend.MachinimaTool.Page4.MoveActor = Целиком переместить траекторию актёра
+builderTools.legend.MachinimaTool.Page4.EditFrameTime = Изменить, когда этот ключевой кадр появится на временной шкале
+builderTools.legend.MachinimaTool.Page4.AdjustFrameTime = Сдвинуть ключевой кадр пораньше или попозже
+
+builderTools.legend.MachinimaTool.Page5.Title = Взаимодействия мыши
+builderTools.legend.MachinimaTool.Page5.Description = Нажимайте на узлы ключевых кадров в мире для взаимодействия:
+builderTools.legend.MachinimaTool.Page5.SelectKeyframe = Выбрать ключевой кадр (войти в режим свободного перемещения)
+builderTools.legend.MachinimaTool.Page5.JumpToKeyframe = Сделать активным и переместиться к кадру
+builderTools.legend.MachinimaTool.Page5.GizmoTitle = Настройки инструмента «Gizmo»:
+builderTools.legend.MachinimaTool.Page5.TranslationGizmo = Открыть инструмент перемещения (зафиксирован по осям)
+builderTools.legend.MachinimaTool.Page5.RotationGizmo = Открыть инструмент поворота (голова/тело)
+builderTools.legend.MachinimaTool.Page5.FreeMoveTitle = Режим свободного перемещения:
+builderTools.legend.MachinimaTool.Page5.FreeMoveDescription = Нажмите ЛКМ, чтобы подтвердить позицию, ПКМ, чтобы отменить.\n\
+Удерживайте SHIFT для привязки к поверхностям на расстоянии.\n\
+Удерживайте ALT для игнорирования привязки к поверхности.
+
+builderTools.legend.MachinimaTool.Page6.Title = Режимы выбора
+builderTools.legend.MachinimaTool.Page6.Description = Режим выбора определяет, что перемещается, когда используются инструменты изменения. Выбирайте необходимый режим в зависимости от того, что вы хотите переместить.
+builderTools.legend.MachinimaTool.Page6.CycleMode = Переключение между режимами выбора
+builderTools.legend.MachinimaTool.Page6.KeyframeModeTitle = Режим ключевого кадра (по умолчанию)
+builderTools.legend.MachinimaTool.Page6.KeyframeModeDesc = Перемещает только выбранный ключевой кадр. Используйте для точной настройки отдельных точек траектории актёра, не затрагивая другие ключевые кадры.
+builderTools.legend.MachinimaTool.Page6.ActorModeTitle = Режим актёра
+builderTools.legend.MachinimaTool.Page6.ActorModeDesc = Перемещает все ключевые кадры для выбранного актёра. Весь путь смещается как один объект, сохраняя форму анимации.
+builderTools.legend.MachinimaTool.Page6.SceneModeTitle = Режим сцены
+builderTools.legend.MachinimaTool.Page6.SceneModeDesc = Перемещает исходную точку всей сцены, перемещая всех актёров и их траектории вместе. Полезно для перемещения всей вашей машинимы в другое место.
+
+builderTools.legend.MachinimaTool.Page7.Title = Отображение и начало
+builderTools.legend.MachinimaTool.Page7.DisplayTitle = Изменение отображения:
+builderTools.legend.MachinimaTool.Page7.ToggleDisplay = Переключить отображение наложения редактора
+builderTools.legend.MachinimaTool.Page7.TogglePathNodes = Переключить видимость узлов траекторий
+builderTools.legend.MachinimaTool.Page7.ToggleCamera = Включить/выключить объект-камеру
+builderTools.legend.MachinimaTool.Page7.ToggleFrustum = Переключить отображение области обзора камеры
+builderTools.legend.MachinimaTool.Page7.OriginTitle = Управление началом сцены:
+builderTools.legend.MachinimaTool.Page7.GoToOrigin = Телепортироваться к началу сцены
+builderTools.legend.MachinimaTool.Page7.SetOrigin = Установить начало сцены на позицию игрока
+builderTools.legend.MachinimaTool.Page7.OffsetToOrigin = Сдвиг всей сцены к позиции игрока
+
+builderTools.legend.MachinimaTool.Page8.Title = Траектории и кривые
+builderTools.legend.MachinimaTool.Page8.Description = Выберите способ интерполяции ключевых кадров:
+builderTools.legend.MachinimaTool.Page8.LinearHeader = Линейная (по умолчанию)
+builderTools.legend.MachinimaTool.Page8.LinearDesc = Прямые линии между ключевыми кадрами. Простое и предсказуемое движение.
+builderTools.legend.MachinimaTool.Page8.BezierHeader = Кривая Безье
+builderTools.legend.MachinimaTool.Page8.BezierDesc = Плавные кривые с управляющими маркерами, которые можно перетащить для формирования траектории.
+builderTools.legend.MachinimaTool.Page8.SplineHeader = Сплайн-кривая
+builderTools.legend.MachinimaTool.Page8.SplineDesc = Автоматические плавные кривые, которые проходят через все ключевые кадры.
+builderTools.legend.MachinimaTool.Page8.BezierCommands = Команды траектории:
+builderTools.legend.MachinimaTool.Page8.EnableBezier = Включить кривые Безье
+builderTools.legend.MachinimaTool.Page8.SmoothBezier = Плавные маркеры
+builderTools.legend.MachinimaTool.Page8.EnableSpline = Включить сплайн-кривые
+
+builderTools.legend.MachinimaTool.Page9.Title = Команды консоли
+builderTools.legend.MachinimaTool.Page9.SceneCommands = Сцена: .mach scene [load | copy | rename]
+builderTools.legend.MachinimaTool.Page9.ActorCommands = Актёр: .mach actor [list | add | remove | set | model | move | clone | rotate | scale | clear]
+builderTools.legend.MachinimaTool.Page9.EventCommands = События: .mach event [list | add | remove]\n\
+Типы событий: animation, camera, command, particle, target
+builderTools.legend.MachinimaTool.Page9.FileCommands = Файлы: .mach save | load | files | autosave [секунды]
+builderTools.legend.MachinimaTool.Page9.UtilityCommands = Инструменты: .mach tool | speed [значение] | align | restart
+
+builderTools.legend.PasteTool.Page1.Title = Кисть вставки префабов
+builderTools.legend.PasteTool.Page1.Description = Позволяет вам быстро размещать префабы как будто используя кисть. Поддерживает большинство функций инструмента «Кисть для рисования».
+builderTools.legend.PasteTool.Page1.LoadPrefabOrCopy = Загрузить префаб или скопировать выделение
+builderTools.legend.PasteTool.Page1.UseSelectionContents = Для использования содержимого выделения, сделайте выделение, используя инструмент «Выделение», и введите команду «/copy», затем вернитесь к инструменту «Вставка», чтобы использовать вашу копию
+builderTools.legend.PasteTool.Page1.OpensPrefabList = Открыть список префабов; нажмите на префаб для загрузки
+builderTools.legend.PasteTool.Page1.PastePrefab = Вставить префаб; удерживайте, чтобы рисовать префабом
+builderTools.legend.PasteTool.Page1.StickPrefab = Прикрепить префаб к цели или отсоединить, если он уже прикреплен
+builderTools.legend.PasteTool.Page1.RotatePrefabY = Повернуть по оси Y
+builderTools.legend.PasteTool.Page1.RotatePrefabX = Повернуть по оси X
+builderTools.legend.PasteTool.Page1.RotatePrefabZ = Повернуть по оси Z
+builderTools.legend.PasteTool.Page1.ShowTexture = Переключить отображение текстур блоков
+builderTools.legend.PasteTool.Page1.CycleOrigin = Изменить точку привязки (снизу/по центру/сверху)
+builderTools.legend.PasteTool.Page2.Title = Клавиши модификаторов
+builderTools.legend.PasteTool.Page2.ShiftPrefabLeftRight = Сдвинуть префаб влево или вправо
+builderTools.legend.PasteTool.Page2.ShiftPrefabForwardBackward = Сдвинуть префаб вперёд или назад
+builderTools.legend.PasteTool.Page2.ShiftPrefabUp = Сдвинуть префаб вверх
+builderTools.legend.PasteTool.Page2.ShiftPrefabDown = Сдвинуть префаб вниз
+builderTools.legend.PasteTool.Page2.RotatePrefabLeftRight = Повернуть префаб влево или вправо
+builderTools.legend.PasteTool.Page2.RollPrefabLeftRight = Наклонить префаб влево или вправо
+builderTools.legend.PasteTool.Page2.RollPrefabForwardBackward = Наклонить префаб вперёд или назад
+builderTools.legend.PasteTool.Page2.ResetShifting = Сбросить сдвиг
+builderTools.legend.PasteTool.Page2.ResetRotation = Сбросить поворот
+
+builderTools.legend.TintBrush.Page1.Title = Кисть оттенка
+builderTools.legend.TintBrush.Page1.Description = Позволяет вам раскрашивать и смешивать оттенки на блоках.
+builderTools.legend.TintBrush.Page1.BlendTints = Смешать оттенки там, куда вы смотрите
+builderTools.legend.TintBrush.Page1.PaintTints = Раскрасить выбранным цветом там, куда вы смотрите
+builderTools.legend.TintBrush.Page1.PickColor = Скопировать оттенок у цели
+builderTools.legend.TintBrush.Page1.UndoLastBrush = Отменить последнее действие кистью
+builderTools.legend.TintBrush.Page1.RedoLastUndo = Повторить последнее действие кистью
+builderTools.legend.TintBrush.Page1.EditInventoryProperties = Изменяйте цвет, прозрачность, размер и форму из инвентаря
+
+builderTools.legend.SculptBrush.Page1.Title = Скульптурная кисть
+builderTools.legend.SculptBrush.Page1.Description = Позволяет повысить и понизить уровень рельефа для точного моделирования и смешивания форм. Поддерживает большинство функций инструмента «Кисть для рисования».
+builderTools.legend.SculptBrush.Page1.MeltAwayBlocks = Слой за слоем удаляйте те блоки, на которые вы нацелены
+builderTools.legend.SculptBrush.Page1.RaiseLayer = Поднять слой блоков, на который вы нацелены
+builderTools.legend.SculptBrush.Page1.Smooth = Сгладить неровную местность
+builderTools.legend.SculptBrush.Page1.MaterialSelectedDescription = Размещает слой выбранного материала по направлению взгляда
+builderTools.legend.SculptBrush.Page1.SelectTargetMaterial = Выбрать материал, на который вы нацелены
+builderTools.legend.SculptBrush.Page1.UndoLastBrush = Отменить последнее действие кистью
+builderTools.legend.SculptBrush.Page1.RedoLastUndo = Повторить последнее отменённое действие
+builderTools.legend.SculptBrush.Page1.EditInventoryProperties = Редактировать материалы, размер, форму и другие свойства из инвентаря
+
+builderTools.legend.SelectionTool.Page1.Title = Стандартное выделение
+builderTools.legend.SelectionTool.Page1.CreatingSelection = Создание выделения:
+builderTools.legend.SelectionTool.Page1.HoldAndDrag = 1. Удерживайте и перетащите, чтобы выбрать первую ось, затем отпустите
+builderTools.legend.SelectionTool.Page1.AdjustAndClick = 2. Переместите мышь и нажмите ещё раз, чтобы задать третье измерение
+builderTools.legend.SelectionTool.Page1.ClearSelection = Очистить выделенное
+builderTools.legend.SelectionTool.Page1.ClickDragPanels = Нажмите и перетащите на панелях выделения
+builderTools.legend.SelectionTool.Page1.ChangeSelectionSize = Изменить размер выбранной области
+builderTools.legend.SelectionTool.Page1.MoveSelection = Переместить выделение
+builderTools.legend.SelectionTool.Page1.ExtrudeFace = Выдавить грань
+builderTools.legend.SelectionTool.Page1.MultipleSelections = Множественные выделения:
+builderTools.legend.SelectionTool.Page1.NextSelection = Следующее выделение
+builderTools.legend.SelectionTool.Page1.PreviousSelection = Предыдущее выделение
+builderTools.legend.SelectionTool.Page1.SetRedPoint = Поместить красную точку на точку прицеливания
+builderTools.legend.SelectionTool.Page1.SetGreenPoint = Поместить зелёную точку на точку прицеливания
+builderTools.legend.SelectionTool.Page2.Title = Копирование / Перемещение / Повороты
+builderTools.legend.SelectionTool.Page2.WithSelectionCreated = С созданным выделением:
+builderTools.legend.SelectionTool.Page2.ShowMoveTool = Показать инструмент перемещения
+builderTools.legend.SelectionTool.Page2.AttachToCursor = Прикрепить выделение к курсору
+builderTools.legend.SelectionTool.Page2.ShowRotationTool = Показать инструмент вращения
+builderTools.legend.SelectionTool.Page2.PasteAndExit = Вставить и выйти
+builderTools.legend.SelectionTool.Page2.DuplicatePasteContinue = Дублировать, вставить и продолжить
+builderTools.legend.SelectionTool.Page2.CancelMovement = Отменить перемещение и вращение
+builderTools.legend.SelectionTool.Page2.DuplicateSelection = Дублировать выделение, затем войти в режим перемещения/вращения
+builderTools.legend.SelectionTool.Page2.UsingYourSelection = Используя ваше выделение:
+builderTools.legend.SelectionTool.Page2.CopySelection = Скопировать выделенное
+builderTools.legend.SelectionTool.Page2.CopyUsageOptions = Затем используйте инструмент «Вставка» (кисть + предварительный просмотр) или команду «/paste»
+builderTools.legend.SelectionTool.Page2.SavingPrefabs = Сохранение префабов:
+builderTools.legend.SelectionTool.Page2.SavePrefabCommand = Сохраните выделенную область в качестве префаба с помощью команды
+builderTools.legend.SelectionTool.Page2.LoadPrefabReference = См. панель справки инструмента «Вставка» для загрузки префаба через пользовательский интерфейс
+builderTools.legend.SelectionTool.Page3.Title = Команды выделения
+builderTools.legend.SelectionTool.Page3.BasicCommands = Основные команды:\n\
+– /set [заполнить выделенную область блоками]\n\
+– /clear [удалить все блоки в выделенной области]\n\
+– /walls [возвести стены в выделенной области]\n\
+– /move [переместить область по направлению взгляда]\n\
+– /undo и /redo [отменить и повторить последние несколько действий]\n\
+– /copy [копировать область в буфер обмена]\n\
+– /cut [вырезать область в буфер обмена]\n\
+– /paste [вставить содержимое буфера на позицию персонажа]\n\
+– /stack [повторить выбранную область несколько раз по направлению взгляда]\n\
+– /replace [заменить один материал другим]\n\
+– /hollow [создать полость]\n\
+– /flip [зеркально отразить область по направлению взгляда]\n\
+– /rotate [повернуть область]\n\
+– /expand [вытянуть область по направлению взгляда]\n\
+– /contract [сжать выделенную область]\n\
+– /deselect [снять выделение]
+builderTools.legend.SelectionTool.Page3.SeeHelpMenu = Информацию о других командах для работы с выделенными областями можно найти в меню «/help»!
+
+builderTools.legend.RulerTool.Page1.Title = Основные измерения
+builderTools.legend.RulerTool.Page1.Description = Инструмент «Линейка» позволяет одновременно измерять расстояния между несколькими точками в пространстве.
+builderTools.legend.RulerTool.Page1.PlacePoint = Разместить точку измерения в выбранном месте
+builderTools.legend.RulerTool.Page1.EndCurrentLine = Завершить текущую линию измерения и начать новую
+builderTools.legend.RulerTool.Page1.SnapToAngles = Удерживайте, чтобы включить привязку к углам 45° для точных измерений
+builderTools.legend.RulerTool.Page1.DistanceMeasurement = Измерения расстояния отображаются в каждой точке и вдоль каждого отрезка линии. Линии обозначены цветами: красный (ось X), зелёный (ось Y), синий (ось Z), белый (диагональ)
+
+builderTools.legend.RulerTool.Page2.Title = Редактирование точек и линий
+builderTools.legend.RulerTool.Page2.PointEditing = Редактировать существующие точки:
+builderTools.legend.RulerTool.Page2.MovePoint = Нажмите ПКМ по существующей точке, чтобы переместить её
+builderTools.legend.RulerTool.Page2.DropPoint = Нажмите ПКМ ещё раз, чтобы оставить точку в новом положении
+builderTools.legend.RulerTool.Page2.DeletePoint = Удалить выделенную точку
+builderTools.legend.RulerTool.Page2.ClearCurrentLine = Удалить все точки с текущей линии
+builderTools.legend.RulerTool.Page2.ClearAllLines = Очистить все линии и сбросить инструмент
+
+builderTools.legend.RulerTool.Page3.Title = Множественные линии измерения
+builderTools.legend.RulerTool.Page3.Description = Инструмент «Линейка» позволяет создавать и управлять несколькими отдельными линиями измерений. Каждая линия отслеживается независимо и может редактироваться отдельно.
+builderTools.legend.RulerTool.Page3.NextLine = Переключить на следующую линию измерения
+builderTools.legend.RulerTool.Page3.PreviousLine = Переключить на предыдущую линию измерения
+builderTools.legend.RulerTool.Page3.SwitchToLine = Нажмите ЛКМ по точке на другой линии для переключения на эту линию
+builderTools.legend.RulerTool.Page3.WorkflowTip = Совет: После размещения точек на одной линии нажмите ЛКМ, чтобы завершить её и автоматически начать новую линию. Неактивные линии отображаются с пониженной прозрачностью.
+
+builderTools.legend.SelectPrefabTool.Page1.Title = Выбор префаба
+builderTools.legend.SelectPrefabTool.Page1.Description = Редактор префабов создаёт временную среду для их изменения и повторного сохранения. Изменения сбрасываются при выходе из редактора без сохранения.
+builderTools.legend.SelectPrefabTool.Page1.SelectingPrefabs = Выбор префабов:
+builderTools.legend.SelectPrefabTool.Page1.SelectPrefab = Нажмите на точку привязки префаба для её выбора
+builderTools.legend.SelectPrefabTool.Page1.UnselectPrefab = Отменить выбор текущего префаба
+builderTools.legend.SelectPrefabTool.Page1.EditingPrefabs = Редактирование префабов:
+builderTools.legend.SelectPrefabTool.Page1.OpenSaveUI = Открыть интерфейс сохранения/настройки
+builderTools.legend.SelectPrefabTool.Page1.UpdateBoundingBox = Обновить ограничивающую область выбранного префаба в соответствии с вашим текущим выделением
+builderTools.legend.SelectPrefabTool.Page1.TeleportToPrefab = Открыть интерфейс телепортации к префабам
+builderTools.legend.SelectPrefabTool.Page1.QuickAccess = Быстрый доступ:
+builderTools.legend.SelectPrefabTool.Page1.SwitchWorlds = Вернуться в предыдущий мир
+builderTools.legend.SelectPrefabTool.Page1.SetAnchor = Установить точку привязки туда, куда вы смотрите
+builderTools.legend.SelectPrefabTool.Page1.UsefulCommands = Полезные команды:
+builderTools.legend.SelectPrefabTool.Page1.KillCommand = /pedit kill — Удаляет все сущности из выбранного префаба\n\
+/pedit exit — Выход из редактора префабов без сохранения изменений
+
+builderTools.tools.Paste.args.Origin.name = Точка начала
+builderTools.tools.Paste.args.Origin.values.Anchor = Привязка
+builderTools.tools.Paste.args.Origin.values.Bottom = Низ
+builderTools.tools.Paste.args.Origin.values.Center = Центр
+builderTools.tools.Paste.args.Origin.values.Top = Верх
+
+builderTools.legend.EntityTool.Page1.Title = Инструмент сущностей
+builderTools.legend.EntityTool.Page1.Description = Создаёт NPC, а также модели предметов, блоков и существ. Выбирайте, двигайте, вращайте и изменяйте размер сущностей в вашем мире.
+builderTools.legend.EntityTool.Page1.SelectingEntities = Выбор сущностей:
+builderTools.legend.EntityTool.Page1.SelectEntity = Выбрать/захватить сущность
+builderTools.legend.EntityTool.Page1.FreeMove = Свободное перемещение сущности (удерживайте и перетаскивайте)
+builderTools.legend.EntityTool.Page1.CancelMovement = Отменить перемещение и вернуть позицию
+builderTools.legend.EntityTool.Page1.AdjustDistance = Настроить расстояние до сущности
+
+builderTools.legend.EntityTool.Page2.Title = Режимы преобразования
+builderTools.legend.EntityTool.Page2.TransformModes = Режимы преобразования:
+builderTools.legend.EntityTool.Page2.TranslateMode = Войти в режим перемещения
+builderTools.legend.EntityTool.Page2.RotateMode = Перейти в режим вращения
+builderTools.legend.EntityTool.Page2.RotateHeadMode = Перейти в режим вращения головы
+builderTools.legend.EntityTool.Page2.FreeMoveMode = Привязать к курсору
+builderTools.legend.EntityTool.Page2.Scale = Изменить размер выбранной сущности
+
+builderTools.legend.EntityTool.Page3.Title = Действия
+builderTools.legend.EntityTool.Page3.EntityActions = Действия с сущностью:
+builderTools.legend.EntityTool.Page3.Clone = Клонировать выбранную сущность
+builderTools.legend.EntityTool.Page3.Remove = Удалить выбранную сущность
+builderTools.legend.EntityTool.Page3.Freeze = Заморозить/разморозить сущность
+builderTools.legend.EntityTool.Page3.MovementOptions = Настройки движения:
+builderTools.legend.EntityTool.Page3.SurfaceLock = Переключить привязку к поверхности
+builderTools.legend.EntityTool.Page3.SpawnUI = Интерфейс создания сущности:
+builderTools.legend.EntityTool.Page3.OpenSpawnUI = Открыть интерфейс создания сущности
+
+builderTools.panel.selectedEntity = Выбранная сущность
+builderTools.panel.entitySettings = Настройки инструмента сущностей
+builderTools.panel.noSelection = Сущность не выбрана
+builderTools.panel.entityType = Тип
+builderTools.panel.entityModel = Модель
+builderTools.panel.entityName = Имя
+builderTools.panel.entityPosition = Позиция
+builderTools.panel.entityRotation = Вращение
+builderTools.panel.entityScale = Размер
+builderTools.panel.entityAllowPickup = Разрешить подбор
+builderTools.panel.entityCollision = Столкновение
+builderTools.panel.collisionType.none = Отсутствует
+builderTools.panel.collisionType.soft = Мягкое
+builderTools.panel.collisionType.hard = Жёсткое
+builderTools.panel.entityClone = Клонировать
+builderTools.panel.entityRemove = Удалить
+builderTools.panel.entityPin = Закрепить сущность
+builderTools.panel.entityUnpin = Открепить сущность
+builderTools.panel.surfaceLock = Привязать к поверхности
+builderTools.panel.gridSnap = Сетка привязки
+builderTools.panel.gridSize = Размер сетки
+
+builderTools.commands.log.argValueChanged = {argKey} изменено на {argValue}
+builderTools.commands.mode = Режим
+builderTools.commands.keepEmptyBlocks = Сохранить блоки «Editor_Empty»
+builderTools.commands.executeCommand = Выполнить команду
+builderTools.commands.material = Материал
+builderTools.commands.weight = Вес
+builderTools.commands.removeMaterial = Удалить материал
+builderTools.commands.pitch = Вращение вокруг оси X
+builderTools.commands.addMaterial = Добавить материал
+builderTools.commands.direction = Направление
+builderTools.commands.includeEmpty = Включать блоки пустоты
+builderTools.commands.includeEntities = Включать сущности
+builderTools.commands.wall.thickness = Толщина
+builderTools.commands.wall.roof = Крыша
+builderTools.commands.wall.floor = Пол
+builderTools.commands.stack.count = Количество
+builderTools.commands.stack.spacing = Промежуток
+builderTools.commands.move.distance = Расстояние
+builderTools.commands.clear.description = Удаляет блоки в текущем выделении.
+builderTools.commands.clearEntities.description = Удаляет все сущности в текущем выделении.
+builderTools.commands.selection.set = УСТАНОВКА
+builderTools.commands.selection.wall = СТЕНА
+builderTools.commands.selection.fill = ЗАПОЛНЕНИЕ
+builderTools.commands.selection.replace = ЗАМЕНА
+builderTools.commands.selection.clear = ОЧИСТКА
+builderTools.commands.selection.clear_entities = ОЧИСТКА СУЩНОСТЕЙ
+builderTools.commands.selection.stack = ПРОДЛЕНИЕ
+builderTools.commands.selection.move = ПЕРЕМЕЩЕНИЕ
+builderTools.commands.direction.forward = Вперёд
+builderTools.commands.direction.backward = Назад
+builderTools.commands.direction.left = Влево
+builderTools.commands.direction.right = Вправо
+builderTools.commands.direction.up = Вверх
+builderTools.commands.direction.down = Вниз
+
+builderTools.entityType.npc = NPC
+builderTools.entityType.item = Предмет
+builderTools.entityType.model = Модель
+builderTools.entityType.block = Блок
+builderTools.entityType.unknown = Неизвестно
+builderTools.entityModel.fallback.npc = NPC #{id}
+builderTools.entityModel.fallback.item = Предмет #{id}
+builderTools.entityModel.fallback.model = Модель #{id}
+builderTools.entityModel.fallback.block = Блок #{id}
+builderTools.entityModel.fallback.unknown = #{id}
+
+builderTools.panel.entityLightEnabled = Освещение
+builderTools.panel.entityLightColor = Цвет освещения
+builderTools.panel.entityLightRadius = Радиус освещения
+builderTools.panel.npcDebug = Отладка NPC
+builderTools.panel.npcState = Состояние
+builderTools.panel.npcHealth = Здоровье
+builderTools.panel.npcStamina = Выносливость
+builderTools.panel.npcSpeed = Скорость
+builderTools.panel.npcTarget = Цель
+builderTools.panel.npcTarget.none = Отсутствует
+
+# Builder Tools Chat Log
+builderTools.brush.log.setPaintMode = Установлен режим рисования для инструмента «Кисть для рисования» на: {value}
+builderTools.brush.log.setBrushOrigin = Установлено основание кисти на: {origin}
+builderTools.brush.log.setBrushShape = Форма кисти на установлена на: {shape}
+builderTools.brush.log.removedFavoriteMaterial = {block} убран из избранных материалов
+builderTools.brush.log.addedFavoriteMaterial = {block} добавлен в избранные материалы
+builderTools.log.brushMaterialChanged = Материал кисти изменён на: {value}
+builderTools.log.brushKeyChanged = Ключ кисти изменён на: {value}
+builderTools.log.argChanged = {key} изменен на: {value}
+builderTools.log.invalidBlockType = «{block}» не является действительным типом блока
+
+# === confirmQuitOverlay ===
+confirmQuitOverlay.title = Выход
+confirmQuitOverlay.text = Вы уверены, что хотите выйти?
+
+confirmQuitOverlay.buttons.returnToGame = Вернуться в игру
+confirmQuitOverlay.buttons.quitToDesktop = Выйти на рабочий стол
+# === contentCreation ===
+contentCreation.pageTitle = Творческие инструменты
+
+contentCreation.introText = Это пространство, где вы можете получить доступ к различным инструментам и редакторам, которые могут помочь в создании контента в Hytale.\n\
+\n\
+Чтобы начать, просто выберите один из инструментов в меню выше.
+
+contentCreation.notification.noBlockTargeted = Вам нужно выбрать блок, чтобы открыть его в редакторе ресурсов.
+
+# Blockbench Modals
+contentCreation.modal.blockbench.installRequired.title = Необходимо установить Blockbench
+contentCreation.modal.blockbench.installRequired.text = Мы используем Blockbench для редактирования 3D-моделей. Похоже, у вас не установлен Blockbench.\n\nЗапустить Blockbench из Hytale можно только в том случае, если вы установили Blockbench с помощью программы установки.\n\nХотите ли вы установить его сейчас?
+contentCreation.modal.blockbench.installRequired.confirm = Установить Blockbench
+contentCreation.modal.blockbench.pluginRequired.title = Требуется плагин Hytale
+contentCreation.modal.blockbench.pluginRequired.text = Похоже, у вас установлен Blockbench, но плагин Hytale отсутствует.\n\nПожалуйста, установите плагин Hytale. Инструкции по установке можно найти на сайте Blockbench.
+contentCreation.modal.blockbench.pluginRequired.confirm = Показать инструкции по установке
+contentCreation.modal.blockbench.launchFailed.title = Не удалось запустить Blockbench
+contentCreation.modal.blockbench.launchFailed.text = Blockbench был найден в вашей системе, но нам не удалось его запустить.\n\nПожалуйста, попробуйте запустить Blockbench вручную.
+
+contentCreation.navigation.assets = Ресурсы
+
+contentCreation.navigation.assetEditor = Редактор ресурсов
+contentCreation.navigation.assetEditor.tooltipTitle = Запустить редактор ресурсов
+contentCreation.navigation.assetEditor.tooltipDesc = Запускает внешнюю программу, которая позволяет редактировать ресурсы игры в реальном времени. Вы можете быстро запустить с помощью сочетания клавиш ALT+B или открыть предмет/блок, на который вы навели курсор, с помощью SHIFT+H.
+contentCreation.navigation.blockbench = Редактор моделей
+contentCreation.navigation.blockbench.tooltipTitle = Запустить Blockbench (редактор моделей)
+contentCreation.navigation.blockbench.tooltipDesc = Создавайте свои собственные модели и анимации для Hytale.
+contentCreation.navigation.nodeeditor = Редактор узлов ресурсов
+contentCreation.navigation.nodeeditor.tooltipTitle = Запустите редактор узлов ресурсов
+contentCreation.navigation.nodeeditor.tooltipDesc = Редактируйте ресурсы с помощью визуального редактора узлов.
+contentCreation.navigation.machinima = Машинима
+contentCreation.navigation.machinima.tooltipTitle = Открыть редактор машинимы
+contentCreation.navigation.machinima.tooltipDesc = Создавайте свои собственные фильмы внутри Hytale, используя редактор машинимы.
+contentCreation.navigation.buildertools = Строительные инструменты
+contentCreation.navigation.buildertools.tooltipTitle = Открыть строительные инструменты
+contentCreation.navigation.buildertools.tooltipDesc = Инструменты редактирования (выделение, кисть и прочее)\n\
+\n\
+Изменяйте блоки в вашем мире с помощью инструментов редактирования, которые находятся во вкладках с инструментами в творческом инвентаре.
+
+contentCreation.modal.nodeeditor.nonsupported.title = Неподдерживаемая платформа
+contentCreation.modal.nodeeditor.nonsupported.text = Редактор узлов не поддерживается на вашей платформе.\n\nВ данный момент мы поддерживаем только Windows и работаем над реализацией на всех платформах ПК.
+
+contentCreation.navigation.worldtools = Мир
+contentCreation.navigation.worldtools.prefabEditor = Редактор префабов
+contentCreation.navigation.worldtools.prefabEditor.tooltipTitle = Создавайте или редактируйте префабы в отдельном пространстве.
+contentCreation.navigation.worldtools.prefabList = Список префабов
+contentCreation.navigation.worldtools.prefabList.tooltipTitle = Отображает список всех созданных пользователем префабов; нажмите на любой из них для загрузки его в инструмент «Вставка».
+contentCreation.navigation.worldtools.spawnEntity = Создание сущностей
+contentCreation.navigation.worldtools.spawnParticle = Создание частиц
+contentCreation.navigation.worldtools.changeModel = Изменить модель игрока
+contentCreation.navigation.worldtools.tintChunk = Покраска чанка
+contentCreation.navigation.worldtools.instances = Шаблоны миров/фрагментов
+contentCreation.navigation.worldtools.playSound = Воспроизвести звук
+contentCreation.navigation.worldtools.playSound.tooltipTitle = Просмотр и воспроизведение звуковых событий.
+contentCreation.navigation.worldtools.importObj = Импортировать OBJ
+contentCreation.navigation.worldtools.importObj.tooltipTitle = Конвертировать 3D OBJ-модели в воксели и скопировать в буфер обмена.
+contentCreation.navigation.worldtools.importImage = Импортировать изображение
+
+contentCreation.navigation.help = Помощь
+contentCreation.navigation.help.commands = Команды
+contentCreation.navigation.help.clientLogs = Логи клиента
+contentCreation.navigation.help.serverLogs = Логи сервера
+# === controls ===
+# Timeline Control
+controls.timeline.tooltip.muteTrack = Заглушить дорожку
+controls.timeline.tooltip.playPause = Воспроизведение/Пауза
+controls.timeline.tooltip.stop = Остановить
+controls.timeline.tooltip.addTrack = Добавить дорожку
+controls.timeline.button.autoRestart = Автоматический перезапуск
+controls.timeline.tooltip.toggleLoop = Включить зацикливание
+controls.timeline.label.time = Время: {time} сек.
+controls.timeline.label.frame = Кадр: {frame}
+controls.timeline.label.duration = Продолжительность: {duration}
+controls.timeline.label.fps = Скорость воспроизведения:
+controls.timeline.tooltip.keyframe = Кадр: {time}
+# === devTools ===
+devTools.tabs.Console = Консоль
+devTools.tabs.GameInfo = Информация об игре
+
+devTools.options = Настройки
+
+devTools.popupMenu.copyGameInfo = Скопировать информацию об игре в буфер обмена
+
+devTools.gameStats.popupMenu.editInAssetEditor = Изменить в редакторе ресурсов
+devTools.gameStats.popupMenu.copyValue = Скопировать значение
+
+devTools.logEntry.popupMenu.copyMessage = Скопировать сообщение
+
+devTools.gameInfo.sections.Build = Сборка
+devTools.gameInfo.sections.Hardware = Оборудование
+devTools.gameInfo.sections.World = Мир
+devTools.gameInfo.sections.Chunks = Чанки
+devTools.gameInfo.sections.AtlasSizes = Размеры атласа
+devTools.gameInfo.sections.Assets = Ресурсы
+devTools.gameInfo.sections.UI = Интерфейс
+devTools.gameInfo.sections.Particles = Частицы
+devTools.gameInfo.sections.Network = Сеть
+
+devTools.gameInfo.keys.Branch = Ветка
+devTools.gameInfo.keys.Revision = Проверка
+devTools.gameInfo.keys.FrameworkVersion = Версия .Net
+
+devTools.gameInfo.keys.GPUVendor = ГП
+devTools.gameInfo.keys.GPURenderer = Графический рендерер
+devTools.gameInfo.keys.GPUVersion = Версия ГП
+devTools.gameInfo.keys.WindowSize = Размер окна
+devTools.gameInfo.keys.ViewportSize = Размер области просмотра
+devTools.gameInfo.keys.SceneSize = Размер сцены
+
+devTools.gameInfo.keys.Biome = Биом
+devTools.gameInfo.keys.Zone = Зона
+devTools.gameInfo.keys.Environment = Окружающая среда
+devTools.gameInfo.keys.Weather = Погода
+devTools.gameInfo.keys.Entities = Сущности
+devTools.gameInfo.keys.AudioEvents = Звуковые события
+devTools.gameInfo.keys.SoundEffect = Звуковой эффект
+devTools.gameInfo.keys.ViewDistance = Дальность прорисовки
+devTools.gameInfo.keys.Heightmap = Карта высот
+devTools.gameInfo.keys.Tint = Оттенок
+devTools.gameInfo.keys.Light = Освещение
+devTools.gameInfo.keys.Music = Музыка
+devTools.gameInfo.keys.TargetBlock = Целевой блок
+devTools.gameInfo.keys.HitBox = Хитбокс
+devTools.gameInfo.keys.Orientation = Ориентация
+devTools.gameInfo.keys.FeetPosition = Положение ног
+devTools.gameInfo.keys.ChunkPosition = Позиция чанка
+
+devTools.gameInfo.keys.MapAtlasSize = Карта
+devTools.gameInfo.keys.EntityAtlasSize = Сущность
+devTools.gameInfo.keys.IconAtlasSize = Иконка
+devTools.gameInfo.keys.UIAtlasSize = Интерфейс
+devTools.gameInfo.keys.CustomUIAtlasSize = Пользовательский интерфейс
+
+devTools.gameInfo.keys.ChunksLoaded = Загружено
+devTools.gameInfo.keys.ChunksDrawable = Доступны для прогрузки
+devTools.gameInfo.keys.ChunksMax = Максимум
+devTools.gameInfo.keys.ChunksQueued = В очереди
+devTools.gameInfo.keys.ChunksRebuilding = Восстановление
+devTools.gameInfo.keys.ChunksUploadReady = Загрузка готова
+devTools.gameInfo.keys.ChunksToUpdate = Обновить
+devTools.gameInfo.keys.ChunksUpToDate = Актуально
+
+devTools.gameInfo.keys.ActivelyReferencedAssets = Активно используемые
+devTools.gameInfo.keys.BuiltInAssets = Встроенные
+devTools.gameInfo.keys.CachedAssets = Кэшировано
+
+devTools.gameInfo.keys.UIScale = Размер
+
+devTools.gameInfo.keys.ParticleSystems = Системы частиц
+devTools.gameInfo.keys.ParticleProxies = Прокси частиц
+devTools.gameInfo.keys.ParticleBlend = Смешивание частиц
+devTools.gameInfo.keys.ParticleDistortion = Искажение частиц
+devTools.gameInfo.keys.ParticleErosion = Эрозия частиц
+
+devTools.gameInfo.keys.NetworkSent = Отправлено
+devTools.gameInfo.keys.NetworkReceived = Получено
+devTools.gameInfo.keys.QuicStreams = Поток QUIC
+devTools.gameInfo.keys.QuicGameStream = Игровой поток
+devTools.gameInfo.keys.QuicVoiceStream = Голосовой поток
+# === disconnection ===
+disconnection.title.disconnected = Потеряно соединение с сервером
+disconnection.title.failedToConnect = Не удалось подключиться к серверу
+
+disconnection.button.quitToMainMenu = Выйти в главное меню
+disconnection.button.reconnect = Переподключиться
+disconnection.button.reconnect.inProgress = Переподключение…
+
+disconnection.button.tryAgain = Попробовать снова
+disconnection.button.tryAgain.inProgress = Подключение…
+disconnection.button.manageMods = Управление модами
+
+disconnection.autoConnectingIn = Подключение через {seconds}
+
+disconnection.error.unexpectedError = Произошла неизвестная ошибка
+disconnection.error.noConnectectionEstablished = Не удалось установить соединение
+disconnection.error.rateLimited = Количество запросов ограничено. Подождите немного, прежде чем повторить попытку.
+disconnection.error.authFailed = Аутентификация не удалась. Пожалуйста, перезайдите в игру и попробуйте снова.
+disconnection.error.notAuthenticated = Вы должны войти в систему, чтобы подключаться к многопользовательским серверам.
+disconnection.error.timeout = Время ожидания вышло. Пожалуйста, проверьте подключение к интернету и попробуйте снова.
+disconnection.error.versionMismatch = Не удалось присоединиться из-за несовместимости версий между клиентом и сервером.
+disconnection.error.clientOutdated = Ваша версия игры устарела. Пожалуйста, обновите её, чтобы присоединиться к этому серверу.
+disconnection.error.serverOutdated = Сервер работает на более старой версии и не может установить соединение с вами.
+disconnection.error.serverFailedToBoot = Не удалось запустить сервер.
+disconnection.shutdownReason.validateError.launcherAssets = Схема не сгенерирована из-за ресурсов лаунчера.
+disconnection.shutdownReason.validateError.detail = Не удалось проверить ресурс:\n{detail}
+disconnection.shutdownReason.crash.schemaGenerationFailed = Не удалось сгенерировать схему.
+disconnection.shutdownReason.crash.startFailed = Не удалось запустить сервер! {detail}
+disconnection.shutdownReason.shutdown.schemaGenerated = Схема сгенерирована.
+disconnection.shutdownReason.shutdown.devToolsRequest = Запрос о завершении работы DevTools.
+disconnection.shutdownReason.shutdown.stressTestFinished = Стресс-тестирование окончено!
+disconnection.shutdownReason.missingAssets.failedToLoad = Не удалось загрузить наборы ресурсов.
+disconnection.shutdownReason.pluginError.detail = Не удалось загрузить {count, plural, one {следующий плагин} few {следующие плагины} other {следующие плагины}}:\n{detail}
+disconnection.shutdownReason.pluginDuplicate = Попытка загрузки дубликата плагина: {plugin}
+disconnection.shutdownReason.missingRequiredPlugin.detail = Не удалось запустить сервер! Отсутствуют моды:\n{detail}
+disconnection.shutdownReason.authFailed.detail = Ошибка аутентификации:\n{detail}
+disconnection.shutdownReason.worldGen.detail = Не удалось сгенерировать мир:\n{detail}
+# === gameLoadingView ===
+gameLoadingView.hints.constructionThanks = Спасибо, что играете, пока мы находимся в стадии разработки!
+gameLoadingView.hints.futureTipsAndTricks = Этот экран будет показывать советы и подсказки, которые помогут вам в приключении.
+
+gameLoadingView.status.waitingForShutdown = Ожидание завершения работы сервера…
+gameLoadingView.status.connecting = Подключение…
+gameLoadingView.status.connectingP2P = Подключение к {host} «{name}»… ({current}/{total})
+gameLoadingView.status.bootingServer = Инициализация сервера…
+gameLoadingView.status.enterPassword = Введите пароль сервера
+gameLoadingView.status.wrongPassword = Неверный пароль. {attempts, plural, one {Осталась {attempts} попытка} few {Осталось {attempts} попытки} other {Осталось {attempts} попыток}}.
+gameLoadingView.status.waitingForChunks = Ожидание чанков…
+gameLoadingView.status.bootingServerWithMessage = Инициализация сервера… ({message})
+gameLoadingView.status.savingWorld = Сохранение мира «{name}»
+gameLoadingView.status.closingWorld = Закрытие мира «{name}»
+gameLoadingView.status.migratingChunks = [Идёт миграция чанков для мира «{name}»
+gameLoadingView.status.verifiedChunks = Подтверждено {done}/{total} чанков для мира «{name}»
+gameLoadingView.status.recoveringChunks = Восстановлено {done}/{total} чанков в мире «{name}»
+gameLoadingView.status.serverFrozenDumping = Кажется, сервер заморожен. Сбрасываем логи…
+
+gameLoadingView.password.title = Пароль сервера
+gameLoadingView.password.submit = Войти
+# === gamePageNavigation ===
+gamePageNavigation.buttons.Inventory = Инвентарь
+gamePageNavigation.buttons.Map = Карта
+gamePageNavigation.buttons.ContentCreation = Творческие инструменты
+gamePageNavigation.buttons.ContentCreation.disabledTooltip = Творческое меню доступно только в творческом режиме.
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.title = ТВОРЧЕСКИЙ РЕЖИМ
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.description = В творческом режиме вы получите доступ к мощным инструментам редактирования. Для перехода в творческий режим, введите «/op self», затем нажмите на клавишу «{key}» для смены режима игры.
+gamePageNavigation.buttons.ContentCreation.disabledTooltipUnassigned.description = В творческом режиме вы получите доступ к мощным инструментам редактирования. Для перехода в творческий режим, введите «/op self», затем введите «/gm c» для смены режима игры.
+gamePageNavigation.earlyAccess = Ранний доступ
+# === general ===
+general.button.cancel = Отмена
+general.button.confirm = Подтвердить
+general.button.save = Сохранить
+general.button.ok = Принять
+general.button.saveChanges = Сохранить изменения
+general.button.discardChanges = Отменить изменения
+general.button.resetDefaults = По умолчанию
+general.button.close = Закрыть
+general.button.back = Назад
+general.button.previous = Предыдущая
+general.button.next = Следующая
+general.button.add = Добавить
+general.button.delete = Удалить
+general.button.remove = Убрать
+general.button.edit = Редактировать
+general.button.select = Выбрать
+general.button.browse = Просмотр
+
+general.label.loading = Загрузка…
+
+general.searchField.placeholder = Поиск
+general.filterField.placeholder = Фильтр
+
+general.dialog.error.title = Ошибка
+
+general.checkbox.on = Включено
+general.checkbox.off = Выключено
+
+general.gamemodes.adventure = Режим приключений
+general.gamemodes.creative = Творческий режим
+
+general.relativeTime.now = Только что
+general.relativeTime.lessThanAMinute = Менее минуты назад
+general.relativeTime.minute = 1 минуту назад
+general.relativeTime.minutes = {minutes} {minutes, plural, one {минута} few {минуты} other {минут}} назад
+general.relativeTime.hour = 1 час назад
+general.relativeTime.hours = {hours} {hours, plural, one {час} few {часа} other {часов}} назад
+general.relativeTime.day = 1 день назад
+general.relativeTime.days = {days} {days, plural, one {день} few {дня} other {дней}} назад
+general.relativeTime.month = 1 месяц назад
+general.relativeTime.months = {months} {months, plural, one {месяц} few {месяца} other {месяцев}} назад
+general.relativeTime.year = 1 год назад
+general.relativeTime.years = {years} {years, plural, one {год} few {года} other {лет}} назад
+
+general.chatMessage.failedToSaveScreenshot = Не удалось сохранить скриншот!
+general.chatMessage.requestCancelled = Запрос был отменён
+general.chatMessage.voiceChatEnabled = Голосовой чат включён.
+general.chatMessage.voiceChatDisabled = Голосовой чат выключен.
+general.chatMessage.voiceChatMuted = Голосовой чат заглушён.
+general.chatMessage.voiceChatUnmuted = Голосовой чат больше не заглушён.
+general.chatMessage.voiceChatMutedByServerOperator = Голосовой чат заглушён оператором сервера.
+general.chatMessage.voiceChatUnmutedByServerOperator = Голосовой чат больше не заглушён оператором сервера.
+
+general.worldLoad.loadingWorld = Загрузка мира…
+general.worldLoad.loadingAsset = Загрузка ресурса «{assetName}»
+
+general.disconnect.accountAlreadyConnecting = Подключение к этой учётной записи уже находится в процессе
+general.disconnect.alreadyLoggedIn = Вы уже вошли в эту учётную запись!
+general.disconnect.authError = Ошибка аутентификации
+general.disconnect.authGrantFailed = Не удалось получить разрешение на авторизацию от сервиса сеансов
+general.disconnect.banned.permanent = Вы заблокированы навсегда!
+general.disconnect.banned.permanent.withReason = Вы заблокированы навсегда! Причина: {reason}
+general.disconnect.banned.timed = Вы временно заблокированы на {days} дн. {hours} ч. {mins} мин.!
+general.disconnect.banned.timed.withReason = Вы временно заблокированы на {days} дн. {hours} ч. {mins} мин.! Причина: {reason}
+general.disconnect.editorNotSupported = Редактор не поддерживается на этом сервере!
+general.disconnect.identityTokenMissingScope = Недопустимый идентификационный токен: отсутствует разрешение «{scope}»
+general.disconnect.identityTokenUuidMismatch = Недопустимый идентификационный токен: несоответствие UUID
+general.disconnect.invalidAccessToken = Недопустимый токен доступа
+general.disconnect.invalidIdentityToken = Недопустимый или устаревший идентификационный токен
+general.disconnect.invalidPasswordResponse = Недействительный ответ на пароль
+general.disconnect.invalidSkin = Ваш образ содержит детали, которые недоступны на этом сервере.\nОбычно это происходит, когда ресурсы не синхронизированы.\n\n{details}
+general.disconnect.loginException = Произошла ошибка при попытке войти!
+general.disconnect.missingUsername = Отсутствует имя пользователя
+general.disconnect.missingUuid = Отсутствует UUID
+general.disconnect.mutualAuthRequired = Требуется взаимная аутентификация, пожалуйста, обновите свой клиент
+general.disconnect.notWhitelisted = Вас нет в белом списке!
+general.disconnect.noWorldAvailable = Нет доступных миров для присоединения
+general.disconnect.offlineModeOwnerOnly = Этот мир находится в автономном режиме, и только его владелец может к нему подключиться.
+general.disconnect.offlineModeSingleplayerOnly = Автономный режим доступен только в одиночной игре.
+general.disconnect.protocol.duplicateAuthToken = Ошибка протокола: повторный пакет AuthToken
+general.disconnect.protocol.unexpectedAuthToken = Ошибка протокола: неожиданный пакет AuthToken
+general.disconnect.protocol.unexpectedPacket = Ошибка протокола: неожиданный пакет {packetId}
+general.disconnect.protocol.unexpectedPasswordResponse = Ошибка протокола: неожиданный PasswordResponse
+general.disconnect.referralDataTooLarge = Реферальные данные превышают максимальный размер в {maxSize} {maxSize, plural, one {байт} few {байта} other {байтов}}
+general.disconnect.referralInvalidSource = Недействительный исходный реферальный адрес
+general.disconnect.referralMissingSource = Реферальные подключения должны включать исходный адрес сервера
+general.disconnect.serverAuthFailed = Аутентификация сервера не удалась, пожалуйста, попробуйте позже
+general.disconnect.setupCancelled = Вы были отключены от сервера!
+general.disconnect.serverAuthUnavailable = Аутентификация сервера недоступна, пожалуйста, попробуйте позже
+general.disconnect.serverBooting = Сервер запускается! Попробуйте ещё раз.
+general.disconnect.serverConfigError = Ошибка конфигурации сервера
+general.disconnect.serverError = Ошибка сервера
+general.disconnect.serverFull = Слишком много игроков!
+general.disconnect.serverRequiresAuthentication = Этот сервер требует аутентификацию!
+general.disconnect.serverShuttingDown = Сервер отключается!
+general.disconnect.stageTimeout = Вы слишком долго входили или мы слишком долго обрабатывали ваш запрос! Пожалуйста, повторите попытку.
+general.disconnect.tcpAuthenticationNotSupported = TCP соединения поддерживают только небезопасную аутентификацию. Используйте QUIC для аутентификационных подключений.
+general.disconnect.tokenMissingUsername = Недействительные записи в токене: отсутствует имя пользователя
+general.disconnect.tokenUsernameMismatch = Недействительные записи в токене: несоответствие имени пользователя
+general.disconnect.tokenUuidMismatch = Недействительные записи в токене: несоответствие UUID
+general.disconnect.tooManyPasswordAttempts = Слишком много неудачных попыток ввода пароля
+general.disconnect.universeException = Произошла ошибка при добавлении во вселенную!
+
+# === hud ===
+hud.playerList.onlinePlayers = Игроки в сети
+hud.playerList.username = Имя пользователя
+hud.playerList.ping = Задержка
+
+hud.itemSlotSelector.noItem = Нет предмета
+hud.itemSlotSelector.empty = Пусто
+hud.itemSlotSelector.invalidItem = Неверный предмет
+
+hud.entityEffects.defaultBuffName = Усиление
+hud.entityEffects.defaultDebuffName = Ослабление
+
+hud.portalPanel.title = {name}
+hud.portalPanel.portalLabel = Фрагмент Орбиса
+hud.portalPanel.timeUntilBreach = Время до прорыва бездны
+hud.portalPanel.timeUntilClose = Время до закрытия портала
+
+hud.inputBindings.inventory = Инвентарь
+hud.inputBindings.creationTools = Творческие инструменты
+hud.inputBindings.map = Карта
+hud.inputBindings.rotateBlock = Вращать
+hud.inputBindings.selectBlockVariant = Вариант блока
+
+hud.networkQuality.ping.good = Низкая задержка (<50 мс)
+hud.networkQuality.ping.okay = Средняя задержка (50–100 мс) — могут быть небольшие подтормаживания.
+hud.networkQuality.ping.poor = Высокая задержка (100–200 мс) — могут быть заметные подтормаживания.
+hud.networkQuality.ping.bad = Очень высокая задержка (>=200 мс) — игра может быть медленной или вовсе перестать отвечать.
+hud.networkQuality.jitter.good = Низкий джиттер (<5 мс)
+hud.networkQuality.jitter.okay = Средний джиттер (5–15 мс) — могут быть короткие прерывания игры.
+hud.networkQuality.jitter.poor = Высокий джиттер (15–30 мс) — игра может заметно прерываться.
+hud.networkQuality.jitter.bad = Очень высокий джиттер (>= 30 мс) — могут быть паузы в игре или откаты персонажа назад.
+hud.networkQuality.packetLoss.good = Низкая потеря пакетов (< 0,1%)
+hud.networkQuality.packetLoss.okay = Средняя потеря пакетов (0,1–1%) — могут быть задержки в действиях или их отсутствие.
+hud.networkQuality.packetLoss.poor = Высокая потеря пакетов (1–3%) — возможно отсутствие реакции на некоторые действия или изменения.
+hud.networkQuality.packetLoss.bad = Очень высокая потеря пакетов (≥3%) — возможна рассинхронизация с сервером или отключение от него.
+
+hud.networkQuality.worldSaving = Сохранение мира
+hud.networkQuality.offlineMode = Автономный режим — ваш сеанс истёк. Для восстановления соединения необходимо перезапустить игру.
+
+hud.sleep.awaiting = {asleep}/{total} игроков спят…
+hud.sleep.waitingOn = Ожидание {who}
+
+hud.creative.speedMultiplier = Множитель скорости: {value}
+hud.creative.collisionDisabled = Столкновения отключены
+hud.creative.collisionEnabled = Столкновения включены
+
+hud.debug.wireframeEnabled = Каркасный режим: для всех объектов
+hud.debug.wireframeDisabled = Каркасный режим: выключен
+hud.debug.shadersReloaded = Шейдеры были перезагружены.
+hud.debug.shaderTexturesReloaded = Текстуры шейдеров были перезагружены.
+hud.debug.mapTransparency = Отладочная прозрачность карты: {current} / {max}
+hud.debug.textureArrayLayer = Отладочный слой массива текстур: {current} / {max}
+hud.debug.drawMapLevel = Уровень прорисовки карты: {current} / {max}
+
+openLinkModal.title = Открыть внешний веб-сайт?
+openLinkModal.text = Вы собираетесь открыть веб-сайт «{url}» в браузере.\n\
+\n\
+Будьте осторожны при посещении ссылок других игроков, особенно если они запрашивают личную информацию.\n\
+\n\
+Вы уверены, что хотите продолжить?
+openLinkModal.confirm = Открыть веб-сайт
+# === inventory ===
+inventory.chest.title = Сундук
+inventory.chest.tooltip.takeAll = Взять всё — переместить все предметы из хранилища в инвентарь. ({keybind})
+inventory.chest.tooltip.takeAllUnassigned = Взять всё — переместить все предметы из хранилища в инвентарь. (не назначено)
+inventory.chest.tooltip.putAll = Положить всё — переместить все предметы из инвентаря в хранилище. ({keybind})
+inventory.chest.tooltip.putAllUnassigned = Положить всё — переместить все предметы из инвентаря в хранилище. (не назначено)
+inventory.chest.tooltip.quickStack = Сложить по стопкам — переместить из инвентаря предметы, уже имеющиеся в хранилище. ({keybind})
+inventory.chest.tooltip.quickStackUnassigned = Сложить по стопкам — переместить из инвентаря предметы, уже имеющиеся в хранилище. (не назначено)
+
+inventory.inventory.title = Инвентарь
+inventory.itemQuantityPopup.title = Разделить стопку:
+
+inventory.itemLibrary.title = Библиотека предметов
+inventory.itemLibrary.options.title = Настройки
+inventory.itemLibrary.options.showVariants = Показать варианты
+
+inventory.itemPreview.title = Предпросмотр предмета
+
+inventory.character.tooltip.togglePocketCrafting = Карманное создание
+inventory.character.tooltip.toggleBackpack = Рюкзак
+inventory.character.tooltip.lockedBackpack = Можно разблокировать при создании улучшения рюкзака.
+inventory.character.tooltip.toggleMemories = Коллекция воспоминаний
+inventory.character.tooltip.disabledMemories = В данном случае воспоминания отключены.
+inventory.character.tooltip.disabledBackpack = В данном случае рюкзак отключён.
+inventory.character.tooltip.lockedMemories = Найдите забытый храм, чтобы узнать больше.
+inventory.character.tooltip.pocketCraftingDisabled = В данном случае карманное создание предметов отключено.
+inventory.character.tooltip.toggleHelmVisibility = Переключить видимость головной брони
+inventory.character.tooltip.toggleCuirassVisibility = Переключить видимость нагрудной брони
+inventory.character.tooltip.toggleGauntletsVisibility = Переключить видимость рукавиц
+inventory.character.tooltip.togglePantsVisibility = Переключить видимость поножей
+
+inventory.character.stats.mana = Мана
+inventory.character.stats.health = Здоровье
+inventory.character.stats.stamina = Выносливость
+inventory.character.stats.defense = Защита
+inventory.character.stats.stats = Характеристики
+
+inventory.crafting.title = Создание
+inventory.crafting.button.craft = Создать
+inventory.crafting.button.craft1 = Создать
+inventory.crafting.button.craft10 = x10
+inventory.crafting.button.craft10.tooltip = Создать х10
+inventory.crafting.button.craftAll = Всё
+inventory.crafting.button.craftAll.tooltip = Создать всё
+inventory.crafting.button.craftX = x{count}
+inventory.crafting.button.crafting = Создание…
+inventory.crafting.unknownItem = Неизвестный предмет
+
+inventory.crafting.unknownItem.knowledgeRequired = Рецепт ещё не изучен
+inventory.crafting.unknownItem.memoriesCountRequired = Найдите <color is="#f1ba50">забытый храм</color> и восстановите {memories} {memories, plural, one {воспоминание} few {воспоминания} other {воспоминаний}}, чтобы открыть рецепт!
+inventory.crafting.lockedItem.benchTierLevelRequired = Необходим {benchname, lower} уровня {level}
+
+inventory.bench.tierLevelX = Уровень {level}
+inventory.bench.tierLevelX.requirements = Требования уровня {level}
+inventory.bench.tierLevelX.upgrade = Улучшить до {level} уровня
+inventory.bench.tier.button.upgrade = Улучшить
+inventory.bench.tier.max = ДОСТИГНУТ МАКСИМАЛЬНЫЙ УРОВЕНЬ
+inventory.bench.chestInfo = Верстаки могут получать доступ к сундукам для хранения в радиусе {horizontalRadius, plural,one {{horizontalRadius, number} блока} few {{horizontalRadius, number} блоков} other {{horizontalRadius, number} блоков}} по горизонтали и до {verticalRadius, plural,one {{verticalRadius, number} блока} few {{verticalRadius, number} блоков} other {{verticalRadius, number} блоков}} выше или ниже. К одному верстаку может быть подключено до {maxChests, plural,one {{maxChests, number} сундука} few {{maxChests, number} сундуков} other {{maxChests, number} сундуков}}.
+inventory.bench.chestLimitReached = Этот верстак достиг лимита привязанных сундуков.
+
+inventory.crafting.ingredient.tooltip.pullingFromChests = У вас недостаточно ингредиентов в инвентаре. Будут использованы предметы из ближайших сундуков.
+
+inventory.crafting.options.hideUnknownRecipes = Скрыть неизвестные рецепты
+
+inventory.processing.button.turnOn = Включить
+inventory.processing.button.turnOff = Выключить
+inventory.processing.panel.fuel.title = Топливо
+inventory.processing.panel.output.title = Выход
+inventory.processing.tooltip.timeStopped = Обработка приостановлена, потому что время в этой зоне остановлено.
+
+inventory.panel.input.title = Вход
+
+inventory.itemInfo.title = Информация о предмете
+inventory.itemInfo.hoverInfo = Наведите курсор на предмет, чтобы увидеть дополнительную информацию.
+inventory.itemInfo.itemSet = Набор предметов
+
+inventory.recipesButton = Рецепты
+
+inventory.recipeCataloguePopup.title = Каталог рецептов
+
+inventory.fieldcraft.title = Карманное создание
+
+inventory.storage.filterTooltips.weapons = Показывать только оружие
+inventory.storage.filterTooltips.armor = Показывать только броню
+inventory.storage.filterTooltips.blocks = Показывать только строительные материалы
+
+inventory.button.autoSort.tooltip = Сортировать предметы по типу ({keybind})
+inventory.button.autoSort.unassignedTooltip = Сортировка предметов по типу (не назначено)
+inventory.dropdown.autoSortBy = Сортировка по:
+inventory.dropdown.autoSort.types.Type = Типу
+
+inventory.memories.title = Собранные воспоминания
+
+inventory.action.toggleBuilderTools = Отображение строительных инструментов
+inventory.action.pickHalf = Взять половину
+inventory.action.pickOne = Взять один
+inventory.action.smartMove = Перенос
+inventory.action.resize = Изменить количество
+inventory.action.placeOne = Положить один
+inventory.action.resizeMod = Изменить количество x5
+# === itemTooltip ===
+itemTooltip.resourceType.name = Ресурс: {name, lower}
+itemTooltip.id = ID:
+itemTooltip.utility = Вспомогательный
+itemTooltip.consumable = Расходуемый
+
+itemTooltip.cursed.label = Проклятый
+itemTooltip.cursed.help = Сохраните фрагмент для очищения
+
+itemTooltip.stats.Health = Здоровье
+itemTooltip.stats.Stamina = Выносливость
+itemTooltip.stats.Mana = Мана
+itemTooltip.stats.Oxygen = Кислород
+itemTooltip.stats.Defense = Защита
+itemTooltip.stats.FireResistance = Сопротивление огню
+itemTooltip.stats.WaterResistance = Сопротивление воде
+itemTooltip.stats.EarthResistance = Сопротивление земле
+itemTooltip.stats.AirResistance = Сопротивление воздуху
+itemTooltip.stats.SignatureEnergy = Особая энергия
+itemTooltip.stats.Ammo = Боеприпасы
+itemTooltip.stats.SignatureCharges = Особые заряды
+
+itemTooltip.oneHanded = Одноручное
+itemTooltip.twoHanded = Двуручное
+
+itemTooltip.damageCauseResistance.projectile = Сопротивление снарядам: {value}
+itemTooltip.damageCauseResistance.physical = Сопротивление физическому урону: {value}
+itemTooltip.damageCauseResistance.fire = Сопротивление огню: {value}
+itemTooltip.damageCauseResistance.poison = Сопротивление яду: {value}
+itemTooltip.damageCauseResistance.fall = Сопротивление урону от падения: {value}
+
+itemTooltip.damageEnhancementCause.increase.projectile = Увеличивает урон от снарядов на: {value}
+itemTooltip.damageEnhancementCause.decrease.projectile = Уменьшает урон от снарядов на: {value}
+itemTooltip.damageEnhancementCause.modify.projectile = Изменяет урон от снарядов на: {value}
+
+itemTooltip.damageEnhancementCause.increase.physical = Увеличивает физический урон на: {value}
+itemTooltip.damageEnhancementCause.decrease.physical = Уменьшает физический урон на: {value}
+itemTooltip.damageEnhancementCause.modify.physical = Изменяет физический урон на: {value}
+
+itemTooltip.damageClassEnhancement.increase.light = Увеличивает урон от лёгкой атаки на: {value}
+itemTooltip.damageClassEnhancement.decrease.light = Уменьшает урон от лёгкой атаки на: {value}
+itemTooltip.damageClassEnhancement.modify.light = Изменяет урон от лёгкой атаки на: {value}
+
+itemTooltip.damageClassEnhancement.increase.charged = Увеличивает урон от заряженной атаки на: {value}
+itemTooltip.damageClassEnhancement.decrease.charged = Уменьшает урон от заряженной атаки на: {value}
+itemTooltip.damageClassEnhancement.modify.charged = Изменяет урон от заряженной атаки на: {value}
+
+itemTooltip.damageClassEnhancement.increase.signature = Увеличивает урон от особой атаки на: {value}
+itemTooltip.damageClassEnhancement.decrease.signature = Уменьшает урон от особой атаки на: {value}
+itemTooltip.damageClassEnhancement.modify.signature = Изменяет урон от особой атаки на: {value}
+
+# Header
+machinima.header.placeholder.selectScene = Выбрать сцену
+machinima.header.button.create = Создать
+machinima.header.button.delete = Удалить
+machinima.header.button.save = Сохранить
+machinima.header.button.settings = Настройки
+machinima.header.button.help = Помощь
+
+# Modal Titles
+machinima.modal.title.inputBindings = Настройки ввода
+machinima.modal.title.editScene = Редактировать сцену
+machinima.modal.title.createScene = Создать новую сцену
+machinima.modal.title.createActor = Создать нового актёра
+machinima.modal.title.editActor = Редактировать актёра
+machinima.modal.title.editKeyframeEvent = Редактировать события ключевого кадра
+machinima.modal.title.addKeyframeSetting = Добавить настройку ключевого кадра
+machinima.modal.title.addKeyframeEvent = Добавить событие ключевого кадра
+machinima.modal.title.deleteEvent = Удалить событие
+machinima.modal.title.deleteScene = Удалить сцену
+
+# Modal Buttons
+machinima.modal.button.close = Закрыть
+machinima.modal.button.saveChanges = Сохранить изменения
+machinima.modal.button.createScene = Создать сцену
+machinima.modal.button.createActor = Создать актёра
+machinima.modal.button.addSetting = Добавить настройку
+machinima.modal.button.addEvent = Добавить событие
+machinima.modal.button.delete = Удалить
+
+# Modal Messages
+machinima.modal.message.deleteEvent = Вы уверены, что хотите удалить событие «{name}»?
+machinima.modal.message.deleteScene = Вы уверены, что хотите удалить сцену «{name}»?
+
+# Modal Labels
+machinima.modal.label.name = Название
+machinima.modal.label.type = Тип
+machinima.modal.label.animationSlot = Вид анимации
+machinima.modal.label.animationId = ID анимации
+machinima.modal.label.command = Команда
+machinima.modal.label.particleSystem = Система частиц
+machinima.modal.label.targetActor = Целевой актёр
+machinima.modal.label.actorType = Тип актёра
+machinima.modal.label.item = Предмет
+machinima.modal.label.scale = Размер
+machinima.modal.label.model = Модель
+machinima.modal.label.fieldOfView = Угол обзора
+machinima.modal.label.lighting = Излучает свет
+machinima.modal.label.light = Цвет освещения
+
+# Modal Checkboxes
+machinima.modal.checkbox.activateCamera = Включить камеру
+
+# Modal Placeholders
+machinima.modal.placeholder.actorName = Имя актёра
+machinima.modal.placeholder.selectActorType = Выбрать тип актёра
+machinima.modal.placeholder.selectEvent = Выбрать событие
+machinima.modal.placeholder.selectItem = Выбрать предмет
+
+# Default names
+machinima.modal.default.sceneName = Новая сцена
+
+# Errors
+machinima.modal.new.scene.empty = Название сцены не может быть пустым
+machinima.modal.new.scene.invalid = Название сцены содержит недопустимые символы
+machinima.modal.new.scene.alreadyExisting = Такое название сцены уже существует
+machinima.playbackSpeed.invalidNumber = Скорость воспроизведения должна быть корректным числом
+machinima.playbackSpeed.outOfRange = Скорость воспроизведения должны быть от {min} до {max}
+
+# Keyframe Editor
+machinima.keyframe.tab.settings = Настройки
+machinima.keyframe.tab.events = События
+machinima.keyframe.button.addSetting = Добавить настройку
+machinima.keyframe.button.addEvent = Добавить событие
+machinima.keyframe.button.edit = Редактировать
+machinima.keyframe.button.delete = Удалить
+machinima.keyframe.tooltip.deleteEvent = Удалить событие
+
+# Machinima Chat Log
+machinima.log.subCommandList = Подкоманды машинимы (mach):
+machinima.log.enterSubCommand = Пожалуйста, введите подкоманду машинимы (mach).
+machinima.log.unknownSubCommand = Неизвестная подкоманда машинимы (mach)! «{command}»
+machinima.log.noActiveSceneFound = Не найдена активная сцена.
+machinima.log.noActiveSceneSpecify = Активная сцена не найдена. Пожалуйста, укажите название или установите активную сцену.
+machinima.log.unableToFindScene = Не удалось найти сцену «{name}».
+machinima.log.sceneSavedToClipboard = Сцена «{name}» была успешно сохранена в буфер обмена!
+machinima.log.loadedScene = Загружена сцена «{name}».
+machinima.log.sceneModelsUpdated = Модели сцены обновлены.
+machinima.log.activeSceneSetTo = Установлена активная сцена: «{name}».
+machinima.log.selectEntityToCopy = Пожалуйста, выберите сущность, с которой хотите скопировать модель.
+machinima.log.unableToFindEntity = Не удалось найти сущность на этой локации, отменяем…
+machinima.log.entitySelected = Сущность выбрана!
+machinima.log.selectEntityActorToApply = Теперь, пожалуйста, выберите актёра, к которому необходимо применить модель.
+machinima.log.unableToFindEntityInLocation = Не удалось найти сущность на этой локации, отменяем…
+machinima.log.unableToFindActorForEntity = Не удалось найти актёра на этой сущности, отменяем…
+machinima.log.modelAppliedToActor = Модель была успешно применена к актёру «{name}».
+machinima.log.invalidActorTypeFound = Найден недопустимый тип актёра, отменяем…
+machinima.log.selectKeyframeToMove = Пожалуйста, выберите ключевой кадр актёра для перемещения.
+machinima.log.selectKeyframeToCopy = Пожалуйста, выберите ключевой кадр актёра для копирования.
+machinima.log.unableToFindKeyframe = Не удалось найти ключевой кадр на этой локации, отменяем…
+machinima.log.selectPositionToMove = Теперь выберите позицию отклонения для перемещения.
+machinima.log.selectPositionToAdd = Теперь выберите позицию отклонения для добавления.
+machinima.log.moveCancelled = Перемещение отменено.
+machinima.log.cloneStopped = Клонирование остановлено.
+machinima.log.invalidPosition = Недопустимая позиция, отменяем…
+machinima.log.actorOffsetComplete = Перемещение актёра завершено.
+machinima.log.cloneFinished = Клонирование завершено!
+machinima.log.continueCloning = Нажмите ЛКМ, чтобы продолжить клонировать, или ПКМ, чтобы завершить.
+machinima.log.selectKeyframeToRotate = Пожалуйста, нажмите ЛКМ по ключевому кадру актёра, чтобы повернуть, или ПКМ, чтобы отменить.
+machinima.log.rotateStopped = Вращение остановлено.
+machinima.log.noActiveActorSelectOne = Активного актёра не найдено. Выберите актёра и попробуйте снова.
+machinima.log.noActiveActorFound = Не найден активный актёр!
+machinima.log.entityModelUpdated = Модель сущности обновлена.
+machinima.log.unableToUpdateModelNotEntity = Не удалось обновить модели, актёр не является сущностью.
+machinima.log.actorAlreadyExists = Актёр уже существует с названием «{actor}» в сцене «{scene}».
+machinima.log.invalidActorType = Недопустимый тип актёра «{type}». Принимаются следующие типы: player (игрок), entity (сущность) и camera (камера).
+machinima.log.errorAddingActor = Произошла ошибка при добавлении актёра типа «{actor}» к сцене «{scene}».
+machinima.log.actorAdded = Новый актёр типа «{actor}» был добавлен к сцене «{scene}».
+machinima.log.unableToFindActor = Не удалось найти актёра «{name}».
+machinima.log.removedActor = Удалён актёр «{name}».
+machinima.log.actorScaleSet = Размер актёра установлен на {scale}.
+machinima.log.unableToParseFloat = Не удалось распознать значение числа с плавающей точкой из «{value}».
+machinima.log.actorMustBeEntity = Активный актёр должен иметь тип «Сущность», чтобы использовать это.
+machinima.log.noActiveActorInScene = Не найден активный актёр на сцене.
+machinima.log.invalidEventType = Некорректный тип события: «{type}».
+machinima.log.eventAddedToKeyframe = Добавлено новые событие к ключевому кадру на кадре {frame}.
+machinima.log.duplicateKeyframeEvent = Только одно такое событие может быть добавлено к ключевому кадру, отменяем…
+machinima.log.selectKeyframeForEvent = Пожалуйста, выберите ключевой кадр, к которому необходимо добавить событие.
+machinima.log.selectKeyframeOfTarget = Пожалуйста, выберите ключевой кадр актёра для фокусировки.
+machinima.log.enterEventIdToRemove = Пожалуйста, введите ID ключевого кадра, чтобы удалить.
+machinima.log.unableToParseKeyframeId = Не удалось распознать ID ключевого кадра из «{value}».
+machinima.log.unableToFindEvent = Не удалось найти событие с ID «{id}».
+machinima.log.eventRemovedFromKeyframe = Событие успешно удалено с ключевого кадра.
+machinima.log.pathDisplayEnabled = Отображение пути включено.
+machinima.log.pathDisplayDisabled = Отображение пути выключено.
+machinima.log.playbackRestarted = Воспроизведение перезапущено.
+machinima.log.autoRestartEnabled = Автоматический перезапуск включён.
+machinima.log.autoRestartDisabled = Автоматический перезапуск выключен.
+machinima.log.playbackStarted = Воспроизведение началось с кадра {frame}.
+machinima.log.playbackPaused = Остановлено на кадре {frame}.
+machinima.log.noActiveActorSelectKeyframe = Не найдено активного актёра. Пожалуйста, выберите ключевой кадр для установки.
+machinima.log.unableToParseNumberDefault = Не удалось распознать число из «{input}», используется значение по умолчанию {default}.
+machinima.log.addedKeyAtFrame = Добавлен ключ на кадре {frame}.
+machinima.log.scenesSaved = {count} {count, plural, one {сцена сохранена} few {сцены сохранено} other {сцен сохранено}} в файл.
+machinima.log.scenesLoaded = {count} {count, plural, one {сцена загружена} few {сцены загружено} other {сцен загружено}} из файла.
+machinima.log.selectKeyframeToChangeFrame = Пожалуйста, выберите ключевой кадр, чтобы изменить кадр.
+machinima.log.selectKeyframeToEdit = Пожалуйста, выберите ключевой кадр, чтобы редактировать.
+machinima.log.keyframeUpdated = Ключевой кадр обновлён.
+machinima.log.keyframeAlreadyAtFrame = Не удалось изменить ключевой кадр, он уже установлен на кадре #{frame}.
+machinima.log.adjustPositionAndRotation = Отрегулируйте свое положение и поворот, затем нажмите ЛКМ, чтобы установить, или ПКМ, чтобы отменить.
+machinima.log.keyframeEditCancelled = Редактирование ключевого кадра отменено.
+machinima.log.unableToParseNumber = Не удалось распознать число из «{input}».
+machinima.log.speedStats = Средняя скорость: {avg}, мин.: {min}, макс.: {max}
+machinima.log.bezierPathUpdated = Траектория Безье обновлена.
+machinima.log.actorsWithMissingModels = {count, plural, one {Найден {count} актёр с отсутствующей моделью} few {Найдено {count} актёра с отсутствующими моделями} other {Найдено {count} актёров с отсутствующими моделями}}.
+machinima.log.invalidDemoSceneNumber = Недопустимое целочисленный номер демонстрационной сцены: {value}.
+machinima.log.unableToFindDemoScene = Не удалось найти демонстрационную сцену #{number}.
+machinima.log.demoSceneLoaded = Демонстрационная сцена #{number} загружена.
+machinima.log.invalidOffsetAmount = Найдено недействительное значение смещения: {value}!
+machinima.log.invalidInsertFrame = Найдено недействительное значение для вставки кадра: {value}!
+machinima.log.offsetKeyframes = Ключевые кадры актёра смещены!
+machinima.log.keyframeLookFixed = Настройки взгляда ключевого кадра исправлены!
+machinima.log.noCamerasInScene = Не удалось найти ни одну камеру в текущей сцене.
+machinima.log.unableToParseBool = Не удалось распознать логическое значение из «{value}»
+machinima.log.sceneCompressionEnabled = Сжатие файлов сцены включено.
+machinima.log.sceneCompressionDisabled = Сжатие файлов сцены выключено.
+machinima.log.autosaveDelay = Задержка автосохранения: {delay} {delay, plural, one {секунда} few {секунды} other {секунд}}
+machinima.log.unableToParseInt = Не удалось распознать целочисленное значение из «{value}»
+machinima.log.delayRange = Значение задержки должно быть между {min} и {max}.
+machinima.log.autosaveDelaySet = Задержка автосохранения установлена на: {delay} {delay, plural, one {секунда} few {секунды} other {секунд}}.
+
+# === mainMenu ===
+# Navigation
+
+mainMenu.navigation.quit = Выход
+mainMenu.navigation.settings = Настройки
+mainMenu.navigation.worlds = Миры
+mainMenu.navigation.minigames = Мини-игры
+mainMenu.navigation.servers = Серверы
+mainMenu.navigation.avatar = Мой персонаж
+mainMenu.navigation.shop = Магазин
+
+mainMenu.discord.button.label = Присоединиться к Discord
+mainMenu.discord.button.tooltip = Открыть наш сервер Discord в браузере
+
+mainMenu.feedback.button.label = Оставить отзыв
+
+# Minigames
+
+mainMenu.minigames.title = Мини-игры
+mainMenu.minigames.title.appendix = Скоро!
+
+mainMenu.minigames.wip.title = В разработке
+mainMenu.minigames.wip.text = Этот режим игры станет доступен в будущем
+
+# Shop
+
+mainMenu.shop.title = Доступные издания
+mainMenu.shop.owned = Приобретено
+mainMenu.shop.upgrade = Улучшить
+
+# Multiplayer
+
+mainMenu.servers.title = Серверы
+
+mainMenu.servers.groups.recent = Недавнее
+mainMenu.servers.groups.favorite = Избранные
+mainMenu.servers.groups.friends = Друзья
+mainMenu.servers.groups.all = Все серверы
+mainMenu.servers.groups.lan = Локальные
+
+mainMenu.servers.groups.join = Подключиться к серверу
+mainMenu.servers.groups.homepage = Просмотреть полную страницу сервера
+
+mainMenu.servers.lookingForLan = Поиск локальных серверов…
+mainMenu.servers.connectingToServer = Подключение к {name}…
+mainMenu.servers.connect = Подключиться
+mainMenu.servers.connectionAddress = Адрес подключения
+mainMenu.servers.connectDirectly = Прямое подключение
+mainMenu.servers.joinViaCode = Подключиться по коду
+mainMenu.servers.inviteCode = Код приглашения
+mainMenu.servers.inviteCodePlaceholder = Вставьте код приглашения здесь…
+mainMenu.servers.join = Присоединиться
+mainMenu.servers.joinViaCode.error.empty = Введите код приглашения
+mainMenu.servers.joinViaCode.error.invalidCode = Неверный формат кода приглашения
+mainMenu.servers.joinViaCode.error.expired = Срок действия кода приглашения истёк
+mainMenu.servers.joinViaCode.error.failedToConnect = Не удалось подключиться ни по одному доступному адресу
+mainMenu.servers.joinViaCode.status.connecting = Подключение с помощью всех вариантов…
+
+mainMenu.servers.noFavoriteServers.title = Нет избранных серверов
+mainMenu.servers.noFavoriteServers.text = Вы можете добавить сервер в свой список, нажав на кнопку «Добавить сервер».
+mainMenu.servers.noLanServers.title = Сервера не найдены
+mainMenu.servers.noLanServers.text = В этом списке появятся сервера из вашей локальной сети.
+
+# Online Play Settings
+mainMenu.onlinePlay.title = Сетевая игра
+mainMenu.onlinePlay.shareCode = Поделиться кодом
+mainMenu.onlinePlay.shareCode.hintActive = Отправьте код друзьям: они войдут в ваш мир, выбрав «Присоединиться по коду» в меню серверов.
+mainMenu.onlinePlay.shareCode.hintInactive = Включите «Разрешить подключаться другим игрокам» и нажмите «Сохранить», чтобы получить код приглашения.
+mainMenu.onlinePlay.shareCode.ipWarning = Внимание: Код приглашения содержит ваш IP-адрес. Делитесь кодом только с теми людьми, которым доверяете.
+mainMenu.onlinePlay.shareCode.placeholder = Кода приглашения нет
+mainMenu.onlinePlay.shareCode.copy = Копировать в буфер обмена
+mainMenu.onlinePlay.setting.allowPlayers = Разрешить подключаться другим игрокам
+mainMenu.onlinePlay.setting.password = Пароль
+mainMenu.onlinePlay.setting.password.placeholder = Без пароля
+mainMenu.onlinePlay.setting.includePasswordInCode = Добавить пароль к коду приглашения
+mainMenu.onlinePlay.status.copiedToClipboard = Скопировано!
+mainMenu.onlinePlay.status.connecting = Устанавливаем соединение… Это может занять несколько секунд.
+mainMenu.onlinePlay.status.connectedVia = Подключено с помощью: {method}
+mainMenu.onlinePlay.status.failed = Не удалось установить соединение. Повторите попытку ещё раз или проверьте настройки брандмауэра.
+mainMenu.onlinePlay.natType = Тип NAT: {type}
+mainMenu.onlinePlay.natType.Unknown = Неизвестно
+mainMenu.onlinePlay.natType.None = Без NAT (Прямое соединение)
+mainMenu.onlinePlay.natType.NatWithUpnp = Стандартный (UPnP)
+mainMenu.onlinePlay.natType.NatWithoutUpnp = Ограниченный (Без UPnP)
+mainMenu.onlinePlay.natType.DoubleNat = Двойной NAT
+mainMenu.onlinePlay.natType.CarrierGradeNat = NAT операторского класса (CGNAT)
+mainMenu.onlinePlay.connectionWarning = Предупреждение: Ваши настройки сети могут помешать подключению других игроков.
+mainMenu.onlinePlay.wipWarning = Это экспериментальная функция, которая сильно зависит от вашей среды. Если она не работает, обратитесь к статье поддержки: <u><a href="joining-friends">{url}</a></u>.
+
+mainMenu.servers.button.joinServer = Подключиться к серверу
+mainMenu.servers.button.editServer = Редактировать сервер
+mainMenu.servers.button.addServer = Добавить сервер
+
+mainMenu.servers.editPopup.addServer = Добавить сервер
+mainMenu.servers.editPopup.editServer = Редактировать сервер
+mainMenu.servers.editPopup.name = Название
+mainMenu.servers.editPopup.error.invalidAddress = Введите корректный адрес сервера
+mainMenu.servers.editPopup.error.invalidName = Введите корректное название сервера
+mainMenu.servers.editPopup.addServer.name.placeholder = Имя сервера
+
+mainMenu.servers.name = Название
+mainMenu.servers.description = Описание
+mainMenu.servers.online = В сети
+mainMenu.servers.tags = Теги
+mainMenu.servers.rating = Рейтинг
+mainMenu.servers.ping = Задержка
+
+mainMenu.servers.failedToFetch = Не удалось получить список серверов
+
+mainMenu.servers.details.host = Хост: {host}
+mainMenu.servers.details.languages = Поддерживаемые языки: {languages}
+mainMenu.servers.details.uuid = UUID: {uuid}
+mainMenu.servers.details.online = В сети: {online}
+mainMenu.servers.details.branch = Ветка: {name}
+mainMenu.servers.details.favoriteYes = В избранном: Да
+mainMenu.servers.details.favoriteNo = В избранном: Нет
+
+mainMenu.servers.offline.title = Сетевая игра недоступна
+mainMenu.servers.offline.description.offline = Вы находитесь в автономном режиме.\n\
+Чтобы играть по сети, перезапустите игру для выхода из автономного режима.
+mainMenu.servers.offline.description.connecting = Подключение к серверам Hytale, повторите попытку позже…
+mainMenu.servers.offline.description.unavailable = Сетевая игра недоступна, поскольку возникли проблемы с подключением к серверам Hytale. Повторите попытку позже или перезапустите игру.
+
+# Worlds
+
+mainMenu.worldType = Тип мира: {worldType}
+mainMenu.worldTypes.adventure = Приключение
+mainMenu.worldTypes.creative = Творческий
+mainMenu.worldTypes.exploration = Исследование
+
+mainMenu.worldCreation.creative.mainDescription = Раскройте потенциал своего персонажа и развивайте свой мир с помощью мощных творческих инструментов.
+mainMenu.worlds.creativeModeDescription = Раскройте потенциал своего персонажа и развивайте свой мир с помощью мощных творческих инструментов.
+mainMenu.worlds.selectWorld = Выберите мир
+mainMenu.worlds.selectWorldAppendix = Выберите сохранённый мир или создайте новый
+mainMenu.worlds.editWorld = Редактировать мир
+mainMenu.worlds.failedToDeleteWorld = Не удалось удалить мир
+mainMenu.worlds.settings = Настройки
+mainMenu.worlds.worldName = Название мира
+mainMenu.worlds.gamemode = Режим игры
+mainMenu.worlds.flatWorld = Плоский мир
+mainMenu.worlds.randomWorld = Случайный мир
+mainMenu.worlds.creativeMode = Творческий режим
+mainMenu.worlds.creativeModeStandard = Стандартный
+mainMenu.worlds.creativeModeHub = Перепутье
+mainMenu.worlds.creativeModeGenerated = Сгенерированный мир
+mainMenu.worlds.npcSpawning = NPC
+mainMenu.worlds.noNpcSpawning = Без NPC
+mainMenu.worlds.deleteWorld = Удалить мир
+mainMenu.worlds.deleteWorldConfirmation = Вы уверены, что хотите удалить мир «{name}»?
+mainMenu.worlds.openFolder = Открыть папку
+mainMenu.worlds.createWorld = Создать мир
+mainMenu.worlds.saveWorldSettings = Сохранить настройки мира
+mainMenu.worlds.newWorld = Новый мир
+mainMenu.worlds.worldOptions = Настройки мира
+mainMenu.worlds.defaultWorldName = Новый мир
+mainMenu.worlds.defaultSettings = Настройки по умолчанию
+mainMenu.worlds.customSettings = Пользовательские настройки
+mainMenu.worlds.settings.pvp = PvP
+mainMenu.worlds.settings.enabled = Включено
+mainMenu.worlds.settings.disabled = Выключено
+mainMenu.worlds.settings.fallDamage = Урон от падения
+mainMenu.worlds.settings.pauseTime = Остановить время
+mainMenu.worlds.settings.dayNightCycle = Смена дня и ночи
+mainMenu.worlds.settings.dayDuration = Длительность дня (в секундах)
+mainMenu.worlds.settings.nightDuration = Длительность ночи (в секундах)
+mainMenu.worlds.settings.customTime = Пользовательское время
+mainMenu.worlds.settings.storageType = Тип хранилища
+mainMenu.worlds.settings.storageType.tooltip = Выберите серверную часть хранилища для этого мира. Изменение этого параметра приведёт к переносу существующих миров в выбранный формат.\n\
+<b><color is="#f1ba50">По умолчанию</color></b>: Используются настройки по умолчанию, выбранные сервером.\n\
+<b><color is="#f1ba50">RocksDB</color></b> <color is="#b32626">(экспериментально)</color>: Используется RocksDB в качестве серверной части хранилища, что может повысить надёжность.
+mainMenu.worlds.settings.storageType.default = По умолчанию
+mainMenu.worlds.settings.storageType.rocksdb = RocksDB
+mainMenu.worlds.settings.applyWorldSettings = Применить
+mainMenu.worlds.settings.restoreSettings = Сброс настроек
+mainMenu.worlds.settings.deathPenalty = Потеря инвентаря при смерти
+mainMenu.worlds.settings.deathPenalty.tooltip = Определяет степень потери содержимого инвентаря при смерти игрока.\n\
+<b><color is="#f1ba50">Отсутствует</color></b>: Игрок сохраняет все предметы при смерти.\n\
+<b><color is="#f1ba50">Полное выпадение</color></b>: Всё содержимое инвентаря игрока выпадает при смерти.\n\
+<b><color is="#f1ba50">Частичное выпадение</color></b>: Только часть определённых предметов будут выпадать при смерти игрока.
+mainMenu.worlds.settings.resourceLoss = Процент потери ресурсов при смерти
+mainMenu.worlds.settings.durabilityLoss = Процент потери прочности при смерти
+mainMenu.worlds.settings.deathPenaltyNone = Отсутствует
+mainMenu.worlds.settings.deathPenaltyDropAll = Полное выпадение
+mainMenu.worlds.settings.deathPenaltyPartial = Частичное выпадение
+mainMenu.worlds.advancedSettings = Расширенные настройки
+
+mainMenu.worlds.settings.backups = Резервные копии
+mainMenu.worlds.settings.backups.enabled = Включить автоматическое резервное копирование
+mainMenu.worlds.settings.backups.enabled.tooltip = Если эта функция включена, резервное копирование вашего мира будет автоматически создаваться с заданным интервалом. Резервные копии можно использовать для восстановления вашего мира в случае повреждения данных или случайных изменений.
+mainMenu.worlds.settings.backups.frequency = Частота резервного копирования (в минутах)
+mainMenu.worlds.settings.backups.maxCount = Максимальное количество последних резервных копий
+mainMenu.worlds.settings.backups.maxCount.tooltip = Максимальное количество последних резервных копий для хранения. При превышении этого ограничения старые резервные копии будут перемещены в архив или удалены.
+mainMenu.worlds.settings.backups.archiveMaxCount = Максимальное количество архивных резервных копий
+mainMenu.worlds.settings.backups.archiveMaxCount.tooltip = Максимальное количество архивных резервных копий для хранения. Архивные копии — это более старые резервные копии, которые хранятся для долгосрочного восстановления. При превышении этого ограничения самые старые архивы будут удалены.
+
+mainMenu.worlds.settings.tab.settings = Настройки
+mainMenu.worlds.settings.tab.backupManagement = Резервные копии
+
+mainMenu.worlds.backupManagement.title = Управление резервными копиями
+mainMenu.worlds.backupManagement.validate = Проверить мир
+mainMenu.worlds.backupManagement.recover = Восстановить мир
+mainMenu.worlds.backupManagement.backupList = Резервные копии мира
+mainMenu.worlds.backupManagement.noBackups = Резервные копии не найдены
+mainMenu.worlds.backupManagement.archived = Архивировано
+mainMenu.worlds.backupManagement.restore = Восстановить
+mainMenu.worlds.backupManagement.backupDate = {backupDate, date} {backupTime, time}
+mainMenu.worlds.backupManagement.restoreConfirm.title = Восстановить резервную копию
+mainMenu.worlds.backupManagement.restoreConfirm.text = Вы уверены, что хотите восстановить эту резервную копию? Текущие данные мира будут заменены.
+mainMenu.worlds.backupManagement.verifyConfirm.title = Проверить мир
+mainMenu.worlds.backupManagement.verifyProgress.title = Проверка мира
+mainMenu.worlds.backupManagement.verifyConfirm.text = Будет выполнена проверка всех сохранённых чанков в этом мире на наличие повреждений.\n\
+На данный момент проверяются только чанки, которые не удаётся загрузить.\n\
+Чанки, оказавшиеся не на своих местах, не проверяются.\n\
+Для больших миров это может занять много времени.
+mainMenu.worlds.backupManagement.verifySuccess = Все чанки были успешно проверены. Повреждений не обнаружено.
+mainMenu.worlds.backupManagement.verifyCorrupted.title = Мир повреждён
+mainMenu.worlds.backupManagement.verifyCorrupted = Рекомендуется восстановить мир или загрузить резервную копию.
+mainMenu.worlds.backupManagement.recoverConfirm.title = Восстановить мир
+mainMenu.worlds.backupManagement.recoverConfirm.text = Выберите способ восстановления повреждённых чанков в этом мире.\n\
+Сервер будет запущен на короткое время для сканирования и восстановления данных мира.
+mainMenu.worlds.backupManagement.recoverConfirm.backupsThenRegenerate = Из резервной копии
+mainMenu.worlds.backupManagement.recoverConfirm.regenerate = Пересоздать
+mainMenu.worlds.backupManagement.recoverProgress.title = Восстановление мира
+mainMenu.worlds.backupManagement.recoverSuccess = Мир был успешно восстановлен.
+mainMenu.worlds.backupManagement.recoverFailed.title = Восстановление не завершено
+mainMenu.worlds.backupManagement.restoreSuccess = Резервная копия была успешно восстановлена.
+mainMenu.worlds.backupManagement.deleteConfirm.title = Удалить резервную копию
+mainMenu.worlds.backupManagement.deleteConfirm.text = Вы уверены, что хотите навсегда удалить эту резервную копию? Это действие нельзя отменить.
+mainMenu.worlds.backupManagement.validate.description = Проверяет все сохранённые чанки на наличие повреждений.
+mainMenu.worlds.backupManagement.recover.description = Восстанавливает повреждённые чанки с помощью резервных копий или путём их пересоздания.
+mainMenu.worlds.backupManagement.backupCount = [TMP] {count} {count, plural, one {резервная копия} few {резервные копии} other {резерных копий}}
+
+mainMenu.worlds.corrupted = Повреждён
+mainMenu.worlds.corruptedTooltip = Не удалось загрузить конфигурацию этого мира.
+mainMenu.worlds.corruptedWarning.title = Повреждённая конфигурация мира
+mainMenu.worlds.corruptedWarning.text = Не удалось загрузить конфигурацию этого мира.
+mainMenu.worlds.corruptedWarning.openAnyway = Открыть в любом случае
+mainMenu.worlds.corruptedWarning.viewBackups = Просмотреть резервные копии
+mainMenu.worlds.corruptedWarning.fixManually = Исправить вручную
+
+mainMenu.worlds.lockedTooltip = Этот мир открыт в другом окне.
+mainMenu.worlds.moddedTooltip = Этот мир модифицирован.
+mainMenu.worlds.lockWarning.title = Мир уже открыт
+mainMenu.worlds.lockWarning.text = Похоже, этот мир уже открыт в другом окне.\n\nОткрытие одного мира в нескольких окнах одновременно может повредить данные мира.
+mainMenu.worlds.lockWarning.openAnyway = Открыть в любом случае
+
+mainMenu.worlds.adventureMode.wip.text = [Недоступно во время раннего доступа]
+mainMenu.worlds.exploartionMode.wip.text = [Предварительный просмотр в раннем доступе]
+mainMenu.worlds.explorationModeDescription = Изучайте Отголоски Орбиса. Стройте, создавайте, выживайте и найдите способ восстановить то, что было потеряно.
+mainMenu.worlds.worldDoesntExist.title = Неизвестный мир
+mainMenu.worlds.worldDoesntExist.message = Мир, который вы пытаетесь открыть, не существует.
+mainMenu.worlds.noModsFound = Нет доступных модификаций
+mainMenu.worlds.mods = Модификации
+mainMenu.worlds.modType.pack = Набор
+mainMenu.worlds.modType.plugin = Плагин
+mainMenu.worlds.settings.tab.modManagement = Моды
+mainMenu.worlds.modVersionMismatch = Этот мод использует версию {modVersion}, но текущая версия игры {currentVersion}. Он может работать некорректно.
+mainMenu.worlds.modVersionMissing = В этом моде не указана целевая версия. Возможно, он несовместим.
+mainMenu.worlds.modVersionWarning = Некоторые моды могут быть несовместимы с текущей версией игры
+mainMenu.worlds.modColumn.name = Название
+mainMenu.worlds.modColumn.description = Описание
+mainMenu.worlds.modColumn.targetVersion = Целевая версия
+mainMenu.worlds.modColumn.enabled = Включён
+mainMenu.worlds.modAuthors = от {authors}
+mainMenu.worlds.modGroup.world = Моды мира
+mainMenu.worlds.modGroup.world.tooltip = Моды, установленные в папке этого мира. Они применимы только к этому миру.
+mainMenu.worlds.modGroup.global = Глобальные моды
+mainMenu.worlds.modGroup.global.tooltip = Моды, установленные в глобальную папку с модами. Они доступны для всех миров.
+
+mainMenu.assetEditor.errorModal.missingDirectory.title = Выберите папку
+mainMenu.assetEditor.errorModal.missingDirectory.text = Вам нужно установить путь к ресурсам перед использованием редактора ресурсов
+mainMenu.assetEditor.errorModal.invalidDirectory.title = Недопустимая папка
+mainMenu.assetEditor.errorModal.invalidDirectory.text = Папка, выбранная для редактора ресурсов, не похожа на допустимую папку. Требуются папки «Common» и «Server»
+mainMenu.assetEditor.errorModal.openSettingsButton = Открыть настройки
+
+# Early Access Panel
+mainMenu.earlyAccessPanel.title = Ранний доступ\nДисклеймер
+mainMenu.earlyAccessPanel.text = Это ранний доступ к Hytale — игра всё ещё находится в стадии активной разработки. Ожидайте наличие ошибок и изменений в игре, пока мы работаем на пути к полному выпуску.\n\nСпасибо за вашу поддержку!
+
+mainMenu.outdatedModWarning.title = {count, plural, one {Обнаружен устаревший мод} other {Обнаружены устаревшие моды}}
+mainMenu.outdatedModWarning.text = {count, plural, one {Следующий мод не был обновлён до текущей версии и может} other {Следующие моды не были обновлены до текущей версии и могут}} работать неправильно:\n\
+\n\
+{modList}\n\
+Пожалуйста, обновите или отключите {count, plural, one {этот мод} other {эти моды}}.
+mainMenu.outdatedModWarning.continue = Продолжить в любом случае
+
+mainMenu.missingModWarning.title = {count, plural, one {Обнаружен отсутствующий мод} other {Обнаружены отсутствующие моды}}
+mainMenu.missingModWarning.text = {count, plural, one {Следующий мод был использован} other {Следующие моды были использованы}} в этом мире и сейчас {count, plural, one {отсутствует} other {отсутствуют}}:\n\
+\n\
+{modList}\n\
+Пожалуйста, переустановите или отключите {count, plural, one {этот мод} other {эти моды}}.
+mainMenu.missingModWarning.continue = Отключить и продолжить в любом случае
+
+# === map ===
+map.title = Карта мира
+
+map.contextMenu.teleport = Телепортироваться
+map.contextMenu.selectLocation = Выбрать местоположение
+map.contextMenu.deselectLocation = Отменить выбор местоположения
+map.contextMenu.removeMarker = Убрать метку
+map.contextMenu.createMapMarker = Создать метку на карте
+map.contextMenu.coordsTitle = X: {x}, Z: {z}
+map.contextMenu.markerTitle = X: {x}, Z: {z}
+
+map.createMapMarker.title = Создать метку на карте
+map.createMapMarker.nameLabel = Название
+map.createMapMarker.nameOptional = Необязательно
+map.createMapMarker.sharedLabel = Отображать другим игрокам
+map.createMapMarker.submit = Создать метку
+
+map.disabled = Неизвестное местоположение
+
+map.actions.placeMarker = Выделить метку
+map.actions.zoom = Приблизить/отдалить
+map.actions.playerList = Список игроков
+
+map.playerList.playerCount = ({players, number})
+map.playerList.playerCountWithMax = ({players, number}/{maxPlayers, number})
+map.playerList.worldOnly = Только этот мир
+map.playerList.titleWorld = Игроки в мире
+map.playerList.titleServer = Игроки на сервере
+map.playerList.inWorld = Этот игрок находится в вашем мире
+
+map.playerListEntry.tooltip.compass = Отслеживать по компасу
+map.playerListEntry.tooltip.map = Показать на карте
+map.playerListEntry.tooltip.mute = Заглушить игрока
+
+map.marker.localPlayer = Вы
+map.marker.targetLocation = Местоположение цели
+map.returnToCrossroads = Вернуться в перепутье
+
+# === menuOverlay ===
+menuOverlay.buttons.returnToGame = Вернуться в игру
+menuOverlay.buttons.quitToDesktop = Выйти на рабочий стол
+menuOverlay.buttons.quitToMainMenu = Выйти в главное меню
+menuOverlay.buttons.settings = Настройки
+menuOverlay.buttons.feedback = Сообщить об ошибке и обратная связь
+menuOverlay.buttons.onlinePlay = Сетевая игра
+
+# === myAvatar ===
+myAvatar.button.resetOptions = Сбросить персонажа
+myAvatar.button.resetClothing = Сбросить выбор одежды
+myAvatar.button.randomize = Случайный выбор
+myAvatar.button.undo = Отменить последнее изменение
+myAvatar.button.redo = Повторить последнее изменение
+myAvatar.button.playEmote = Воспроизвести анимацию
+
+myAvatar.playEmotePopup.title = Воспроизвести анимацию
+
+myAvatar.title = Настроить персонажа
+
+myAvatar.lockProperty = Нажмите, чтобы не изменять это украшение при использовании случайного выбора
+myAvatar.unlockProperty = Нажмите, чтобы изменять это украшение при использовании случайного выбора
+
+myAvatar.synchronizeHairColor.enable = Нажмите, чтобы автоматически подстраивать цвет волос
+myAvatar.synchronizeHairColor.disable = Нажмите, чтобы перестать автоматически подстраивать цвет волос
+
+myAvatar.tabs.General = Общее
+myAvatar.tabs.Head = Голова
+myAvatar.tabs.BodyCharacteristic = Телосложение
+myAvatar.tabs.Underwear = Нижнее бельё
+myAvatar.tabs.Torso = Торс
+myAvatar.tabs.Capes = Плащи
+myAvatar.tabs.Legs = Ноги
+myAvatar.tabs.FacialHair = Волосы на лице
+myAvatar.tabs.Eyebrows = Брови
+myAvatar.tabs.Face = Лицо
+myAvatar.tabs.Ears = Уши
+myAvatar.tabs.Mouth = Рот
+myAvatar.tabs.Eyes = Глаза
+myAvatar.tabs.Haircut = Причёска
+myAvatar.tabs.Pants = Штаны
+myAvatar.tabs.Overpants = Одежда для ног
+myAvatar.tabs.Undertop = Нижний слой
+myAvatar.tabs.Overtop = Верхний слой
+myAvatar.tabs.Shoes = Обувь
+myAvatar.tabs.SkinFeature = Особенности кожи
+myAvatar.tabs.HeadAccessory = Аксессуар для головы
+myAvatar.tabs.FaceAccessory = Аксессуар для лица
+myAvatar.tabs.EarAccessory = Аксессуар для ушей
+myAvatar.tabs.Gloves = Перчатки
+myAvatar.tabs.Cape = Плащи
+myAvatar.tabs.Emotes = Эмоции
+
+myAvatar.baseProperties.bodyType = Тип телосложения
+myAvatar.baseProperties.skinTone = Цвет кожи
+myAvatar.baseProperties.options = Варианты
+
+myAvatar.baseProperties.bodyTypes.masculine = Мужской
+myAvatar.baseProperties.bodyTypes.feminine = Женский
+
+myAvatar.color = Цвет
+
+myAvatar.variant = Вариант
+
+myAvatar.dropdown.filterBy = Отфильтровать по:
+
+myAvatar.lockedCosmetics = Недоступные украшения
+myAvatar.lockedCosmetic = Недоступное украшение
+
+myAvatar.unsavedChangesDialog.title = Несохранённые изменения
+myAvatar.unsavedChangesDialog.text = Вы изменили своего персонажа, но не сохранили изменения.
+
+myAvatar.lockedCosmeticDialog.title = Выбрано недоступное украшение
+myAvatar.lockedCosmeticDialog.text = Вы выбрали украшение, которое требует наличия особого издания игры.\n\nВы можете отменить выбор, вернувшись к последнему допустимому выбору,\nлибо изменить свой выбор на другой предмет.
+myAvatar.lockedCosmeticDialog.undoButton = Отменить выбор
+myAvatar.lockedCosmeticDialog.editButton = Изменить выбор
+
+myAvatar.failedToSaveDialog.title = Не удалось сохранить персонажа!
+myAvatar.failedToSaveDialog.text = На нашей стороне произошла ошибка при попытке сохранить вашего персонажа.\n\nПовторите попытку позже.
+myAvatar.failedToSaveDialog.button.tryAgain = Попробовать снова
+myAvatar.failedToSaveDialog.button.ok = Хорошо
+
+myAvatar.failedToAddSkinDialog.title = Не удалось добавить образ персонажа!
+myAvatar.failedToAddSkinDialog.text = Сейчас мы не можем добавить ваш образ персонажа. Пожалуйста, попробуйте позже. Если проблема не исчезнет, обратитесь в поддержку.
+
+myAvatar.playerSkinsOperationFailedDialog.select.title = Не удалось выбрать образ персонажа!
+myAvatar.playerSkinsOperationFailedDialog.delete.title = Не удалось удалить образ персонажа!
+myAvatar.playerSkinsOperationFailedDialog.text = Пожалуйста, повторите попытку. Если проблема не исчезнет, обратитесь в службу поддержки.
+
+myAvatar.entitlement.gameFounder.titleSuffix = Эксклюзивно для издания «Cursebreaker»
+myAvatar.entitlement.gameFounder.lockedMessage = Чтобы использовать этот предмет, требуется издание «Cursebreaker».
+myAvatar.entitlement.gameFounder.description = Эта часть эксклюзивна для издания «Cursebreaker». Разблокируйте её, улучшив ваше текущее издание в магазине Hytale.
+
+myAvatar.entitlement.gameDeluxe.titleSuffix = Эксклюзивно для издания «Supporter»
+myAvatar.entitlement.gameDeluxe.lockedMessage = Чтобы использовать этот предмет, требуется издание «Supporter».
+myAvatar.entitlement.gameDeluxe.description = Эта часть эксклюзивна для издания «Supporter». Разблокируйте её, улучшив ваше текущее издание в магазине Hytale.
+
+myAvatar.entitlement.gameStandard.titleSuffix = Эксклюзивно для издания «Standard», приобретённого в период раннего доступа
+myAvatar.entitlement.gameStandard.lockedMessage = Чтобы использовать этот предмет, требуется издание «Standard», приобретённое в период раннего доступа.
+myAvatar.entitlement.gameStandard.description = Эта часть эксклюзивна для издания «Standard», приобретённого в период раннего доступа. Разблокируйте её, улучшив ваше текущее издание в магазине Hytale.
+
+myAvatar.entitlement.default.lockedMessage = Вы не можете использовать этот предмет, поскольку он закрыт.
+
+myAvatar.offline.title = Редактор персонажа недоступен
+myAvatar.offline.description.offline = Вы находитесь в автономном режиме.\nЧтобы использовать редактор персонажа, перезапустите игру для выхода из автономного режима.
+myAvatar.offline.description.connecting = Подключение к серверам Hytale, повторите попытку позже…
+myAvatar.offline.description.unavailable = Редактор персонажа недоступен, поскольку возникли проблемы с подключением к серверам Hytale. Повторите попытку позже или перезапустите игру.
+
+myAvatar.presets.defaultName = Персонаж по умолчанию
+myAvatar.presets.deleteModal.title = Удалить образ персонажа
+myAvatar.presets.deleteModal.text = Вы уверены, что хотите удалить «{presetName}»?
+myAvatar.presets.panel.addPresetButton = Добавить образ ({currentPresetCount, number, integer}/{maxPresets, number, integer})
+myAvatar.presets.addModal.title = Добавить образ
+myAvatar.presets.editModal.title = Редактировать образ
+myAvatar.presets.nameInput.label = Название образа
+myAvatar.presets.nameInput.placeholder = Образ моего персонажа
+
+# === settings ===
+settings.title = Настройки
+
+settings.tabs.general = Общее
+settings.tabs.video = Видео
+settings.tabs.audio = Аудио
+settings.tabs.mouse = Мышь
+settings.tabs.controls = Управление
+settings.tabs.gameplay = Игра
+settings.tabs.prototype = Экспериментальное
+
+settings.groups.mouse = Мышь
+settings.groups.audioOutput = Вывод
+settings.groups.general = Общее
+settings.groups.gameplay = Игровой процесс
+settings.groups.rendering = Настройки отрисовки
+settings.groups.advancedRendering = Расширенные настройки отрисовки
+settings.groups.ui = Пользовательский интерфейс
+settings.groups.development = Разработка
+settings.groups.language = Язык
+settings.groups.options = Настройки
+settings.groups.controls.movement = Движение
+settings.groups.controls.actions = Действия
+settings.groups.controls.creative = Творческий режим
+settings.groups.controls.menus = Вкладки
+settings.groups.controls.blockPlacement = Размещение блоков
+settings.groups.controls.builderTools = Строительные инструменты
+settings.groups.controls.voice = Голос
+settings.groups.controls.misc = Прочее
+settings.groups.controls.debug = Отладка
+settings.groups.controls.inventory = Инвентарь
+settings.groups.builderTools = Строительные инструменты
+settings.groups.camera = Камера
+settings.groups.creativeMode = Творческий режим
+settings.groups.pickupLocations = Предпочитаемые ячейки подбора
+settings.groups.accessibility = Специальные возможности
+
+settings.groups.voiceChat = Голос
+settings.voiceUnavailable = Голосовой чат недоступен на этом сервере. Чтобы его включить, напишите в чат «/voice enabled true».
+settings.voiceUnavailableManaged = Голосовой чат недоступен для детских учётных записей. В будущем родитель или опекун сможет включить эту функцию через родительский контроль.
+settings.voiceUnavailableSingleplayer = Голосовой чат отключён в одиночной игре. Он будет автоматически включён, если к игре присоединятся другие игроки.
+settings.voiceChatEnabled = Голосовой чат
+settings.voiceChatVolume = Громкость
+settings.voiceInputEnabled = Голосовой ввод
+settings.voiceInputDevice = Устройство ввода
+settings.voiceInputLevel = Уровень ввода
+settings.voiceInputMode = Режим ввода
+settings.voiceInputMode.voiceActivity = Активация по голосу
+settings.voiceInputMode.pushToTalk = Режим рации
+settings.voiceInputMode.pushToTalkToggle = Режим рации (переключить)
+settings.noiseSuppression = Шумоподавление
+settings.voiceSensitivity = Чувствительность микрофона
+settings.voiceChat.silenced = [TMP] Заглушён (умер)
+
+settings.tabs.social = Социальное
+settings.groups.discord = Discord
+settings.discordEnabled = Интеграция с Discord
+settings.discordEnabled.description = Разрешает социальные функции и делиться статусом в Discord.
+settings.discord.connectedAs = Подключён как: {username}
+settings.discord.disableConfirm.title = Отключить интеграцию с Discord
+settings.discord.disableConfirm.text = Это действие отключит Discord от социальных функций Hytale. Вход через Discord не будет затронут.
+
+
+
+# Quick Settings Categories
+settings.category.movementFlight = Движение и полет
+settings.category.placementSettings = Настройки размещения
+settings.category.toolSettings = Настройки инструментов
+settings.category.brushSettings = Настройки кисти
+settings.category.soundSettings = Настройки аудио
+settings.category.selectionSettings = Настройки выбора
+settings.category.uiVisibility = Видимость элементов интерфейса
+settings.category.displayNotifications = Отображение и уведомления
+settings.category.environment = Окружение
+
+# Quick Settings Labels
+settings.noClip = Без столкновений
+settings.flightMode = Режим полёта
+settings.flightMode.hover = Парение
+settings.flightMode.directional = Направленный
+settings.flightInertia = Дрейф полёта
+settings.flightSpeedMultiplier = Скорость движения
+settings.airPlacement = Размещение в воздухе
+settings.quickReplace = Быстрая замена
+settings.allowNPCDetection = Видимость для NPC
+settings.respondToHit = Реагировать на попадание
+settings.toolReachDistance = Дальность действия
+settings.toolDelayMin = Задержка
+settings.undoGroupSize = Количество отмен/повторов
+settings.brushOpacity = Непрозрачность кисти
+settings.brushSoundVolume = Громкость звуков кисти
+settings.selectionOpacity = Непрозрачность области выделения
+settings.selectionPanelOpacity = Непрозрачность панели выделения
+settings.displayLegend = Показывать панель справки
+settings.showToolNotifications = Показывать уведомления инструментов
+settings.fullbright = Режим максимальной яркости
+settings.timeOfDay = Время суток
+settings.weather = Погода
+settings.weather.serverDefault = По умолчанию
+settings.pauseTime = Остановить время
+settings.environment.reset = Сбросить окружение
+settings.environment.reset.tooltip = Сброс времени и погоды к значениям сервера
+
+# Quick Settings UI
+settings.dragToReorder = Перетащите, чтобы изменить порядок
+settings.resetToDefaults = Сбросить настройки
+settings.resetToDefaults.tooltip = Сбросить все быстрые настройки к значениям по умолчанию
+
+settings.resetOptions = Сбросить настройки
+settings.useSystemLanguage = Использовать системный язык
+settings.language = Язык
+settings.language.description = Язык, отображаемый в игре.\n\n<b><color is="#b32626">Чтобы изменение вступило в силу, вернитесь в главное меню!</color></b>
+settings.fullscreen = Полноэкранный режим
+settings.noAuthName = Отсутствует имя аутентификации
+settings.windowSize = Размер окна
+settings.maximized = На весь экран
+settings.windowResize = Выберите, чтобы изменить размер
+settings.customResolution = Пользовательский ({size})
+settings.graphicsPreset = Предустановки графики
+settings.graphicsPreset.low = Низкие
+settings.graphicsPreset.low.description = Отдаёт предпочтение производительности над качеством.
+settings.graphicsPreset.medium = Средние
+settings.graphicsPreset.medium.description = Баланс качества и производительности.
+settings.graphicsPreset.high = Высокие
+settings.graphicsPreset.high.description = Отдаёт предпочтение качеству над производительностью.
+settings.graphicsPreset.epic = Превосходные
+settings.graphicsPreset.epic.description = Качество превыше всего.
+settings.graphicsPreset.custom = Пользовательские
+settings.vsync = Вертикальная синхронизация (V-Sync)
+settings.vsync.description = Включение вертикальной синхронизации ограничит количество кадров в секунду до частоты обновления монитора.
+settings.fpsLimit = Ограничение кадров в секунду
+settings.unlimitedFps = Неограниченное число кадров в секунду
+settings.viewDistance = Дальность прорисовки
+settings.viewDistance.description = Дальность прорисовки определяет, насколько далеко вы сможете видеть.
+settings.viewDistance.performanceWarning = Рекомендуется: 64ГБ ОЗУ и 16ГБ графической памяти.
+settings.fieldOfView = Поле зрения
+settings.sprintFovEffect = Эффект поля зрения при беге
+settings.sprintFovIntensity = Интенсивность поля зрения при беге
+settings.viewBobbingEffect = Покачивание камеры
+settings.viewBobbingIntensity = Интенсивность покачивания
+settings.cameraShakeEffect = Тряска камеры
+settings.firstPersonCameraShakeIntensity = Интенсивность тряски камеры от первого лица
+settings.thirdPersonCameraShakeIntensity = Интенсивность тряски камеры от третьего лица
+settings.creativeInteractionDistance = Дальность взаимодействия в творческом режиме
+settings.gizmoScaleMultiplier = Размер «Gizmo»
+settings.placeBlocksAtRange = Ставить блоки на расстоянии
+settings.automaticRenderScale = Автоматическое масштабирование отрисовки
+settings.automaticRenderScale.description = Определяет, будет ли масштаб отрисовки автоматически изменяться в зависимости от видеокарты.
+settings.renderScale = Масштаб отрисовки
+settings.renderScale.description = Процент от разрешения экрана, на котором будет отрисовываться игра.
+settings.placementPreview = Предпросмотр размещения блоков
+settings.placementPreview.description = Определяет виды блоков, для которых будет отображаться предпросмотр их размещения (при удерживании блока в руке).\n\
+<b><color is="#f1ba50">Никакие</color></b>: Предпросмотр не будет отображаться никогда.\n\
+<b><color is="#f1ba50">Все</color></b>: Предпросмотр будет отображаться для любых блоков.\n\
+<b><color is="#f1ba50">Составные</color></b>: Предпросмотр будет отображаться для блоков размером более одного блока.
+settings.placementPreview.none = Никакие
+settings.placementPreview.all = Все
+settings.placementPreview.multipart = Составные
+settings.displayCombatText = Показывать количество нанесённого урона
+settings.displayCombatText.description = Определяет, будут ли отображаться такие элементы, как количество нанесённого урона, если они разрешены сервером. Если сервер отключит эту функцию, то всплывающие числа урона отображаться не будут независимо от данной настройки.
+settings.displayEntityStatBars = Отображение шкалы здоровья сущностей
+settings.displayEntityStatBars.description = Определяет, будут ли шкалы (например, здоровья) отображаться над сущностями в случаях, когда это разрешено сервером. Если сервер отключит эту функцию, шкалы над существами не будут отображаться независимо от данной настройки.
+settings.displayNetworkQualityWarnings = Отображение предупреждений качества сети
+settings.displayNetworkQualityWarnings.description = Определяет, будут ли отображаться в интерфейсе значки предупреждения о качестве сети.
+settings.displayInputBindingsOnHud = Отображать привязанные клавиши ввода в интерфейсе
+settings.displayInputBindingsOnHud.description = Показывает контекстные назначения клавиш в интерфейсе.
+settings.hideHud = Скрыть интерфейс
+settings.hideHud.description = Скрывает все элементы интерфейса.
+settings.hideHotbar = Скрыть панель быстрого доступа
+settings.hideHotbar.description = Скрывает панель быстрого доступа и связанные с ней элементы.
+settings.hideCompass = Скрыть компас
+settings.hideCompass.description = Скрывает компас.
+settings.hideNotifications = Скрыть уведомления
+settings.hideNotifications.description = Скрывает всплывающие уведомления.
+settings.hideChat = Скрыть чат
+settings.hideChat.description = Скрывает окно чата (не препятствует получению сообщений).
+settings.hideHeldItem = Скрыть предмет в руке
+settings.hideHeldItem.description = Скрывает предмет в руке (при виде от первого лица).
+settings.showFpsOverlay = Отображение FPS
+settings.showFpsOverlay.description = Постоянно отображать счётчик кадров в секунду (FPS) в правом верхнем углу экрана.
+settings.showFpsOverlay.off = Отключено
+settings.showFpsOverlay.colorCoded = Включено (с цветовой кодировкой)
+settings.showFpsOverlay.monochrome = Включено (монохромный)
+settings.maxChatMessages = Максимум сообщений в чате
+settings.maxChatMessages.description = Максимальное количество сообщений, отображаемых в чате.
+settings.cameraBasedFlying = Полёт относительно камеры
+settings.cameraBasedFlying.description = Определяет поведение полёта.\n\
+<b><color is="#f1ba50">Включено</color></b>: Вы будете двигаться в зависимости от того, куда смотрите.\n\
+<b><color is="#f1ba50">Выключено</color></b>: Вы будете двигаться в том же направлении независимо от того, куда смотрите.
+settings.cameraShoulder = Выбор плеча камеры от третьего лица
+settings.cameraShoulder.left = Слева
+settings.cameraShoulder.right = Справа
+settings.cameraShoulder.description = Определяет, через какое плечо смотреть от третьего лица.
+
+settings.lod = Детализация мира
+settings.lod.lowest = Самая низкая
+settings.lod.low = Низкая
+settings.lod.medium = Средняя
+settings.lod.high = Высокая
+settings.lod.maximum = Максимальная
+settings.lod.description = Отвечает за уровень детализации в мире. Более высокие настройки улучшают отрисовку предметов на расстоянии, сильно влияя на производительность.
+settings.antialiasing = Сглаживание
+settings.antialiasing.description = Сглаживает края, чтобы улучшить качество изображения. При использовании низкого масштаба отрисовки рекомендуется использовать сглаживание высокого уровня.
+settings.antialiasing.off = Отключено
+settings.antialiasing.fxaa = Низкое (FXAA)
+settings.antialiasing.taa = Высокое (TAA)
+settings.shaderQuality = Качество шейдеров
+settings.shaderQuality.low = Низкое
+settings.shaderQuality.medium = Среднее
+settings.shaderQuality.high = Высокое
+settings.shaderQuality.description = Качество эффектов освещения и затенений.
+settings.bloomQuality = Качество эффекта свечения
+settings.bloomQuality.off = Отключено
+settings.bloomQuality.low = Низкое
+settings.bloomQuality.medium = Среднее
+settings.bloomQuality.high = Высокое
+settings.bloomQuality.description = Данная настройка включает эффект свечения вокруг источников интенсивного света. Более высокие настройки улучшают качество, но не интенсивность самого эффекта.
+settings.dofQuality = Глубина резкости
+settings.dofQuality.off = Выключена
+settings.dofQuality.low = Низкая
+settings.dofQuality.medium = Средняя
+settings.dofQuality.high = Высокая
+settings.dofQuality.description = Размывает объекты вне фокуса
+settings.useSunshaft = Солнечные лучи
+settings.useSunshaft.description = Показывает лучи солнца, пробивающиеся сквозь листья.
+settings.useFoliageFading = Плавное исчезновение растительности
+settings.useFoliageFading.description = Включает плавное исчезновение растительности на расстоянии, что повышает производительность и уменьшает мерцания.
+settings.shadowQuality = Качество теней
+settings.shadowQuality.low = Низкое
+settings.shadowQuality.medium = Среднее
+settings.shadowQuality.high = Высокое
+settings.shadowQuality.description = Отвечает за качество теней в реальном времени и частоту их обновлений.
+settings.particleQuality = Качество частиц
+settings.particleQuality.medium = Среднее
+settings.particleQuality.high = Высокое
+settings.particleQuality.description = Контролирует качество и плотность частиц.
+settings.depthBuffer = Глубина изображения
+settings.depthBuffer.low = Низкая
+settings.depthBuffer.high = Высокая
+settings.depthBuffer.description = Контролирует точность глубины изображения. Использование более высоких настроек уменьшает мерцание объектов на расстоянии.
+
+settings.joinCameraPref = Предпочтения камеры (при появлении)
+settings.joinCameraPref.description = Какой режим камеры вы предпочитаете при присоединении к миру.\n\
+Сервер может перезаписать это значение!
+settings.joinCameraPref.first = От первого лица
+settings.joinCameraPref.third = От третьего лица
+settings.joinCameraPref.lastUsed = Запомнить последнее использованное
+
+settings.diagnosticMode = Режим диагностики
+settings.diagnosticMode.description = Включение режима диагностики рекомендуется, если вы планируете создавать контент. Режим диагностики будет отображать больше сообщений об ошибках о неправильной конфигурации контента.
+
+settings.quiche = Использовать альтернативный сетевой стек
+settings.quiche.description = Включает альтернативный сетевой стек, который может улучшить подключение в некоторых случаях. Эта настройка должна быть переключена перед заходом в сетевую игру.
+
+settings.quiche.log = Включить запись сетевых логов
+settings.quiche.log.description = Включает подробное логирование для альтернативного сетевого стека. Полезно для отладки проблем с подключением.
+
+settings.useBlockyModelShaderWorkaround = Исправление для блочных моделей
+settings.useBlockyModelShaderWorkaround.description = На некоторых компьютерах Mac с оборудованием от NVIDIA отрисовка моделей может быть крайне медленной без этой настройки. Перезапустите игру, чтобы изменения вступили в силу.
+
+settings.mouseRawInputMode = Режим прямого ввода
+settings.mouseInverted = Инвертировать мышь
+settings.mouseXSpeed = Вертикальная скорость
+settings.mouseYSpeed = Горизонтальная скорость
+settings.invertMouseWheelScrollDirection = Инвертировать направление прокрутки колёсиком
+settings.invertMouseWheelScrollDirection.description = Инвертирует направление прокрутки колеса мыши (заметно при переключении ячеек панели быстрого доступа).
+settings.outputDevice = Устройство вывода
+settings.masterVolume = Общая громкость
+settings.musicVolume = Громкость музыки
+settings.sfxVolume = Громкость звуковых эффектов
+settings.ambientVolume = Громкость окружения
+settings.uiVolume = Громкость интерфейса
+settings.outputMode = Режим вывода
+settings.outputMode.description = Управляет конфигурацией выходных аудиоканалов.\n\
+<b><color is="#f1ba50">По умолчанию</color></b>: Автоматически выбирает оптимальный вариант для вашего устройства.\n\
+<b><color is="#f1ba50">Динамики (стерео)</color></b>: Стандартный стереовыход для динамиков.\n\
+<b><color is="#f1ba50">Наушники (стерео)</color></b>: Стандартный стереовыход для наушников.\n\
+<b><color is="#f1ba50">Наушники (3D-аудио)</color></b>: Объёмный пространственный звук для наушников с использованием HRTF (экспериментальная функция).\n\
+<b><color is="#f1ba50">Моно</color></b>: Одноканальный выход.
+settings.outputMode.default = По умолчанию
+settings.outputMode.speakersStereo = Динамики (стерео)
+settings.outputMode.headphonesStereo = Наушники (стерео)
+settings.outputMode.headphones3DAudio = Наушники (3D-аудио)
+settings.outputMode.mono = Моно
+settings.dynamicUiScaling = Динамическое масштабирование интерфейса
+settings.uiScale = Масштаб интерфейса
+
+settings.defaultAudioDevice = По умолчанию
+
+settings.bindingPopup.bind = Вы назначаете «{binding}»
+settings.bindingPopup.pressKey = Нажмите любую клавишу или Escape для отмены
+settings.bindings.clear = Удалить текущее назначение.
+
+settings.bindings.input.unbound = Не назначено
+settings.bindings.input.ctrl = Ctrl
+settings.bindings.input.shift = Shift
+settings.bindings.input.alt = Alt
+settings.bindings.input.leftMouse = ЛКМ
+settings.bindings.input.rightMouse = ПКМ
+settings.bindings.input.middleMouse = СКМ
+settings.bindings.input.mouseButton = Мышь {button}
+settings.bindings.input.return = Enter
+settings.bindings.input.escape = Esc
+settings.bindings.input.backspace = Backspace
+settings.bindings.input.tab = Tab
+settings.bindings.input.space = Пробел
+settings.bindings.input.printscreen = Print Screen
+settings.bindings.input.scrolllock = Scroll Lock
+settings.bindings.input.pause = Pause
+settings.bindings.input.insert = Insert
+settings.bindings.input.home = Home
+settings.bindings.input.pageup = Page Up
+settings.bindings.input.end = End
+settings.bindings.input.pagedown = Page Down
+settings.bindings.input.right = Стрелка вправо
+settings.bindings.input.left = Стрелка влево
+settings.bindings.input.down = Стрелка вниз
+settings.bindings.input.up = Стрелка вверх
+settings.bindings.input.delete = Delete
+settings.bindings.input.capslock = Caps Lock
+settings.bindings.input.lctrl = Левый Ctrl
+settings.bindings.input.lshift = Левый Shift
+settings.bindings.input.lalt = Левый Alt
+settings.bindings.input.rctrl = Правый Ctrl
+settings.bindings.input.rshift = Правый Shift
+settings.bindings.input.ralt = Правый Alt
+
+settings.bindings.MoveForwards = Вперёд
+settings.bindings.MoveBackwards = Назад
+settings.bindings.StrafeLeft = Влево
+settings.bindings.StrafeRight = Вправо
+settings.bindings.Jump = Прыжок
+settings.bindings.Crouch = Присесть/Подкат/Перекат
+settings.bindings.Crouch.description = <b>Подкат</b>: Нажмите эту клавишу при беге, чтобы совершить подкат.\n<b>Перекат</b>: Нажмите эту клавишу при падении, чтобы совершить перекат.
+settings.bindings.Sprint = Бег
+settings.bindings.FlyUp = Лететь вверх
+settings.bindings.FlyDown = Лететь вниз
+settings.bindings.Walk = Ходьба
+settings.bindings.Chat = Переключить чат
+settings.bindings.ShowPlayerList = Показать список игроков
+settings.bindings.OpenInventory = Открыть инвентарь
+settings.bindings.OpenMap = Открыть карту
+settings.bindings.OpenDevTools = Открыть инструменты разработчика
+settings.bindings.DropItem = Выбросить предмет
+settings.bindings.ShowUtilitySlotSelector = Показать колесо выбора вспомогательного инструмента
+settings.bindings.ShowEmoteSelector = Показать колесо эмоций
+settings.bindings.ToggleBuilderToolsLegend = Отображение справки строительных инструментов
+settings.bindings.OpenToolsSettings = Открыть творческие инструменты
+
+settings.bindings.PushToTalk = Режим рации
+settings.bindings.ToggleVoiceChat = Переключить голосовой чат
+
+settings.bindings.SwitchCameraMode = Переключить режим камеры
+settings.bindings.ActivateCameraRotation = Активировать вращение камеры
+settings.bindings.ToggleProfiling = Включить/выключить профилирование
+settings.bindings.SwitchHudVisibility = Переключить видимость интерфейса
+settings.bindings.ToggleFullscreen = Полноэкранный режим
+settings.bindings.Command = Ввод команды
+settings.bindings.Command.description = Нажмите, чтобы открыть окно чата с уже набранным символом «/» для ввода серверной команды. Список серверных команд доступен, если ввести «/help».
+settings.bindings.TakeScreenshot = Сделать снимок экрана
+settings.bindings.IncreaseSpeedMultiplier = Увеличить множитель скорости
+settings.bindings.DecreaseSpeedMultiplier = Уменьшить множитель скорости
+settings.bindings.ToggleCreativeCollision = Включить/выключить режим призрака в творческом режиме
+settings.bindings.ToggleFlyCamera = Включить/выключить летающую камеру
+settings.bindings.ToggleDebugScreens = Включить/выключить экран отладки
+
+settings.bindings.BlockInteractAction = Взаимодействовать с блоком
+settings.bindings.RotateBlock = Повернуть блок
+settings.bindings.PrimaryItemAction = Основное действие
+settings.bindings.SecondaryItemAction = Вторичное действие
+settings.bindings.TertiaryItemAction = Третичное действие
+settings.bindings.PickBlock = Выбрать блок
+settings.bindings.SwitchGameMode = Сменить режим игры
+settings.bindings.ToggleBlockPreview = Включить/выключить предпросмотр блоков
+settings.bindings.OpenMachinimaEditor = Открыть редактор машинимы
+settings.bindings.OpenBuilderToolsUI = Открыть интерфейс строительных инструментов
+settings.bindings.HotbarSlot1 = Ячейка панели быстрого доступа 1
+settings.bindings.HotbarSlot2 = Ячейка панели быстрого доступа 2
+settings.bindings.HotbarSlot3 = Ячейка панели быстрого доступа 3
+settings.bindings.HotbarSlot4 = Ячейка панели быстрого доступа 4
+settings.bindings.HotbarSlot5 = Ячейка панели быстрого доступа 5
+settings.bindings.HotbarSlot6 = Ячейка панели быстрого доступа 6
+settings.bindings.HotbarSlot7 = Ячейка панели быстрого доступа 7
+settings.bindings.HotbarSlot8 = Ячейка панели быстрого доступа 8
+settings.bindings.HotbarSlot9 = Ячейка панели быстрого доступа 9
+settings.bindings.Ability1ItemAction = Использовать способность 1
+settings.bindings.Ability2ItemAction = Использовать способность 2
+settings.bindings.Ability3ItemAction = Использовать способность 3
+settings.bindings.UndoItemAction = Отменить
+settings.bindings.RedoItemAction = Повторить
+settings.bindings.AddRemoveFavoriteMaterialItemAction = Добавить/удалить избранный материал
+settings.bindings.DismountAction = Спешиться
+settings.bindings.AlternatePlaySculptBrushModeModifier = Изменить модификатор скульптурной кисти
+settings.bindings.UsePaintModeForBrush = Использовать режим рисования кистью
+settings.bindings.SelectBlockFromSet = Использовать блок из набора
+settings.bindings.PastePreview = Вставить предварительный просмотр
+settings.bindings.ToggleFlyCameraControlTarget = Включить/выключить цель летающей камеры
+settings.bindings.ToggleFlyCameraControlTarget.description = Переключает цель, управляемую летающей камерой, либо на саму камеру, либо на игрока.
+settings.bindings.PreviousBuilderToolsLegendPage = Справка – предыдущая страница
+settings.bindings.NextBuilderToolsLegendPage = Справка – следующая страница
+
+settings.bindings.ContainerTakeAll = Хранилище – взять всё
+settings.bindings.ContainerPutAll = Хранилище – положить всё
+settings.bindings.ContainerQuickStack = Хранилище – сложить по стопкам
+settings.bindings.ContainerSort = Хранилище – отсортировать предметы
+settings.bindings.SelectionShiftUp = Выделение – сдвиг вверх
+settings.bindings.SelectionShiftDown = Выделение – сдвиг вниз
+settings.bindings.SelectionCopy = Выделение – копировать
+settings.bindings.SelectionClear = Выделение – очистить
+settings.bindings.SelectionTranslateMode = Выделение – режим перемещения
+settings.bindings.SelectionGizmoMode = Выделение – режим «Gizmo»
+settings.bindings.SelectionRotateMode = Выделение – режим поворота
+settings.bindings.SelectionCancelTransform = Выделение – отменить преобразование
+settings.bindings.SelectionNextSet = Выделение – следующий набор
+settings.bindings.SelectionPreviousSet = Выделение – предыдущий набор
+settings.bindings.SelectionClipboard = Выделение – буфер обмена
+
+settings.bindings.PasteShiftLeft = Вставка – сдвиг влево
+settings.bindings.PasteShiftRight = Вставка – сдвиг вправо
+settings.bindings.PasteShiftForward = Вставка – сдвиг вперёд
+settings.bindings.PasteShiftBackward = Вставка – сдвиг назад
+settings.bindings.PasteShiftUp = Вставка – сдвиг вверх
+settings.bindings.PasteShiftDown = Вставка – сдвиг вниз
+settings.bindings.PasteShiftReset = Вставка – сбросить сдвиг
+settings.bindings.PasteOpenPrefabList = Вставка – открыть список префабов
+settings.bindings.PasteCycleOrigin = Вставка – изменить точку привязки
+settings.bindings.PasteRotationReset = Вставка – сбросить поворот
+
+settings.bindings.BrushIncreaseWidth = Кисть – увеличить ширину
+settings.bindings.BrushDecreaseWidth = Кисть – уменьшить ширину
+settings.bindings.BrushIncreaseHeight = Кисть – увеличить высоту
+settings.bindings.BrushDecreaseHeight = Кисть – уменьшить высоту
+settings.bindings.BrushNextShapeOrigin = Кисть – следующая исходная точка формы
+settings.bindings.BrushPreviousShapeOrigin = Кисть – предыдущая исходная точка формы
+settings.bindings.BrushAxisLockTranslate = Кисть – перемещение по осям
+settings.bindings.BrushAxisLockRotate = Кисть – вращение по осям
+settings.bindings.BrushAxisLockExit = Кисть – выход из режима блокировки осей
+settings.bindings.BrushPaste = Кисть – вставка
+settings.bindings.BrushNextRotationFace = Кисть – следующая грань вращения
+settings.bindings.BrushNextRotationFace.logOutput = Поворот кисти установлен на: {rotationFace}
+
+settings.bindings.EntityClone = Сущность – клонировать
+settings.bindings.EntityRemove = Сущность – удалить
+settings.bindings.EntityToggleFreeze = Сущность – переключить заморозку
+settings.bindings.EntityToggleSurface = Сущность – переключить привязку к поверхности
+settings.bindings.EntityOpenSpawnUI = Сущность – открыть интерфейс призыва
+settings.bindings.EntityTranslateMode = Сущность – режим перемещения
+settings.bindings.EntityRotateMode = Сущность – режим вращения
+settings.bindings.EntityFreeMoveMode = Сущность – режим свободного перемещения
+
+settings.bindings.MachinimaTogglePause = Машинима – переключить паузу
+settings.bindings.MachinimaToggleDisplay = Машинима – переключить отображение
+settings.bindings.MachinimaToggleCamera = Машинима – переключить камеру
+settings.bindings.MachinimaRestartScene = Машинима – перезапустить сцену
+settings.bindings.MachinimaFrameDecrement = Машинима – уменьшить кадр
+settings.bindings.MachinimaFrameIncrement = Машинима – увеличить кадр
+settings.bindings.MachinimaKeyframeDecrement = Машинима – уменьшить ключевой кадр
+settings.bindings.MachinimaKeyframeIncrement = Машинима – увеличить ключевой кадр
+settings.bindings.MachinimaFrameTimeDecrease = Машинима – уменьшить время кадра
+settings.bindings.MachinimaFrameTimeIncrease = Машинима – увеличить время кадра
+settings.bindings.MachinimaAddKeyframe = Машинима – добавить ключевой кадр
+settings.bindings.MachinimaRemoveKeyframe = Машинима – удалить ключевой кадр
+settings.bindings.MachinimaOriginAction = Машинима – обновить начало сцены
+settings.bindings.MachinimaEditKeyframe = Машинима – редактировать ключевой кадр
+settings.bindings.MachinimaCycleSelectionMode = Машинима – изменить режим выбора
+
+settings.bindings.RulerDeletePoint = Линейка – удалить точку
+settings.bindings.RulerClearLine = Линейка – очистить линию
+settings.bindings.RulerNextLine = Линейка – следующая линия
+settings.bindings.RulerPreviousLine = Линейка – предыдущая линия
+
+settings.bindings.SelectPrefabRemove = Выбор префаба – удалить
+settings.bindings.SelectPrefabOpenSaveUI = Выбор префаба – открыть интерфейс сохранения
+settings.bindings.SelectPrefabUpdateBounds = Выбор префаба – обновить границы
+settings.bindings.SelectPrefabTeleport = Выбор префаба – телепортироваться
+settings.bindings.SelectPrefabBack = Выбор префаба – назад
+settings.bindings.SetPrefabAnchor = Выбор префаба – установить привязку
+
+settings.bindings.HitboxInsert = Хитбокс – вставить
+settings.bindings.HitboxDelete = Хитбокс – удалить
+
+settings.autoJumpObstacle = Автоподъём
+settings.autoJumpObstacle.description = Если включено, вы автоматически будете подниматься по блокам с максимальной высотой в 1 единицу.
+settings.autoCrouchDownObstacle = Автоматический спуск при приседании
+settings.autoCrouchDownObstacle.description = При включении этой настройки, когда вы приседаете, вы автоматически будете спускаться с блоков высотой максимум в 1 единицу.
+settings.enableUtilityQuickSwap = Включить быструю смену вспомогательного инструмента
+settings.enableUtilityQuickSwap.description = Если эта функция включена, нажатие на привязанную клавишу мгновенно переключит вас к следующему элементу в вашем колесе инструментов.
+settings.enableArachnophobiaMode = Включить режим арахнофобии
+settings.enableArachnophobiaMode.description = Если включено, заменяет пауков другой моделью (по умолчанию — на краба).\n\n<b><color is="#b32626">Чтобы изменение вступило в силу, вернитесь в главное меню!</color></b>
+settings.enableOphidiophobiaMode = Включить режим офидиофобии
+settings.enableOphidiophobiaMode.description = Если включено, заменяет змей другой моделью (по умолчанию — на личинку).\n\n<b><color is="#b32626">Чтобы изменение вступило в силу, вернитесь в главное меню!</color></b>
+
+
+
+
+
+
+settings.showEntityMarkers = Показывать маркеры сущностей
+
+
+settings.prototype.forceManagedSession = Принудительно управляемый сеанс
+
+settings.armorItemsPickupLocation = Элементы брони
+settings.weaponAndToolItemsPickupLocation = Оружие и инструменты
+settings.usableItemsPickupLocation = Используемые предметы
+settings.solidBlockItemsPickupLocation = Твёрдые блоки
+settings.miscItemsPickupLocation = Прочие предметы
+settings.pickupLocation.description = Определяет приоритетное место хранения поднимаемых предметов.\n\
+<b><color is="#f1ba50">Панель быстрого доступа</color></b>: Новые предметы сначала будут попадать в панель быстрого доступа, при её заполнении — в инвентарь.\n\
+<b><color is="#f1ba50">Инвентарь</color></b>: Новые предметы сначала будут попадать в инвентарь, при его заполнении — в панель быстрого доступа.
+
+settings.pickupLocation.hotbar = Панель быстрого доступа
+settings.pickupLocation.storage = Инвентарь
+
+settings.cameraBasedClimbing = Подъём относительно камеры
+settings.cameraBasedClimbing.description = Определяет поведение подъёма.\n\
+<b><color is="#f1ba50">Включено</color></b>: При нажатии кнопки «Вперёд» вы будете двигаться в направлении, куда смотрите.\n\
+<b><color is="#f1ba50">Выключено</color></b>: Вы всегда будете двигаться в одном направлении, вне зависимости от того, куда смотрите.
+
+settings.crouchBehavior = Поведение приседания
+settings.sprintBehavior = Поведение бега
+settings.walkBehavior = Поведение ходьбы
+settings.inputMode.hold = Удерживание
+settings.inputMode.toggle = Переключение
+
+settings.resetToDefaultsConfirmationModal.title = Сбросить настройки
+settings.resetToDefaultsConfirmationModal.text = Вы уверены, что хотите сбросить все настройки к значениям по умолчанию?
+# === timeline ===
+timeline.frame = Кадр
+timeline.currentFrame = Кадр: {frame, number}
+
+timeline.tabs.properties = Свойства
+timeline.tabs.events = События
+
+timeline.toolbar.addActor = Добавить актёра
+timeline.toolbar.restart = Перезапуск ({keybind})
+timeline.toolbar.togglePause = Пауза ({keybind})
+timeline.toolbar.toggleLoop = Включить зацикливание
+
+timeline.events.add = Добавить событие
+
+# === Feedback Dialog ===
+feedback.title = Отправить сообщение об ошибке или оставить обратную связь
+feedback.selectType = Что бы вы хотели отправить?
+
+feedback.feedback.title = Оставить обратную связь
+feedback.feedback.description = Помогите нам улучшить Hytale, поделившись вашими мыслями и предложениями.
+feedback.feedback.button.label = Обратная связь
+feedback.feedback.button.tooltip = Оставить обратную связь
+
+feedback.bugreport.title = Сообщить об ошибке
+feedback.bugreport.description = Нашли что-то, что не работает? Сообщите об ошибке, чтобы мы могли это исправить.
+feedback.bugreport.button.label = Сообщить об ошибке
+feedback.bugreport.button.tooltip = Сообщить об ошибке
+feedback.bugreport.includeLogFile = Включить текущий файл журнала
+
+feedback.contactPermission = Дать нам разрешение связаться с вами по поводу этого отчёта
+
+feedback.type.feedback = Обратная связь
+feedback.type.bugreport = Сообщение об ошибке
+
+feedback.warning.abuse = Злоупотребление функциями сообщения об ошибке или обратной связи может привести к приостановке учётной записи.
+
+feedback.field.type = Тип
+feedback.field.category = Категория
+feedback.field.summary = Краткое содержание
+feedback.field.summary.placeholder = Краткое описание вашего отзыва или ошибки
+feedback.field.description = Описание
+feedback.field.description.placeholder = Предоставьте подробные сведения о вашем отзыве или сообщении об ошибке
+feedback.field.attachments = Вложения
+
+feedback.category.placeholder = Выберите категорию
+feedback.category.website = Сайт
+feedback.category.game = Игра
+feedback.category.launcher = Лаунчер
+feedback.category.tools = Инструменты
+feedback.category.accounts = Учётные записи
+feedback.category.billing = Оплата
+
+feedback.attachments.addScreenshot = Добавить снимки экрана
+feedback.attachments.addLogFile = Добавить дополнительные файлы журнала
+feedback.attachments.selectScreenshot = Выберите снимки для отправки
+feedback.attachments.selectLogFile = Выберите файлы журнала для отправки
+
+feedback.submit = Отправить
+feedback.submitting = Отправляем…
+
+feedback.error.categoryRequired = Пожалуйста, выберите категорию
+feedback.error.summaryRequired = Пожалуйста, введите краткое описание
+feedback.error.descriptionRequired = Пожалуйста, введите описание
+feedback.error.unknown = Произошла ошибка. Пожалуйста, попробуйте ещё раз.
+feedback.error.maxAttachments = Вы можете прикрепить не более 3-х файлов
+feedback.error.fileTooLarge = «{file}» слишком большой ({size} МБ). Максимально допустимый размер файла: {maxSize}
+feedback.error.invalidFileType = «{file}» не является поддерживаемым типом файла. Разрешены только: .jpg, .jpeg, .png и .log
+feedback.error.fileNotFound = Файл «{file}» не найден
+feedback.error.fileError = Невозможно прочитать «{file}»
+
+feedback.success.title = Спасибо!
+feedback.success.feedback = Ваша обратная связь успешно отправлена. Мы ценим ваш вклад!
+feedback.success.bugreport = Ваш отчёт об ошибке успешно отправлен. Мы рассмотрим его!
+feedback.success.reportId = ID обращения: {id}
+feedback.success.submitMore = Отправить ещё
+
+feedback.redirect.support = По вопросам учётных записей или оплаты посетите support.hytale.com.
+feedback.redirect.button = Открыть сайт службы поддержки
+feedback.bugReportButton.tooltip = Сообщить об ошибке или оставить обратную связь
+
+# === patchline ===
+# Patchlines allow early release of content to help players test new features
+
+patchline.launchNotification.title = Предварительная версия
+patchline.launchNotification.text = Вы запускаете предварительную версию Hytale.\n\
+\n\
+Эта версия может содержать экспериментальные функции и ошибки.\n\
+\n\
+Ваша обратная связь помогает нам улучшать игру!
+
+patchline.worldWarning.title = Предупреждение о версии
+patchline.worldWarning.text = Вы пытаетесь открыть мир, используя другую версию.\n\
+\n\
+Открытие этого мира могут повлечь изменения, которые могут повлиять на ваше сохранение.\n\
+\n\
+Мы рекомендуем создать резервную копию перед тем, как продолжить.
+patchline.worldWarning.openAnyway = Всё равно открыть
+patchline.worldWarning.duplicateWorld = Создать копию мира
+
+# === cosmetics ===
+
+# Hair Gradients
+cosmetics.color.PitchBlack = Глубокий чёрный
+cosmetics.color.Black = Чёрный
+cosmetics.color.BrownDarker = Глубокий коричневый
+cosmetics.color.BrownDark = Тёмно-коричневый
+cosmetics.color.BrownSemiDark = Приглушённый коричневый
+cosmetics.color.Brown = Коричневый
+cosmetics.color.BrownSemiLight = Каштановый
+cosmetics.color.BrownLight = Светло-коричневый
+cosmetics.color.Blond = Блонд
+cosmetics.color.BlondPlatinum = Платиновый блонд
+cosmetics.color.BlondSand = Песочный блонд
+cosmetics.color.BlondCaramel = Карамельный блонд
+cosmetics.color.Copper = Медный
+cosmetics.color.Red = Красный
+cosmetics.color.RedDark = Тёмно-красный
+cosmetics.color.Pink = Розовый
+cosmetics.color.PinkBerry = Малиновый
+cosmetics.color.Bubblegum = Розовая жвачка
+cosmetics.color.Purple = Пурпурный
+cosmetics.color.Lavender = Лавандовый
+cosmetics.color.BlueDark = Тёмно-синий
+cosmetics.color.Blue = Синий
+cosmetics.color.BlueLight = Голубой
+cosmetics.color.Turquoise = Бирюзовый
+cosmetics.color.Green = Зелёный
+cosmetics.color.White = Белый
+cosmetics.color.GreyAsh = Пепельно-серый
+cosmetics.color.Grey = Серый
+cosmetics.color.GreyPurple = Сиренево-серый
+cosmetics.color.Blue_Anthracite = Антрацитовый синий
+
+# Shiny_Fabric Gradients
+cosmetics.color.Lime = Лаймовый
+cosmetics.color.Orange = Оранжевый
+cosmetics.color.Yellow = Жёлтый
+cosmetics.color.Violet = Фиолетовый
+
+# Jean_Generic Gradients
+cosmetics.color.BluePastel = Пастельно-голубой
+cosmetics.color.GreyDark = Тёмно-серый
+cosmetics.color.GreyLight = Светло-серый
+cosmetics.color.GreyBlue = Сине-серый
+cosmetics.color.Marine_Blue = Морской синий
+cosmetics.color.Maroon = Бордовый
+cosmetics.color.Blue_Night = Ночной синий
+cosmetics.color.Turquoise_Dark = Тёмно-бирюзовый
+
+# Faded_Leather Gradients
+cosmetics.color.Orange_Tan = Тёмно-оранжевый
+
+# Flashy_Synthetic Gradients
+cosmetics.color.OrangePastel = Пастельно-оранжевый
+cosmetics.color.PinkPastel = Пастельно-розовый
+
+# Colored_Cotton Gradients
+cosmetics.color.Cream = Кремовый
+cosmetics.color.Charcoal = Угольно-серый
+
+# Pastel_Cotton Gradients
+cosmetics.color.Carmin = Карминовый
+cosmetics.color.PurplePastel = Пастельно-пурпурный
+
+# Fantasy_Cotton Gradients
+cosmetics.color.Beige = Бежевый
+
+# Eyes Gradients
+cosmetics.color.Honey = Медовый
+cosmetics.color.GreenLight = Светло-зелёный
+
+# Ornamented_Metal Gradients
+cosmetics.color.Gold_Red = Золотой
+cosmetics.color.Silver_Blue = Серебряный
+cosmetics.color.Copper_Green = Медный
+cosmetics.color.Brass_Purple = Латунный
+cosmetics.color.Iron_Black = Воронёный
+cosmetics.color.Black_Red = Железный
+
+# === social ===
+# Social sidebar context menu
+ui.social.menu.viewProfile = Просмотреть профиль
+ui.social.menu.inviteToParty = Пригласить в компанию
+ui.social.menu.removeFriend = Удалить из друзей
+ui.social.menu.block = Заблокировать
+# Social sidebar section headers
+ui.social.header.inYourWorld = В ВАШЕМ МИРЕ – {count}
+ui.social.header.friendRequests = ЗАПРОСОВ В ДРУЗЬЯ – {count}
+ui.social.header.friends = ДРУЗЬЯ – {count}
+ui.social.header.group = ГРУППЫ – {count}
+ui.social.header.partyInvites = ПРИГЛАШЕНИЙ В КОМПАНИЮ – {count}

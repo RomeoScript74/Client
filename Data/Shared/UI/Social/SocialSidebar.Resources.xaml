@@ -1,0 +1,279 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:b="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:social="clr-namespace:HytaleClient.UI.Social"
+    xmlns:hy="clr-namespace:HytaleClient.UI.Common">
+
+    <!-- Panel background: solid dark navy -->
+    <SolidColorBrush x:Key="Social.PanelBackground" Color="#0D1830"/>
+
+    <SolidColorBrush x:Key="Social.AvatarBackground" Color="#101824"/>
+
+    <!-- Shared X / dismiss icon geometry -->
+    <Geometry x:Key="Social.Icon.Dismiss">M2,0 L8,6 L14,0 L16,2 L10,8 L16,14 L14,16 L8,10 L2,16 L0,14 L6,8 L0,2 Z</Geometry>
+
+    <!-- Shared avatar circle (without status indicators, for simple cases like invites) -->
+    <ControlTemplate x:Key="Social.Avatar" TargetType="ContentControl">
+        <Grid Width="48" Height="48">
+            <Border
+                Width="48" Height="48"
+                CornerRadius="24"
+                BorderThickness="2"
+                BorderBrush="{DynamicResource Color.Border.Player.ProfilePicture}"
+                Background="{StaticResource Social.AvatarBackground}">
+                <Border CornerRadius="22">
+                    <Border.Background>
+                        <ImageBrush
+                            ImageSource="{Binding Avatar}"
+                            Stretch="UniformToFill"/>
+                    </Border.Background>
+                </Border>
+            </Border>
+        </Grid>
+    </ControlTemplate>
+
+    <!-- Player entry DataTemplate (LOCAL + ONLINE tabs) -->
+    <DataTemplate DataType="{x:Type social:PlayerEntryViewModel}">
+        <Border
+            x:Name="EntryRoot"
+            Height="70"
+            Cursor="Hand">
+            <Border.Style>
+                <Style TargetType="Border">
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Style.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background"
+                                    Value="{DynamicResource Color.BackgroundGhostHover}"/>
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </Border.Style>
+
+            <Border.ContextMenu>
+                <ContextMenu
+                    Placement="Left"
+                    HorizontalOffset="-8">
+                    <MenuItem Header="{hy:Loc client.ui.social.menu.viewProfile}" Command="{Binding ProfileCommand}"/>
+                    <MenuItem Header="{hy:Loc client.ui.social.menu.inviteToParty}" Command="{Binding InviteToPartyCommand}"/>
+                    <Separator/>
+                    <MenuItem Header="{hy:Loc client.ui.social.menu.removeFriend}" Command="{Binding RemoveFriendCommand}"/>
+                    <MenuItem Header="{hy:Loc client.ui.social.menu.block}" Command="{Binding BlockCommand}"/>
+                </ContextMenu>
+            </Border.ContextMenu>
+
+            <b:Interaction.Triggers>
+                <b:EventTrigger EventName="MouseLeftButtonUp">
+                    <b:ChangePropertyAction
+                        TargetObject="{Binding ContextMenu, ElementName=EntryRoot}"
+                        PropertyName="IsOpen"
+                        Value="True"/>
+                </b:EventTrigger>
+            </b:Interaction.Triggers>
+
+            <Grid Margin="16,0,18,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="48"/>
+                    <ColumnDefinition Width="14"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Avatar with status indicator overlay -->
+                <Grid Grid.Column="0" Width="48" Height="48">
+                    <Border
+                        Width="48" Height="48"
+                        CornerRadius="24"
+                        BorderThickness="2"
+                        BorderBrush="{DynamicResource Color.Border.Player.ProfilePicture}"
+                        Background="{StaticResource Social.AvatarBackground}">
+                        <Border CornerRadius="22">
+                            <Border.Background>
+                                <ImageBrush
+                                    ImageSource="{Binding Avatar}"
+                                    Stretch="UniformToFill"/>
+                            </Border.Background>
+                        </Border>
+                    </Border>
+
+                    <!-- Online status dot (green circle, bottom-right, dark border) -->
+                    <Grid
+                        x:Name="StatusOnlineIndicator"
+                        Width="18" Height="18"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Bottom"
+                        Margin="0,0,-3,-2">
+                        <Border
+                            Width="18" Height="18"
+                            CornerRadius="9"
+                            BorderBrush="{DynamicResource Color.Border.Player.StatusCircle}"
+                            BorderThickness="2"
+                            Background="{DynamicResource Color.Player.Status.Online}"/>
+                    </Grid>
+
+                    <!-- Idle crescent moon (bottom-right) — overlapping circles with matching border color -->
+                    <Grid
+                        x:Name="StatusIdleIndicator"
+                        Width="18" Height="18"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Bottom"
+                        Margin="0,0,-3,-2"
+                        Visibility="Collapsed">
+                        <!-- Dark border circle -->
+                        <Border
+                            Width="18" Height="18"
+                            CornerRadius="9"
+                            Background="{DynamicResource Color.Border.Player.StatusCircle}"/>
+                        <!-- Full yellow circle -->
+                        <Border
+                            Width="14" Height="14"
+                            CornerRadius="7"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Background="{DynamicResource Color.Player.Status.Idle}"/>
+                        <!-- Cutout circle (same color as border = seamless blend) -->
+                        <Border
+                            Width="10" Height="10"
+                            CornerRadius="5"
+                            HorizontalAlignment="Left"
+                            VerticalAlignment="Top"
+                            Margin="1,1,0,0"
+                            Background="{DynamicResource Color.Border.Player.StatusCircle}"/>
+                    </Grid>
+
+                    <!-- Offline dot (hidden by default) -->
+                    <Grid
+                        x:Name="StatusOfflineIndicator"
+                        Width="18" Height="18"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Bottom"
+                        Margin="0,0,-3,-2"
+                        Visibility="Collapsed">
+                        <Border
+                            Width="18" Height="18"
+                            CornerRadius="9"
+                            BorderBrush="{DynamicResource Color.Border.Player.StatusCircle}"
+                            BorderThickness="2"
+                            Background="{DynamicResource Color.Player.Status.Offline}"/>
+                    </Grid>
+                </Grid>
+
+                <!-- Username + gamepad icon + status text -->
+                <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock
+                            Text="{Binding Username}"
+                            FontFamily="{DynamicResource Font.Family.Body}"
+                            FontSize="{DynamicResource Font.Size.Default}"
+                            FontWeight="Bold"
+                            Foreground="{DynamicResource Color.Text}"
+                            TextTrimming="CharacterEllipsis"/>
+                        <Image
+                            x:Name="GamepadIcon"
+                            Source="../Textures/Icons/IconHintXboxDPad.png"
+                            Width="16" Height="16"
+                            Stretch="Uniform"
+                            Margin="6,1,0,0"
+                            VerticalAlignment="Center"
+                            Visibility="Collapsed"/>
+                    </StackPanel>
+                    <TextBlock
+                        Text="{Binding StatusText}"
+                        FontFamily="{DynamicResource Font.Family.Body}"
+                        FontSize="{DynamicResource Font.Size.Small}"
+                        Foreground="{DynamicResource Color.TextPlaceholder}"
+                        TextTrimming="CharacterEllipsis"
+                        Margin="0,2,0,0"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <DataTemplate.Triggers>
+            <DataTrigger Binding="{Binding IsIdle}" Value="True">
+                <Setter TargetName="StatusOnlineIndicator" Property="Visibility" Value="Collapsed"/>
+                <Setter TargetName="StatusIdleIndicator" Property="Visibility" Value="Visible"/>
+            </DataTrigger>
+            <MultiDataTrigger>
+                <MultiDataTrigger.Conditions>
+                    <Condition Binding="{Binding IsOnline}" Value="False"/>
+                    <Condition Binding="{Binding IsIdle}" Value="False"/>
+                </MultiDataTrigger.Conditions>
+                <Setter TargetName="StatusOnlineIndicator" Property="Visibility" Value="Collapsed"/>
+                <Setter TargetName="StatusOfflineIndicator" Property="Visibility" Value="Visible"/>
+            </MultiDataTrigger>
+            <DataTrigger Binding="{Binding IsUsingGamepad}" Value="True">
+                <Setter TargetName="GamepadIcon" Property="Visibility" Value="Visible"/>
+            </DataTrigger>
+        </DataTemplate.Triggers>
+    </DataTemplate>
+
+    <!-- Invite entry DataTemplate (friend requests + party invites) -->
+    <DataTemplate DataType="{x:Type social:InviteEntryViewModel}">
+        <Grid Height="70" Margin="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Horizontal" Margin="16,0,0,0"
+                        VerticalAlignment="Center">
+                <!-- Avatar -->
+                <ContentControl Template="{StaticResource Social.Avatar}"/>
+
+                <StackPanel VerticalAlignment="Center" Margin="14,0,0,0">
+                    <TextBlock
+                        Text="{Binding Username}"
+                        FontFamily="{DynamicResource Font.Family.Body}"
+                        FontSize="{DynamicResource Font.Size.Default}"
+                        FontWeight="Bold"
+                        Foreground="{DynamicResource Color.Text}"
+                        TextTrimming="CharacterEllipsis"/>
+                    <TextBlock
+                        Text="{Binding SubtitleText}"
+                        FontFamily="{DynamicResource Font.Family.Body}"
+                        FontSize="{DynamicResource Font.Size.Small}"
+                        Foreground="{DynamicResource Color.TextPlaceholder}"
+                        Margin="0,2,0,0"/>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Accept / Decline buttons using design system styles -->
+            <StackPanel Grid.Column="1" Orientation="Horizontal"
+                        VerticalAlignment="Center" Margin="0,0,16,0">
+                <Button
+                    Width="40" Height="40"
+                    Padding="0"
+                    Command="{Binding AcceptCommand}"
+                    Cursor="Hand">
+                    <Button.Style>
+                        <Style TargetType="Button" BasedOn="{StaticResource Style.Button.Primary}">
+                            <Setter Property="Height" Value="40"/>
+                            <Setter Property="MinWidth" Value="0"/>
+                        </Style>
+                    </Button.Style>
+                    <Image Source="../Textures/Icons/IconCheckmark.png"
+                           Width="18" Height="18"
+                           Stretch="Uniform"/>
+                </Button>
+                <Button
+                    Width="40" Height="40"
+                    Padding="0"
+                    Margin="6,0,0,0"
+                    Command="{Binding DeclineCommand}"
+                    Cursor="Hand">
+                    <Button.Style>
+                        <Style TargetType="Button" BasedOn="{StaticResource Style.Button.Ghost}">
+                            <Setter Property="Height" Value="40"/>
+                            <Setter Property="MinWidth" Value="0"/>
+                        </Style>
+                    </Button.Style>
+                    <Path Data="{StaticResource Social.Icon.Dismiss}"
+                          Width="14" Height="14"
+                          Fill="#BEC6D9"
+                          Stretch="Uniform"/>
+                </Button>
+            </StackPanel>
+        </Grid>
+    </DataTemplate>
+
+</ResourceDictionary>

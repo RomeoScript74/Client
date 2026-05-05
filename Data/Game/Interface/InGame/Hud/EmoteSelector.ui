@@ -1,0 +1,96 @@
+$Custom = "../../Common.ui";
+
+@Overlay = #000000(0.45);
+@Background = "BlockVariantSelectorBackground.png";
+@Anchor = (Width: 717, Height: 764);
+@DeadZone = 130;
+
+@HoveredBackground = "BlockVariantSelectorHovered.png";
+@HoveredBackgroundAnchor = (Width: 336, Height: 188, Top: 108);
+@SelectedBackground = "BlockVariantSelectorSelected.png";
+@SelectedBackgroundAnchor = (Width: 336, Height: 188, Top: 109);
+@PointerBackground = "ItemSlotSelectorPointer.png";
+@PointerBackgroundAnchor = (Width: 238, Height: 150, Top: 0);
+@ItemIconSize = 64;
+@ItemIconOffset = 210;
+@AdditionalIconSize = 30;
+@AdditionalIconOffset = 50;
+@SliceAngle = 51.429;
+@HoverSound = (
+  SoundPath: "../../Sounds/Item_Wheel_Hover.ogg",
+  Volume: -24,
+  MinPitch: -4,
+  MaxPitch: 4
+);
+
+Group {
+  LayoutMode: Middle;
+
+  Label #Name {
+    Style: (
+      TextColor: #dbe4e7,
+      FontSize: 24,
+      RenderBold: true,
+      HorizontalAlignment: Center,
+      VerticalAlignment: Center,
+      Wrap: true,
+      ShrinkTextToFit: true,
+      MinShrinkTextToFitFontSize: 12
+    );
+    Anchor: (Width: 240, Height: 40, Top: 10);
+  }
+
+  Group #PageNavigation {
+    LayoutMode: Left;
+    Anchor: (Width: 140);
+    Padding: (Top: 40);
+
+    Button #Previous {
+      Anchor: (Width: 44, Height: 44);
+      Style: $Custom.@SecondaryButtonStyle;
+      TooltipText: %client.general.button.previous;
+      Group {
+        Anchor: (Width: 32, Height: 32);
+        Background: (TexturePath: "EmoteSelectorPrev.png");
+      }
+    }
+
+    Group {
+      FlexWeight: 1;
+    }
+
+    Label #PageCount {
+      Padding: (Horizontal: 8);
+      Style: (
+        Alignment: Center,
+        FontSize: 20,
+        RenderBold: true,
+        RenderUppercase: false
+      );
+      Text: "X/X";
+    }
+
+    Group {
+      FlexWeight: 1;
+    }
+
+    Button #Next {
+      Anchor: (Width: 44, Height: 44);
+      Style: $Custom.@SecondaryButtonStyle;
+      TooltipText: %client.general.button.next;
+      Group {
+        Anchor: (Width: 32, Height: 32);
+        Background: (TexturePath: "EmoteSelectorNext.png");
+      }
+    }
+  }
+}
+
+Group #EmptyIcon {
+  LayoutMode: Middle;
+
+  Group {
+    Background: "ItemSlotSelectorEmptyIcon.png";
+    Anchor: (Width: 45, Height: 45, Top: 420);
+  }
+}

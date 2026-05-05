@@ -1,0 +1,25 @@
+Package: NLog
+Version: 6.0.6
+============================================================
+
+Authors: Jarek Kowalski,Kim Christensen,Julian Verdurmen
+Copyright: Copyright (c) 2004-2025 NLog Project - https://nlog-project.org/
+Project URL: https://nlog-project.org/
+License URL: https://licenses.nuget.org/BSD-3-Clause
+License: BSD-3-Clause
+
+Description:
+NLog is a logging platform for .NET with rich log routing and management capabilities.
+NLog supports traditional logging, structured logging and the combination of both.
+
+Supported platforms:
+
+- .NET 6, 7, 8, 9 and 10
+- .NET Standard 2.0 and 2.1
+- .NET Framework 3.5 - 4.8
+- Xamarin Android + iOS (.NET Standard)
+- Mono 4
+
+For integrating NLog with Microsoft.Extensions.Logging, check: https://www.nuget.org/packages/NLog.Extensions.Logging
+
+For using NLog with ASP.NET Core, check: https://www.nuget.org/packages/NLog.Web.AspNetCore

@@ -1,0 +1,18 @@
+{
+  "Id": "DisableHoldInteraction",
+  "Description": "Disables the ability of the brush to activate multiple times on holding a button",
+  "Title": "Disable Activate-On-Hold",
+  "Color": "red",
+  "Content": [],
+  "Inputs": [
+    {
+      "Id": "OperationPin",
+      "Type": "Operation",
+      "Multiple": false,
+      "Color": "blue"
+    }
+  ],
+  "Schema": {
+    "Id": "disableonhold"
+  }
+}

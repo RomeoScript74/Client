@@ -1,0 +1,267 @@
+@ButtonLabelStyle = (RenderBold: true, RenderUppercase: true, Alignment: Center, FontSize: 14);
+@ButtonDisabledState = (
+  LabelStyle: (...@ButtonLabelStyle, TextColor: #ffffff(0.2)),
+  Background: #ffffff(0.1)
+);
+
+@TextButton = TextButton {
+  @Anchor = ();
+
+  Anchor: (...@Anchor, Height: 34);
+  Padding: (Horizontal: 10);
+  Style: (
+    Default: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.15)
+    ),
+    Hovered: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.25)
+    ),
+    Pressed: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.20)
+    ),
+    Disabled: @ButtonDisabledState
+  );
+};
+
+@PrimaryTextButton = TextButton {
+  @Anchor = ();
+
+  Anchor: (...@Anchor, Height: 34);
+  Padding: (Horizontal: 10);
+  Style: (
+    Default: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.3)
+    ),
+    Hovered: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.4)
+    ),
+    Pressed: (
+      LabelStyle: @ButtonLabelStyle,
+      Background: #ffffff(0.35)
+    ),
+    Disabled: @ButtonDisabledState
+  );
+};
+
+@ScrollbarSize = 8;
+@ScrollbarSpace = 5;
+@ScrollbarStyle = ScrollbarStyle(
+  Spacing: @ScrollbarSpace,
+  Size: @ScrollbarSize,
+  Background: #444444cc,
+  Handle: #ccccccff,
+  HoveredHandle: #eeeeeeff,
+  DraggedHandle: #aaaaaaff
+);
+
+@FileDropdownBoxStyle = FileDropdownBoxStyle(
+  HoveredBackground: #000000(0.1),
+  PressedBackground: #000000(0.05),
+  DefaultArrowTexturePath: "Common/CaretCollapsed.png",
+  PressedArrowTexturePath: "Common/CaretUncollapsed.png",
+  ArrowWidth: 12,
+  ArrowHeight: 12,
+  HorizontalPadding: 5,
+  LabelStyle: (VerticalAlignment: Center, FontSize: 14)
+);
+
+@CheckBoxStyle = CheckBoxStyle(
+  Unchecked: (
+    DefaultBackground: "Common/CheckBoxUnchecked.png",
+    HoveredBackground: "Common/CheckBoxUncheckedHovered.png"
+  ),
+  Checked: (
+    DefaultBackground: "Common/CheckBoxChecked.png"
+  )
+);
+
+@ColorPickerStyle = ColorPickerStyle(
+  OpacitySelectorBackground: "Common/ColorPickerOpacitySelectorBackground.png",
+  ButtonBackground: "Common/ColorPickerButton.png",
+  ButtonFill: "Common/ColorPickerFill.png",
+  TextFieldDecoration: (
+    Default: (
+      Background: #000000(0.5)
+    )
+  ),
+  TextFieldPadding: (Left: 7),
+  TextFieldHeight: 32
+);
+
+@ColorPickerDropdownBoxStyle = ColorPickerDropdownBoxStyle(
+  ColorPickerStyle: @ColorPickerStyle,
+  Background: (Default: "Common/ColorPickerDropdownBoxBackground.png"),
+  ArrowBackground: (Default: "Common/ColorPickerDropdownBoxArrow.png"),
+  Overlay: (Default: "Common/ColorPickerDropdownBoxOverlay.png"),
+  PanelBackground: #141414(0.9),
+  PanelPadding: (Full: 15),
+  PanelOffset: 10,
+  ArrowAnchor: (Width: 11, Height: 7, Right: 3, Bottom: 3)
+);
+
+@SliderStyle = (
+  Background: #ffffff(0.1),
+  Fill: #ffffff(0.4),
+  Handle: #bdbcbc,
+  HandleWidth: 14,
+  HandleHeight: 14
+);
+
+@DropdownBoxStyle = DropdownBoxStyle(
+  HoveredBackground: #000000(0.1),
+  PressedBackground: #000000(0.05),
+  DefaultArrowTexturePath: "Common/CaretCollapsed.png",
+  PressedArrowTexturePath: "Common/CaretUncollapsed.png",
+  ArrowWidth: 12,
+  ArrowHeight: 12,
+  EntriesInViewport: 7,
+  EntryHeight: 24,
+  PanelBackground: #000000(0.78),
+  HorizontalPadding: 5,
+  HorizontalEntryPadding: 5,
+  PanelPadding: 5,
+  PanelScrollbarStyle: (
+    Spacing: 4,
+    Size: 5,
+    Background: #444444cc,
+    Handle: #ccccccff,
+    HoveredHandle: #eeeeeeff,
+    DraggedHandle: #aaaaaaff
+  ),
+  LabelStyle: (VerticalAlignment: Center, FontSize: 14),
+  EntryLabelStyle: (VerticalAlignment: Center, FontSize: 14),
+  HoveredEntryBackground: #ffffff(0.07),
+  FocusOutlineSize: 1,
+  FocusOutlineColor: #ffffff(0.4),
+  SearchInputStyle: (
+    Background: #000000,
+    Icon: (Texture: (TexturePath: "Common/SearchIcon.png", Color: #ffffff(0.25)), Width: 16, Height: 16, Offset: 5),
+    ClearButtonStyle: @ClearButtonStyle,
+    Anchor: (Height: 30),
+    Padding: (Left: 27),
+    PlaceholderText: %client.general.filterField.placeholder,
+    PlaceholderStyle: (
+      TextColor: #ffffff(0.4),
+      RenderItalics: true,
+      FontSize: 14
+    ),
+    Style: (FontSize: 14)
+  )
+);
+
+@Spinner = Sprite {
+  @Anchor = ();
+  Anchor: (...@Anchor, Width: 50, Height: 50);
+  TexturePath: "Common/Spinner.png";
+  Frame: (Width: 91, Height: 91, PerRow: 5, Count: 30);
+  FramesPerSecond: 30;
+};
+
+@ClearButtonStyle = (
+  Texture: (TexturePath: "Common/ClearInputIcon.png", Color: #ffffff(0.3)),
+  HoveredTexture: (TexturePath: "Common/ClearInputIcon.png", Color: #ffffff(0.5)),
+  PressedTexture: (TexturePath: "Common/ClearInputIcon.png", Color: #ffffff(0.4)),
+  Width: 16,
+  Height: 16,
+  Side: Right,
+  Offset: 10
+);
+
+@ContextPaneWidth = 280;
+@PaneSeparatorSize = 1;
+
+@CurrentAssetTitle = Group {
+  LayoutMode: Left;
+  Anchor: (Height: 35);
+  Padding: (Left: 10);
+  Background: #333333;
+
+  Button #AssetNameButton {
+    Label #AssetName {
+      Text: "Asset_Id";
+      Style: (
+        VerticalAlignment: Center,
+        FontSize: 16,
+        TextColor: #f1ba50
+      );
+    }
+  }
+
+  Label #AssetType {
+    Anchor: (Left: 7);
+    Text: "AssetType";
+    Padding: (Top: 4);
+    Style: (
+      VerticalAlignment: Center,
+      FontSize: 12,
+      TextColor: #838383,
+      RenderItalics: true
+    );
+  }
+
+  Group #Buttons {
+    FlexWeight: 1;
+    LayoutMode: Right;
+    Padding: 3;
+  }
+};
+
+@ModalErrorLabel = Label {
+  Padding: (Full: 5);
+  Style: (FontSize: 13, RenderBold: true, Wrap: true);
+  Background: #813131;
+  Anchor: (Bottom: 5);
+};
+
+@CloseButtonLabelStyle = (Alignment: Center, RenderBold: true);
+
+@Modal = Group {
+  @Width = 500;
+
+  Background: #a3a3a3(0.7);
+  LayoutMode: Middle;
+
+  Group #Container {
+    Anchor: (Width: @Width);
+    Background: #000000(0.8);
+    OutlineSize: 1;
+    OutlineColor: #ffffff(0.2);
+    LayoutMode: Top;
+    Padding: (Full: 2);
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Bottom: 1);
+
+      Label #Title {
+        Anchor: (Height: 40);
+        Style: (VerticalAlignment: Center, RenderBold: true, RenderUppercase: true);
+        Padding: (Left: 12);
+        Background: #757474(0.9);
+        FlexWeight: 1;
+      }
+
+      TextButton #CloseButton {
+        Anchor: (Width: 40, Height: 40, Left: 1);
+        Text: "x";
+        Visible: false;
+        Style: (
+          Default: (LabelStyle: @CloseButtonLabelStyle, Background: #757474(0.9)),
+          Hovered: (LabelStyle: @CloseButtonLabelStyle, Background: #757474(1)),
+          Pressed: (LabelStyle: @CloseButtonLabelStyle, Background: #757474(0.95))
+        );
+      }
+    }
+
+    Group #Content {
+      Background: #414141(0.9);
+      LayoutMode: Top;
+      Padding: (Full: 12);
+    }
+  }
+};
